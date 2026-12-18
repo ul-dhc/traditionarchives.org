@@ -123,6 +123,11 @@ body[data-direction] .catalogue-intro-header{display:grid;grid-template-columns:
 .gateway-network canvas{display:block;width:100%;height:100%}
 .gateway-book{display:flex;align-items:center;justify-content:center}
 .gateway-book img{width:auto;height:100%;max-width:100%;object-fit:contain;transform:none}
+/* Move the complete visual gently, keeping the book cover uncropped. */
+.gateway-visual{transition:transform .24s ease}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .gateway-visual:hover{transform:scale(1.025)}
+}
 body[data-direction] .gateway-copy h3{font:400 2rem/1.1 Georgia,serif;letter-spacing:-.025em;margin:0 0 16px}
 .gateway-copy p{font-size:1rem;line-height:1.55;margin-bottom:20px}
 .gateway-copy .eyebrow{font-size:.8rem;margin-bottom:12px}
