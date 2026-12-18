@@ -242,11 +242,16 @@ def home():
         and "we are known by many names" in " ".join(n.text().split())
     )
     intro = " ".join(intro_section.text().split()).split("Read more")[0].strip()
+    # Historic previews still need a valid image after obsolete concept art is removed.
+    photo = next(
+        item for item in json.loads((WORK / "fieldwork-images.json").read_text())["records"]
+        if item.get("preview_url")
+    )
     content = f'''<main class="shell" id="main">
 <section class="home-hero" aria-labelledby="home-title"><h1 class="home-title" id="home-title">Tradition<span>Archives</span></h1>
 <div class="hero-copy"><p class="eyebrow"><a class="working-group-link" href="https://www.siefhome.org/wg/arch/">SIEF Working Group on Archives {icon("arrow-up-right")}</a></p><p class="lead">{escape(intro)}</p>
 <div class="text-links">{link("Meet the network", page_link("", "/about"))}{link("Explore the map", page_link("", "/archives") + "?view=map")}</div></div></section>
-<figure><img class="hero-image" src="assets/images/listening-concept.png" width="1007" height="347" alt="A woman listens as an older woman shares a story, with a recorder on the garden table." fetchpriority="high"><figcaption class="hero-caption">Listening, recording, sharing</figcaption></figure>
+<figure><img class="hero-image" src="{escape(photo["preview_url"], quote=True)}" width="{photo["width"]}" height="{photo["height"]}" alt="{escape(photo["title"], quote=True)}" fetchpriority="high"><figcaption class="hero-caption">{escape(photo["caption_short"])} <a href="{escape(photo["item_url"], quote=True)}">{escape(photo["archive"])}</a></figcaption></figure>
 <section class="network-news" aria-labelledby="network-title"><h2 id="network-title" class="eyebrow">From the network</h2><div class="news-layout">
 <article><h3 class="feature-title"><a href="https://www.hsozkult.de/event/id/event-156963">Tradition Archives<br>in Motion</a></h3><p class="news-meta">2026 · Freiburg, Germany</p><p class="news-summary">New perspectives on digitisation, access and community engagement across the network.</p><div class="text-links">{link("Digital resources", page_link("", "/resources/digital-resources"))}{link("All news", page_link("", "/news"))}</div></article>
 <article class="secondary-news"><h3><a href="{page_link("", "/news#h.rbnn20ta1mh4_l")}">From Folklore Collections to Digital Research Infrastructures</a></h3><p class="news-meta">2025 · DARIAH, Göttingen</p>{link("Read more", page_link("", "/news#h.rbnn20ta1mh4_l"))}</article>
