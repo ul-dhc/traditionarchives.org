@@ -4,7 +4,7 @@
   "compatibility_date": "2026-12-18",
   "workers_dev": true,
   "vars": {
-    "CMS_ORIGIN": "https://dhc.lu.lv"
+    "CMS_ORIGIN": "https://traditionarchives.org"
   },
   "observability": {
     "enabled": true,

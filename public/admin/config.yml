@@ -8,8 +8,8 @@
   },
   "load_config_file": false,
   "publish_mode": "editorial_workflow",
-  "site_url": "https://dhc.lu.lv/traditionarchives.org/",
-  "display_url": "https://dhc.lu.lv/traditionarchives.org/",
+  "site_url": "https://traditionarchives.org/",
+  "display_url": "https://traditionarchives.org/",
   "media_folder": "public/assets/images",
   "public_folder": "/assets/images",
   "slug": {

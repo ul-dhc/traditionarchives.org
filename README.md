@@ -60,7 +60,7 @@ Use the source files for future changes. The old `work/build_*.py` entrypoints n
 
 ## GitHub Pages publication
 
-The repository workflow builds and validates the source, then `prepare_pages.py` promotes the reviewed design to the public homepage and adapts root-relative URLs to the Pages base path. It does not configure a custom domain or change the current traditionarchives.org DNS.
+The repository workflow builds and validates the source, then `prepare_pages.py` promotes the reviewed design to the public homepage and adapts root-relative URLs to the Pages base path. The custom domain is `traditionarchives.org`, configured in GitHub Pages settings; Nano manages its DNS. The `www` variant redirects to the apex domain. CMS authentication uses `https://traditionarchives.org` as its allowed origin.
 
 ```sh
 python3 build.py
