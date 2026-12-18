@@ -20,6 +20,12 @@ class CmsPublishing(TestCase):
                 'published_on': '2026-12-18',
                 'image': {'asset': '/assets/images/bergen-kyrre-kverndokk-2026.png', 'alt': 'Opening', 'credit': 'Caption'},
             })
+            # Optional CMS image fields can be omitted or explicitly cleared.
+            for suffix, image in [('upload-only', {'asset': '/assets/images/bergen-kyrre-kverndokk-2026.png'}), ('cleared', None)]:
+                data['items'].append({
+                    'id': 'cms-image-' + suffix, 'title': 'Optional image ' + suffix,
+                    'summary': 'A notice with optional image metadata.', 'image': image,
+                })
             path.write_text(json.dumps(data))
             path = content / 'digital-resources.json'
             data = json.loads(path.read_text())
@@ -32,6 +38,9 @@ class CmsPublishing(TestCase):
             self.assertIn('id="cms-test-notice"', news)
             self.assertIn('18 December 2026', news)
             self.assertIn('src="/assets/images/bergen-kyrre-kverndokk-2026.png"', news)
+            self.assertIn('alt="Optional image upload-only"', news)
+            self.assertIn('id="cms-image-cleared"', news)
+            self.assertNotIn('<figcaption></figcaption>', news)
             catalogue = (output / 'previews/resource-catalogue/resources/digital-resources/index.html').read_text()
             self.assertIn('New resource from CMS', catalogue)
             self.assertIn('src="/assets/images/bergen-kyrre-kverndokk-2026.png"', catalogue)

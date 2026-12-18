@@ -90,18 +90,18 @@ def build_experience(home, board, *, SOURCES, sections, clean, icon, page_link):
                 + escape(item["summary"])
                 + "</p>"
             )
-            if item.get("image", {}).get("asset"):
-                art = item["image"]
+            art = item.get("image") or {}
+            if art.get("asset"):
                 body += (
                     '<figure class="news-event-art'
                     + (" news-event-photo" if art.get("kind") == "photograph" else "")
                     + '"><img src="'
                     + escape(art["asset"] if art["asset"].startswith("/") else "../assets/images/" + art["asset"], quote=True)
                     + '" alt="'
-                    + escape(art["alt"], quote=True)
-                    + '" loading="lazy"><figcaption>'
-                    + escape(art["credit"])
-                    + "</figcaption></figure>"
+                    + escape(art.get("alt") or item["title"], quote=True)
+                    + '" loading="lazy">'
+                    + ("<figcaption>" + escape(art["credit"]) + "</figcaption>" if art.get("credit") else "")
+                    + "</figure>"
                 )
             body += "".join(
                 "<p>" + escape(p) + "</p>" for p in item.get("paragraphs", [])
