@@ -26,7 +26,7 @@ jobs:
         with:
           node-version: '24'
       - name: Validate CMS authentication
-        run: node --test cms/cloudflare/worker.test.mjs
+        run: node --test cms/cloudflare/worker.test.mjs tests/cms-profile.test.mjs
       - name: Configure GitHub Pages
         id: pages
         uses: actions/configure-pages@v5
