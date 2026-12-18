@@ -80,17 +80,22 @@ body[data-review] .publication-bibliography .publication-editors{font:400 1rem/1
 body[data-review] .publication-description{max-width:72ch}
 @media(max-width:600px){body[data-review] .publication-intro{grid-template-columns:minmax(0,1fr);gap:28px}body[data-review] .publication-intro .review-publication-cover{width:145px}}
 
-/* Balanced homepage news grid. */
-body[data-review] .news-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 5%}
-body[data-review] .news-preview:first-child{grid-row:auto;padding-right:0}
-body[data-review] .news-preview{border-top:1px solid var(--line);padding-top:20px}
-body[data-review] .news-preview:nth-child(3){border-top:1px solid var(--line);padding-top:20px}
-body[data-review] .news-preview:nth-child(-n+2){border-top:0;padding-top:0}
+/* Four distinct news cards, with the same grouping on desktop and mobile. */
+body[data-review] .news-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+body[data-review] .news-preview:is(:first-child,:not(:first-child)){
+ grid-row:auto;padding:clamp(20px,2.4vw,32px);border:1px solid var(--line);border-radius:var(--corner-radius,6px);
+ background:color-mix(in srgb,var(--accent) 3%,var(--paper));
+ transition:border-color .2s ease,box-shadow .2s ease;
+}
+body[data-review] .news-preview:is(:hover,:focus-within){border-color:var(--accent);box-shadow:0 6px 22px color-mix(in srgb,var(--accent) 8%,transparent)}
 body[data-review] .news-preview:is(:first-child,:not(:first-child)) h3{font-size:clamp(1.7rem,2.4vw,2.3rem);line-height:1.13;max-width:none}
 body[data-review] .news-preview .news-title-row{width:100%}
 body[data-review] .news-preview:is(:first-child,:not(:first-child)) p{max-width:60ch;margin-top:14px}
 body[data-review] .news-preview .text-link{margin-top:auto;padding-top:18px}
-@media(max-width:700px){body[data-review] .news-preview-grid{grid-template-columns:1fr;gap:28px}body[data-review] .news-preview:is(:first-child,:not(:first-child)) h3{font-size:1.8rem}body[data-review] .news-preview:nth-child(2){border-top:1px solid var(--line);padding-top:20px}}
+@media(max-width:700px){
+ body[data-review] .news-preview-grid{grid-template-columns:1fr;gap:20px}
+ body[data-review] .news-preview:is(:first-child,:not(:first-child)) h3{font-size:1.8rem}
+}
 
 /* A gentle, consistent radius across every page of the redesign. */
 body[data-review]{--corner-radius:6px}
