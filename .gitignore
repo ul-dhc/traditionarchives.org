@@ -6,3 +6,7 @@ outputs/
 _site/
 _build/
 .ruff_cache/
+.env*
+.dev.vars*
+.wrangler/
+node_modules/

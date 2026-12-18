@@ -38,6 +38,7 @@ def manifest(root):
             normalize(p.read_text()).encode()
         ).hexdigest()
         for p in sorted(root.rglob("*.html"))
+        if p.relative_to(root).parts[0] != "admin"
     }
 
 

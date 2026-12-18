@@ -4,7 +4,7 @@ from pathlib import Path
 import os
 
 ROOT = Path(__file__).resolve().parents[2]
-CONTENT = ROOT / "content"
+CONTENT = Path(os.environ.get("TRADARCH_CONTENT", ROOT / "content")).resolve()
 IMPORTED = CONTENT / "imported"
 ICONS = Path(__file__).parent / "icons"
 OUTPUT = Path(

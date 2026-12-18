@@ -381,104 +381,26 @@ def generic(path, source):
 
 
 def board():
-    old = Tree((SOURCES / "about__board.html").read_text())
-    portraits = {}
-    last_image = None
-    for n in old.root.walk():
-        if n.tag == "img":
-            last_image = ASSETS.get(n.attrs.get("src", ""))
-        if n.tag == "h2" and last_image:
-            name = n.text().split("(")[0].strip().replace("\xa0", " ")
-            portraits[name] = last_image
-            last_image = None
     people = [
-        (
-            "Cliona O’Carroll",
-            "Co-Chair",
-            "Cork Folklore Project, University College Cork",
-            "C.OCarroll@ucc.ie",
-            portraits.get("Cliona O'Carroll"),
-        ),
-        (
-            "Susanne Österlund-Pötzsch",
-            "Co-Chair",
-            "Swedish Literature Society in Finland",
-            "susanne.osterlund-potzsch@sls.fi",
-            portraits.get("Susanne Österlund-Pötzsch"),
-        ),
-        (
-            "Nicolas Le Bigre",
-            "Co-Chair",
-            "Elphinstone Institute, University of Aberdeen",
-            "n.lebigre@abdn.ac.uk",
-            portraits.get("Nicolas Le Bigre"),
-        ),
-        (
-            "Maryna Chernyavska",
-            "",
-            "University of Alberta",
-            "chernyav@ualberta.ca",
-            portraits.get("Maryna Chernyavska"),
-        ),
-        (
-            "Kelly Fitzgerald",
-            "",
-            "University College Dublin",
-            "kelly.fitzgerald@ucd.ie",
-            portraits.get("Kelly Fitzgerald"),
-        ),
-        (
-            "Tom Fogel",
-            "Secretary",
-            "Hebrew University",
-            "tomfogel@gmail.com",
-            portraits.get("Tom Fogel"),
-        ),
-        (
-            "Emese Ilyefalvi",
-            "",
-            "Department of Folkloristics, Eötvös Loránd University (Budapest)",
-            "ilyefalvi.emese@btk.elte.hu",
-            portraits.get("Emese Ilyefalvi"),
-        ),
-        (
-            "Johannes Müske",
-            "",
-            "University of Freiburg",
-            "johannes.mueske@zpkm.uni-freiburg.de",
-            "johannes-muske.png",
-        ),
-        (
-            "Sanita Reinsone",
-            "",
-            "University of Latvia",
-            "sanita.reinsone@lu.lv",
-            "sanita-reinsone.png",
-        ),
-        (
-            "Rita Zara",
-            "",
-            "Institute of Literature, Folklore and Art, University of Latvia",
-            "rita.zara@lulfmi.lv",
-            portraits.get("Rita Grīnvalde"),
-        ),
+        (p["name"], p.get("role", ""), p["affiliation"], p["email"], p["photo"])
+        for p in json.loads((WORK / "board.json").read_text())["members"]
     ]
     path = "/about/board"
 
     def person(p):
         name, role, affiliation, email, photo = p
         assert photo, name + " portrait missing"
-        return f'''<article class="person"><img class="person-photo" src="{rel(path, "assets/images/" + photo)}" width="600" height="600" alt="{escape(name)}" loading="lazy"><h3 class="person-name">{escape(name)}</h3>{f'<p class="person-role">{role}</p>' if role else ""}<p class="person-affiliation">{escape(affiliation)}</p><a class="person-email" href="mailto:{email}">{email}</a></article>'''
+        return f'''<article class="person"><img class="person-photo" src="{rel(path, photo.lstrip("/") if photo.startswith("/") else "assets/images/" + photo)}" width="600" height="600" alt="{escape(name)}" loading="lazy"><h3 class="person-name">{escape(name)}</h3>{f'<p class="person-role">{role}</p>' if role else ""}<p class="person-affiliation">{escape(affiliation)}</p><a class="person-email" href="mailto:{email}">{email}</a></article>'''
 
     content = '<main class="shell" id="main"><header class="page-heading"><p class="eyebrow">SIEF Working Group on Archives</p><h1>Board</h1></header>'
     content += (
         '<section class="board-section" aria-labelledby="chairs-title"><h2 class="eyebrow" id="chairs-title">Co-Chairs</h2><div class="people-grid">'
-        + "".join(person(p) for p in people[:3])
+        + "".join(person(p) for p in people if p[1] == "Co-Chair")
         + "</div></section>"
     )
     content += (
         '<section class="board-section" aria-labelledby="members-title"><h2 class="eyebrow" id="members-title">Board members</h2><div class="people-grid">'
-        + "".join(person(p) for p in people[3:])
+        + "".join(person(p) for p in people if p[1] != "Co-Chair")
         + "</div></section></main>"
     )
     write_page(path, "Board", content)

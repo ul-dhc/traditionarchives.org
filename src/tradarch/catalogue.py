@@ -57,7 +57,7 @@ def card(r, level):
         r.get("genres", types) if r.get("collection") == "datasets" else types
     )
     rid = r["id"]
-    img = BASE + r.get("thumbnail_asset", "images/" + rid + ".png")
+    img = r.get("image") or BASE + r.get("thumbnail_asset", "images/" + rid + ".png")
     search = " ".join(
         [
             title,
@@ -74,7 +74,7 @@ def card(r, level):
     alt = escape(r.get("thumbnail_alt", ""), quote=True)
     visual = (
         f'<img src="{img}" alt="{alt}" loading="lazy" width="640" height="400">'
-        if r.get("thumbnail")
+        if r.get("image") or r.get("thumbnail")
         else '<div class="catalogue-title-image">'
         + icon("file-text")
         + "<span>"

@@ -1,0 +1,762 @@
+{
+  "backend": {
+    "name": "github",
+    "repo": "ul-dhc/traditionarchives.org",
+    "branch": "main",
+    "base_url": "",
+    "auth_endpoint": "auth"
+  },
+  "load_config_file": false,
+  "publish_mode": "editorial_workflow",
+  "site_url": "https://dhc.lu.lv/traditionarchives.org/",
+  "display_url": "https://dhc.lu.lv/traditionarchives.org/",
+  "media_folder": "public/assets/images",
+  "public_folder": "/assets/images",
+  "slug": {
+    "encoding": "ascii",
+    "clean_accents": true,
+    "sanitize_replacement": "-"
+  },
+  "collections": [
+    {
+      "name": "news",
+      "label": "News & events",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "news",
+          "label": "News & events",
+          "file": "content/news-updates.json",
+          "fields": [
+            {
+              "name": "items",
+              "label": "News items",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "Stable link ID",
+                  "widget": "string",
+                  "hint": "Use a unique short identifier, lowercase letters, numbers and hyphens. Keep it unchanged after publication.",
+                  "pattern": [
+                    "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                    "Use lowercase letters, numbers and hyphens."
+                  ]
+                },
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "title_label",
+                  "label": "Title prefix",
+                  "widget": "string",
+                  "required": false,
+                  "hint": "For example #SIEF2027, displayed beside the title."
+                },
+                {
+                  "name": "meta",
+                  "label": "Event date and location",
+                  "widget": "string",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "published_on",
+                  "label": "Publication date",
+                  "widget": "datetime",
+                  "required": false,
+                  "date_format": "DD MMMM YYYY",
+                  "time_format": false,
+                  "format": "YYYY-MM-DD",
+                  "picker_utc": true
+                },
+                {
+                  "name": "tags",
+                  "label": "Categories",
+                  "widget": "select",
+                  "multiple": true,
+                  "required": false,
+                  "options": [
+                    "CFP",
+                    "Conference",
+                    "Workshop",
+                    "Webinar",
+                    "Online exhibition",
+                    "Award"
+                  ],
+                  "default": []
+                },
+                {
+                  "name": "homepage",
+                  "label": "Include in homepage news",
+                  "widget": "boolean",
+                  "default": true
+                },
+                {
+                  "name": "summary",
+                  "label": "Short summary",
+                  "widget": "text"
+                },
+                {
+                  "name": "paragraphs",
+                  "label": "Full text paragraphs",
+                  "widget": "list",
+                  "field": {
+                    "name": "paragraph",
+                    "label": "Paragraph",
+                    "widget": "text"
+                  },
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "image",
+                  "label": "Image",
+                  "widget": "object",
+                  "required": false,
+                  "collapsed": true,
+                  "fields": [
+                    {
+                      "name": "asset",
+                      "label": "Image",
+                      "widget": "image",
+                      "required": false
+                    },
+                    {
+                      "name": "alt",
+                      "label": "Alternative text",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
+                      "name": "credit",
+                      "label": "Caption",
+                      "widget": "string",
+                      "required": false,
+                      "default": ""
+                    },
+                    {
+                      "name": "kind",
+                      "label": "Image type",
+                      "widget": "select",
+                      "options": [
+                        "photograph",
+                        "logo"
+                      ],
+                      "default": "photograph",
+                      "required": false
+                    }
+                  ]
+                },
+                {
+                  "name": "links",
+                  "label": "Links",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "name": "label",
+                      "label": "Label",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "url",
+                      "label": "URL",
+                      "widget": "string"
+                    }
+                  ],
+                  "collapsed": true,
+                  "summary": "{{fields.title}}",
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "sessions",
+                  "label": "Conference sessions",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "name": "code",
+                      "label": "Session code",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "title",
+                      "label": "Title",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "convenors",
+                      "label": "Convenors",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "url",
+                      "label": "URL",
+                      "widget": "string"
+                    }
+                  ],
+                  "collapsed": true,
+                  "summary": "{{fields.title}}",
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "slug",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "tag",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "verified_on",
+                  "widget": "hidden",
+                  "required": false
+                }
+              ],
+              "collapsed": true,
+              "summary": "{{fields.title}}",
+              "add_to_top": true,
+              "label_singular": "News item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "resources",
+      "label": "Digital archives & collections",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "resources",
+          "label": "Digital archives & collections",
+          "file": "content/digital-resources.json",
+          "fields": [
+            {
+              "name": "records",
+              "label": "Digital archives & collections",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "Stable link ID",
+                  "widget": "string",
+                  "hint": "Use a unique short identifier, lowercase letters, numbers and hyphens. Keep it unchanged after publication.",
+                  "pattern": [
+                    "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                    "Use lowercase letters, numbers and hyphens."
+                  ]
+                },
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "subtitle",
+                  "label": "Subtitle",
+                  "widget": "string",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text"
+                },
+                {
+                  "name": "links",
+                  "label": "Website links",
+                  "widget": "list",
+                  "required": false,
+                  "default": [],
+                  "field": {
+                    "name": "url",
+                    "label": "URL",
+                    "widget": "string"
+                  }
+                },
+                {
+                  "name": "countries",
+                  "label": "Countries",
+                  "widget": "list"
+                },
+                {
+                  "name": "types",
+                  "label": "Resource types",
+                  "widget": "select",
+                  "multiple": true,
+                  "options": [
+                    "crowdsourcing tool",
+                    "digital archive",
+                    "digital collection",
+                    "map-based tool",
+                    "metadata aggregator",
+                    "multilingual search engine",
+                    "online exhibition",
+                    "part of larger digital infrastructure",
+                    "search service",
+                    "text corpus",
+                    "visualization tool"
+                  ]
+                },
+                {
+                  "name": "languages",
+                  "label": "Languages",
+                  "widget": "text",
+                  "default": ""
+                },
+                {
+                  "name": "materials",
+                  "label": "Materials",
+                  "widget": "list",
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "genres",
+                  "label": "Genres",
+                  "widget": "list",
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "formats",
+                  "label": "Formats",
+                  "widget": "list",
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "institutions",
+                  "label": "Institutions",
+                  "widget": "list",
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "contact",
+                  "label": "Contact",
+                  "widget": "string",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "publications",
+                  "label": "Publications",
+                  "widget": "list",
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "license",
+                  "label": "Licence",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "established",
+                  "label": "Established",
+                  "widget": "number",
+                  "required": false,
+                  "value_type": "int"
+                },
+                {
+                  "name": "image",
+                  "label": "Upload / replace image",
+                  "widget": "image",
+                  "required": false,
+                  "hint": "An upload replaces the current catalogue image. Existing images are retained when empty."
+                },
+                {
+                  "name": "thumbnail_alt",
+                  "label": "Image alternative text",
+                  "widget": "string",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "thumbnail_credit",
+                  "label": "Image credit",
+                  "widget": "string",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "collection",
+                  "label": "Collection",
+                  "widget": "hidden",
+                  "default": "digital-archives-and-collections"
+                },
+                {
+                  "name": "archive_keys",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "lead_institution",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "link_correction",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "sources",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "status",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "technical_development",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "thumbnail",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "thumbnail_asset",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "thumbnail_caption",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "thumbnail_label",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "thumbnail_source",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "verified_on",
+                  "widget": "hidden",
+                  "required": false
+                }
+              ],
+              "collapsed": true,
+              "summary": "{{fields.title}}",
+              "label_singular": "Resource"
+            },
+            {
+              "name": "schema_version",
+              "widget": "hidden",
+              "default": "1.0"
+            },
+            {
+              "name": "title",
+              "widget": "hidden",
+              "default": "Digital folklore resources"
+            },
+            {
+              "name": "source",
+              "widget": "hidden",
+              "default": "https://docs.google.com/spreadsheets/d/1WjKggmVh1iInJS6kambp67f0Myi-0V20Ge0BACZqVvc/edit"
+            },
+            {
+              "name": "imported_on",
+              "widget": "hidden",
+              "default": "2026-12-16"
+            },
+            {
+              "name": "license",
+              "widget": "hidden",
+              "default": null
+            },
+            {
+              "name": "collection",
+              "widget": "hidden",
+              "default": "digital-archives-and-collections"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "datasets",
+      "label": "Datasets",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "datasets",
+          "label": "Datasets",
+          "file": "content/folklore-datasets.json",
+          "fields": [
+            {
+              "name": "records",
+              "label": "Datasets",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "Stable link ID",
+                  "widget": "string",
+                  "hint": "Use a unique short identifier, lowercase letters, numbers and hyphens. Keep it unchanged after publication.",
+                  "pattern": [
+                    "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                    "Use lowercase letters, numbers and hyphens."
+                  ]
+                },
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "subtitle",
+                  "label": "Subtitle",
+                  "widget": "string",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text"
+                },
+                {
+                  "name": "links",
+                  "label": "Website links",
+                  "widget": "list",
+                  "required": false,
+                  "default": [],
+                  "field": {
+                    "name": "url",
+                    "label": "URL",
+                    "widget": "string"
+                  }
+                },
+                {
+                  "name": "countries",
+                  "label": "Countries",
+                  "widget": "list"
+                },
+                {
+                  "name": "types",
+                  "label": "Resource types",
+                  "widget": "select",
+                  "multiple": true,
+                  "options": [
+                    "dataset",
+                    "text corpus",
+                    "digital collection"
+                  ]
+                },
+                {
+                  "name": "languages",
+                  "label": "Languages",
+                  "widget": "text",
+                  "default": ""
+                },
+                {
+                  "name": "materials",
+                  "label": "Materials",
+                  "widget": "list",
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "genres",
+                  "label": "Genres",
+                  "widget": "list",
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "formats",
+                  "label": "Formats",
+                  "widget": "list",
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "institutions",
+                  "label": "Institutions",
+                  "widget": "list",
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "contact",
+                  "label": "Contact",
+                  "widget": "string",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "publications",
+                  "label": "Publications",
+                  "widget": "list",
+                  "required": false,
+                  "default": []
+                },
+                {
+                  "name": "license",
+                  "label": "Licence",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "established",
+                  "label": "Established",
+                  "widget": "number",
+                  "required": false,
+                  "value_type": "int"
+                },
+                {
+                  "name": "image",
+                  "label": "Upload / replace image",
+                  "widget": "image",
+                  "required": false,
+                  "hint": "An upload replaces the current catalogue image. Existing images are retained when empty."
+                },
+                {
+                  "name": "thumbnail_alt",
+                  "label": "Image alternative text",
+                  "widget": "string",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "thumbnail_credit",
+                  "label": "Image credit",
+                  "widget": "string",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "collection",
+                  "label": "Collection",
+                  "widget": "hidden",
+                  "default": "datasets"
+                },
+                {
+                  "name": "related_resource",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "thumbnail",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "thumbnail_caption",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "thumbnail_label",
+                  "widget": "hidden",
+                  "required": false
+                },
+                {
+                  "name": "verified_on",
+                  "widget": "hidden",
+                  "required": false
+                }
+              ],
+              "collapsed": true,
+              "summary": "{{fields.title}}",
+              "label_singular": "Dataset"
+            },
+            {
+              "name": "schema_version",
+              "widget": "hidden",
+              "default": "1.0"
+            },
+            {
+              "name": "title",
+              "widget": "hidden",
+              "default": "Folklore datasets"
+            },
+            {
+              "name": "collection",
+              "widget": "hidden",
+              "default": "datasets"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "board",
+      "label": "Board",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "board",
+          "label": "Board",
+          "file": "content/board.json",
+          "fields": [
+            {
+              "name": "members",
+              "label": "Board members",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "Name",
+                  "widget": "string"
+                },
+                {
+                  "name": "role",
+                  "label": "Role",
+                  "widget": "string",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "affiliation",
+                  "label": "Affiliation",
+                  "widget": "string"
+                },
+                {
+                  "name": "email",
+                  "label": "Email",
+                  "widget": "string"
+                },
+                {
+                  "name": "photo",
+                  "label": "Portrait",
+                  "widget": "image"
+                }
+              ],
+              "collapsed": true,
+              "summary": "{{fields.name}}",
+              "hint": "Keep Co-Chairs first, followed by other members in surname order."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

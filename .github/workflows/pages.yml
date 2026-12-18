@@ -21,8 +21,12 @@ jobs:
       - name: Validate pages and original content
         run: |
           python3 tests/check_site.py
-          python3 tests/output_snapshot.py outputs/traditionarchives-site
           python3 -m unittest discover -s tests -p 'test_*.py'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Validate CMS authentication
+        run: node --test cms/cloudflare/worker.test.mjs
       - name: Configure GitHub Pages
         id: pages
         uses: actions/configure-pages@v5

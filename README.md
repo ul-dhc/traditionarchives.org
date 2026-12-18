@@ -1,6 +1,6 @@
 # Tradition Archives
 
-Static website, built with Python's standard library. The approved design, copy, public paths and interactions are preserved. Published through GitHub Pages. CMS authentication and editor forms will be configured separately.
+Static website, built with Python's standard library. The approved design, copy, public paths and interactions are preserved. Published through GitHub Pages. Decap CMS editor forms are available under `/admin/`; authentication setup and editor instructions are documented in [docs/CMS.md](docs/CMS.md).
 
 ## Build and preview
 
@@ -24,10 +24,11 @@ python3 tests/output_snapshot.py /private/tmp/traditionarchives-clean
 
 - `content/digital-resources.json`: 22 digital resource records.
 - `content/folklore-datasets.json`: 6 datasets.
-- `content/news-updates.json`, `news-metadata.json`: authored news and editorial metadata.
+- `content/news-updates.json`, `news-metadata.json`: authored news (`items`) and preserved editorial metadata.
+- `content/board.json`: editable Board members and portraits.
 - `content/archive-additions.json`, `archive_keys.json`: archive additions and stable links.
 - `content/fieldwork-images.json`: archival-photo pool and source/reuse metadata.
-- `content/imported/`: original website snapshots used by the legacy-content adapter. Existing archive descriptions, older news and Board content remain here until a separately reviewed structured-content migration.
+- `content/imported/`: original website snapshots used by the legacy-content adapter. Existing archive descriptions and older news remain here until a separately reviewed structured-content migration.
 - `src/templates/`: readable card and catalogue HTML templates; rendering values are escaped by the Python renderers.
 - `src/assets/`: maintained CSS and JavaScript. Subdirectories retain existing public asset URLs for compatibility.
 - `src/tradarch/`: page rendering, data validation and build orchestration.

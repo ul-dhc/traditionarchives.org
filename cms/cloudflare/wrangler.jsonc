@@ -1,0 +1,19 @@
+{
+  "name": "traditionarchives-cms-auth",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-18",
+  "workers_dev": true,
+  "vars": {
+    "CMS_ORIGIN": "https://dhc.lu.lv"
+  },
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": false
+    },
+    "traces": {
+      "enabled": false
+    }
+  }
+}

@@ -70,9 +70,11 @@ def build_experience(home, board, *, SOURCES, sections, clean, icon, page_link):
             intro += clean(source, "")
     # New notices are separate from the preserved original website texts.
     updates = Path(SOURCES).parent / "news-updates.json"
+    authored = []
     if updates.exists():
         additions = []
-        for item in json.loads(updates.read_text()):
+        authored = json.loads(updates.read_text())["items"]
+        for item in authored:
             heading = Tree(
                 '<h2 id="'
                 + escape(item["id"], quote=True)
@@ -83,18 +85,18 @@ def build_experience(home, board, *, SOURCES, sections, clean, icon, page_link):
             body = (
                 _outer(heading)
                 + '<p class="news-meta">'
-                + escape(item["meta"])
+                + escape(item.get("meta", ""))
                 + "</p><p>"
                 + escape(item["summary"])
                 + "</p>"
             )
-            if item.get("image"):
+            if item.get("image", {}).get("asset"):
                 art = item["image"]
                 body += (
                     '<figure class="news-event-art'
                     + (" news-event-photo" if art.get("kind") == "photograph" else "")
-                    + '"><img src="../assets/images/'
-                    + escape(art["asset"], quote=True)
+                    + '"><img src="'
+                    + escape(art["asset"] if art["asset"].startswith("/") else "../assets/images/" + art["asset"], quote=True)
                     + '" alt="'
                     + escape(art["alt"], quote=True)
                     + '" loading="lazy"><figcaption>'
@@ -130,7 +132,7 @@ def build_experience(home, board, *, SOURCES, sections, clean, icon, page_link):
                     + escape(a["label"])
                     + icon("arrow-up-right")
                     + "</a>"
-                    for a in item["links"]
+                    for a in item.get("links", [])
                 )
                 + "</div>"
             )
@@ -139,12 +141,21 @@ def build_experience(home, board, *, SOURCES, sections, clean, icon, page_link):
                     "title": item["title"],
                     "heading": heading,
                     "html": body,
-                    "meta": item["meta"],
+                    "meta": item.get("meta", ""),
                     "excerpt": item["summary"],
                 }
             )
         stories = additions + stories
     metadata = json.loads((Path(SOURCES).parent / "news-metadata.json").read_text())
+
+    for item in authored:
+        metadata[item["id"]] = {
+            "slug": item.get("slug") or item["id"],
+            "tags": item.get("tags", []),
+            "published_on": item.get("published_on", ""),
+            "title_label": item.get("title_label", ""),
+            "homepage": item.get("homepage", True),
+        }
 
     def news_categories(key):
         return "|".join(metadata[key].get("tags", []))
