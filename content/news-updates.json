@@ -59,7 +59,8 @@
         "CFP",
         "Conference"
       ],
-      "title_label": "#SIEF2027"
+      "title_label": "#SIEF2027",
+      "homepage": true
     },
     {
       "id": "folklore-creative-industries-bergen-2026",
@@ -86,7 +87,8 @@
       "slug": "folklore-creative-industries-bergen-2026",
       "tags": [
         "Workshop"
-      ]
+      ],
+      "homepage": true
     },
     {
       "id": "tradition-archives-in-motion-2026",
@@ -121,7 +123,8 @@
       "slug": "tradition-archives-in-motion",
       "tags": [
         "Conference"
-      ]
+      ],
+      "homepage": true
     }
   ]
 }

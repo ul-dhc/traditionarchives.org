@@ -66,6 +66,12 @@ The client ID is a public Worker variable. The client secret is stored only as
 an encrypted Cloudflare secret, and is never part of the repository.
 The exact callback is `https://traditionarchives-cms-auth.odd-band-83ae.workers.dev/callback`.
 
+The `ul-dhc` organization approved this OAuth App using its owner account.
+Personal account `sanitareins` was verified through a successful sign-in,
+loading the real content, saving a draft and creating the corresponding
+GitHub editorial pull request. The temporary test draft was closed without
+merging and its branch removed. No test item was published.
+
 Each editor must authorize the OAuth App at first sign-in and have repository
-write access. End-to-end login and editorial publishing should be verified
-after the first deployment of `/admin/`.
+write access. Publishing a real editorial change still triggers the existing
+GitHub Pages validation/deployment workflow.
