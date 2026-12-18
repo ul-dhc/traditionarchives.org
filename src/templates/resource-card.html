@@ -1,0 +1,20 @@
+<article class="catalogue-card" id="${resource_id}" data-card data-slug="${resource_id}" data-countries="${countries_json}" data-types="${types_json}" data-search="${search_text}">
+<a class="catalogue-card-main" href="#${resource_id}" data-open-resource-detail aria-expanded="false" aria-controls="resource-inline-detail" aria-label="View details: ${title_attribute}">
+<figure class="catalogue-image">${visual}</figure>
+<div class="catalogue-card-copy">
+<p class="catalogue-country">${country}</p>
+<h${heading_level}>${title}</h${heading_level}>
+<p class="catalogue-summary">${excerpt}</p>
+<p class="catalogue-type">${tags}</p>
+<span class="catalogue-more" aria-hidden="true" title="Open resource">${open_icon}</span>
+</div>
+</a>
+<template data-resource-detail>
+<div class="resource-detail-layout">
+<figure class="resource-detail-image">${detail_visual}</figure>
+<div class="resource-detail-copy">
+<p class="catalogue-country">${country}</p>
+<h2 id="resource-detail-title">${title}</h2>${detail_body}</div>
+</div>
+</template>
+</article>

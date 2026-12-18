@@ -1,0 +1,1590 @@
+[
+  {
+    "pid": "doi:10.18710/XH0KCE",
+    "api_url": "https://dataverse.no/api/datasets/:persistentId/?persistentId=doi%3A10.18710%2FXH0KCE",
+    "result": {
+      "status": "OK",
+      "data": {
+        "id": 18984,
+        "identifier": "XH0KCE",
+        "persistentUrl": "https://doi.org/10.18710/XH0KCE",
+        "protocol": "doi",
+        "authority": "10.18710",
+        "separator": "/",
+        "publisher": "DataverseNO",
+        "publicationDate": "2020-04-29",
+        "image_url": "https://dataverse.no/api/datasets/18984/logo",
+        "storageIdentifier": "S3://10.18710/XH0KCE",
+        "datasetType": "dataset",
+        "locks": [],
+        "latestVersion": {
+          "id": 3270,
+          "datasetId": 18984,
+          "datasetPersistentId": "doi:10.18710/XH0KCE",
+          "datasetType": "dataset",
+          "storageIdentifier": "S3://10.18710/XH0KCE",
+          "versionNumber": 1,
+          "internalVersionNumber": 5,
+          "versionMinorNumber": 1,
+          "versionState": "RELEASED",
+          "latestVersionPublishingState": "RELEASED",
+          "deaccessionLink": "",
+          "UNF": "UNF:6:rkn/3n1YhkiNX+ThDw22oQ==",
+          "lastUpdateTime": "2023-09-28T17:38:41Z",
+          "releaseTime": "2023-09-28T17:38:41Z",
+          "createTime": "2023-08-06T15:11:44Z",
+          "publicationDate": "2020-04-29",
+          "citationDate": "2020-04-29",
+          "license": {
+            "name": "CC0 1.0",
+            "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+            "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+            "rightsIdentifier": "CC0-1.0",
+            "rightsIdentifierScheme": "SPDX",
+            "schemeUri": "https://spdx.org/licenses/",
+            "languageCode": "en"
+          },
+          "fileAccessRequest": true,
+          "metadataBlocks": {
+            "citation": {
+              "displayName": "Citation Metadata",
+              "name": "citation",
+              "fields": [
+                {
+                  "typeName": "title",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Vestlandssegner"
+                },
+                {
+                  "typeName": "author",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "authorName": {
+                        "typeName": "authorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Bjørlykke, Bjørn"
+                      },
+                      "authorAffiliation": {
+                        "typeName": "authorAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Western Norway University of Applied Sciences"
+                      }
+                    },
+                    {
+                      "authorName": {
+                        "typeName": "authorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Økland, Nils Tore Gram"
+                      },
+                      "authorAffiliation": {
+                        "typeName": "authorAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Western Norway University of Applied Sciences"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "datasetContact",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "datasetContactName": {
+                        "typeName": "datasetContactName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Bjørlykke, Bjørn"
+                      },
+                      "datasetContactAffiliation": {
+                        "typeName": "datasetContactAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Western Norway University of Applied Sciences"
+                      },
+                      "datasetContactEmail": {
+                        "typeName": "datasetContactEmail",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "bjorn.bjorlykke@gmail.com"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "dsDescription",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "dsDescriptionValue": {
+                        "typeName": "dsDescriptionValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "<p>Datasettet som ligg til grunn for www.segner.no. Segner.no har sitt \nutgangspunkt i segndatabasen 'Segner i Sunnhordland' frå tidleg på 1990-talet, \nog var knytt til Norskseksjonen på Stord lærarhøgskule ved Bjørn Bjørlykke og \nNils Tore Gram Økland. Det var ein database som var mykje nytta i undervisning \nog praksis både i lærarutdanning og førskulelærarutdanning. Mange studentar \nvar òg med i innsamling av segner. </p>\n\n<p>Då Høgskulen Stord/Haugesund vart skipa i 1994, vart segnområdet utvida til Nord-Rogaland, Sunnhordland og Hardanger. Då Høgskulen Stord/Haugesund gjekk saman med andre høgskular på Vestlandet 2017, vart det naturleg å utvida segnområdet til heile Vestlandet. Arbeidet med å etablera 'Segner på Vestlandet', tok til i 2016, men enno ber segnsamlinga preg av sitt opphavlege kjerneområde. Sogn og Fjordane har no kome sterkt med i samlinga. Likeeins heile Ryfylke.</p>"
+                      },
+                      "dsDescriptionDate": {
+                        "typeName": "dsDescriptionDate",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "2020-04-27"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "subject",
+                  "multiple": true,
+                  "typeClass": "controlledVocabulary",
+                  "value": [
+                    "Arts and Humanities"
+                  ]
+                },
+                {
+                  "typeName": "keyword",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "keywordValue": {
+                        "typeName": "keywordValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "segn"
+                      }
+                    },
+                    {
+                      "keywordValue": {
+                        "typeName": "keywordValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "sagn"
+                      }
+                    },
+                    {
+                      "keywordValue": {
+                        "typeName": "keywordValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "legends"
+                      }
+                    },
+                    {
+                      "keywordValue": {
+                        "typeName": "keywordValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "folklore"
+                      }
+                    },
+                    {
+                      "keywordValue": {
+                        "typeName": "keywordValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "folkeminne"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "publication",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "publicationCitation": {
+                        "typeName": "publicationCitation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Segner.no"
+                      },
+                      "publicationIDType": {
+                        "typeName": "publicationIDType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "url"
+                      },
+                      "publicationIDNumber": {
+                        "typeName": "publicationIDNumber",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "https://segner.no/"
+                      },
+                      "publicationURL": {
+                        "typeName": "publicationURL",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "https://segner.no/"
+                      }
+                    },
+                    {
+                      "publicationCitation": {
+                        "typeName": "publicationCitation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Bjørlykke, B. & Økland, N. T. G. (2019). Segner som pedagogisk ressurs. Norsklæreren, 43(4), 55-61."
+                      },
+                      "publicationIDType": {
+                        "typeName": "publicationIDType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "url"
+                      },
+                      "publicationIDNumber": {
+                        "typeName": "publicationIDNumber",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "https://www.norskundervisning.no/norsklreren"
+                      },
+                      "publicationURL": {
+                        "typeName": "publicationURL",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "https://www.norskundervisning.no/norsklreren"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "language",
+                  "multiple": true,
+                  "typeClass": "controlledVocabulary",
+                  "value": [
+                    "Norwegian",
+                    "Norwegian Nynorsk"
+                  ]
+                },
+                {
+                  "typeName": "producer",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "producerName": {
+                        "typeName": "producerName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Western Norway University of Applied Sciences"
+                      },
+                      "producerAbbreviation": {
+                        "typeName": "producerAbbreviation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "HVL"
+                      },
+                      "producerURL": {
+                        "typeName": "producerURL",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "https://hvl.no/en/"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "contributor",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "contributorType": {
+                        "typeName": "contributorType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "Other"
+                      },
+                      "contributorName": {
+                        "typeName": "contributorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Flatberg, Per Arne"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "distributor",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "distributorName": {
+                        "typeName": "distributorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Western Norway University of Applied Sciences"
+                      },
+                      "distributorAffiliation": {
+                        "typeName": "distributorAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Western Norway University of Applied Sciences"
+                      },
+                      "distributorURL": {
+                        "typeName": "distributorURL",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "https://dataverse.no/dataverse/hvl"
+                      },
+                      "distributorLogoURL": {
+                        "typeName": "distributorLogoURL",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "https://dataverse.no/logos/6099/hvl_logo_engelsk.jpg"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "depositor",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Sletteland, Kjetil"
+                },
+                {
+                  "typeName": "dateOfDeposit",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "2020-04-27"
+                },
+                {
+                  "typeName": "dateOfCollection",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "dateOfCollectionStart": {
+                        "typeName": "dateOfCollectionStart",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "1990-01-01"
+                      },
+                      "dateOfCollectionEnd": {
+                        "typeName": "dateOfCollectionEnd",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "2019-12-31"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "kindOfData",
+                  "multiple": true,
+                  "typeClass": "primitive",
+                  "value": [
+                    "textual data"
+                  ]
+                }
+              ]
+            },
+            "geospatial": {
+              "displayName": "Geospatial Metadata",
+              "name": "geospatial",
+              "fields": [
+                {
+                  "typeName": "geographicCoverage",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "country": {
+                        "typeName": "country",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "Norway"
+                      },
+                      "state": {
+                        "typeName": "state",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Vestland"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "geographicUnit",
+                  "multiple": true,
+                  "typeClass": "primitive",
+                  "value": [
+                    "village"
+                  ]
+                }
+              ]
+            }
+          },
+          "files": [
+            {
+              "label": "00-README.txt",
+              "restricted": false,
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 18993,
+                "persistentId": "doi:10.18710/XH0KCE/C8ECBD",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/C8ECBD",
+                "filename": "00-README.txt",
+                "contentType": "text/plain",
+                "friendlyType": "Plain Text",
+                "filesize": 2014,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171bfdfcfd3-ca74bbf9332e",
+                "rootDataFileId": -1,
+                "md5": "3d7b6a7d8528c1fba4b34b44fd70797b",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "3d7b6a7d8528c1fba4b34b44fd70797b"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-28",
+                "publicationDate": "2020-04-29",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "00-segner-bilete.txt",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19048,
+                "persistentId": "doi:10.18710/XH0KCE/UMRRXX",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/UMRRXX",
+                "filename": "00-segner-bilete.txt",
+                "contentType": "text/plain",
+                "friendlyType": "Plain Text",
+                "filesize": 958,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078e37-66b42c4989cb",
+                "rootDataFileId": -1,
+                "md5": "3d20bb631910d3e2068b3e76ce95960e",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "3d20bb631910d3e2068b3e76ce95960e"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "1538134216_IMG_0641.JPG",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19052,
+                "persistentId": "doi:10.18710/XH0KCE/HSL4EZ",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/HSL4EZ",
+                "filename": "1538134216_IMG_0641.JPG",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 2135842,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078e5d-5b9c983e63d0",
+                "rootDataFileId": -1,
+                "md5": "e8d671a723f135b62f315450fe4d5eda",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "e8d671a723f135b62f315450fe4d5eda"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "1576703791_presten og klokkaren546.jpg",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19046,
+                "persistentId": "doi:10.18710/XH0KCE/AEFLE2",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/AEFLE2",
+                "filename": "1576703791_presten og klokkaren546.jpg",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 2839222,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078e93-5e0f46a5358c",
+                "rootDataFileId": -1,
+                "md5": "ff8f5d80a3efc98d12d99d590e91704b",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "ff8f5d80a3efc98d12d99d590e91704b"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "Agdesteinen 1.jpg",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19054,
+                "persistentId": "doi:10.18710/XH0KCE/ARDDSV",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/ARDDSV",
+                "filename": "Agdesteinen 1.jpg",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 25809,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078ea5-f04e1f4dc471",
+                "rootDataFileId": -1,
+                "md5": "6563086c54eff3b40bb33f82c9f6b11c",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "6563086c54eff3b40bb33f82c9f6b11c"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "Grudno.jpg",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19047,
+                "persistentId": "doi:10.18710/XH0KCE/QQDTNR",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/QQDTNR",
+                "filename": "Grudno.jpg",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 265508,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078eb0-1839d1221e10",
+                "rootDataFileId": -1,
+                "md5": "4bcb319033d52acb319c7949f993193e",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "4bcb319033d52acb319c7949f993193e"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "Hovaneset.jpg",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19050,
+                "persistentId": "doi:10.18710/XH0KCE/HM7BGQ",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/HM7BGQ",
+                "filename": "Hovaneset.jpg",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 169313,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078eb6-49eee5743e2f",
+                "rootDataFileId": -1,
+                "md5": "9cafb1a680c3c6b510a671147b8a5223",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "9cafb1a680c3c6b510a671147b8a5223"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "IMG_0057.JPG",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19042,
+                "persistentId": "doi:10.18710/XH0KCE/9MX6YU",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/9MX6YU",
+                "filename": "IMG_0057.JPG",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 3939947,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078ef0-b34c805a2880",
+                "rootDataFileId": -1,
+                "md5": "55e65d67f648bc3f1b6cf9923fc39f24",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "55e65d67f648bc3f1b6cf9923fc39f24"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "IMG_0058.JPG",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19045,
+                "persistentId": "doi:10.18710/XH0KCE/BETWR2",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/BETWR2",
+                "filename": "IMG_0058.JPG",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 3700358,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078f3d-2998ab93c3e3",
+                "rootDataFileId": -1,
+                "md5": "4cbf371386109ea359e475f779b4a653",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "4cbf371386109ea359e475f779b4a653"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "Jotulbrua.jpg",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19043,
+                "persistentId": "doi:10.18710/XH0KCE/7FDCOH",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/7FDCOH",
+                "filename": "Jotulbrua.jpg",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 169870,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078f56-347a54b1816d",
+                "rootDataFileId": -1,
+                "md5": "e95e35d399813862024ffcb9c2f1ae91",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "e95e35d399813862024ffcb9c2f1ae91"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "description": "Segner datasett, JSON, UTF-8",
+              "label": "segner.json",
+              "restricted": false,
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 18985,
+                "persistentId": "doi:10.18710/XH0KCE/4UNWRJ",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/4UNWRJ",
+                "filename": "segner.json",
+                "contentType": "application/json",
+                "friendlyType": "JSON",
+                "filesize": 6628132,
+                "description": "Segner datasett, JSON, UTF-8",
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171bb71a34d-7b487c0e6580",
+                "rootDataFileId": -1,
+                "md5": "63d5aa3240efc1c9ab3270e03a3c501a",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "63d5aa3240efc1c9ab3270e03a3c501a"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-27",
+                "publicationDate": "2020-04-29",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "description": "Segner datasett, CSV, UTF-8",
+              "label": "segner.tab",
+              "restricted": false,
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 18990,
+                "persistentId": "doi:10.18710/XH0KCE/WNY3HR",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/WNY3HR",
+                "filename": "segner.tab",
+                "contentType": "text/tab-separated-values",
+                "friendlyType": "Tab-Delimited",
+                "filesize": 6108399,
+                "description": "Segner datasett, CSV, UTF-8",
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171bbc5042e-423036e28c5c",
+                "originalFileFormat": "text/csv",
+                "originalFormatLabel": "Comma Separated Values",
+                "originalFileSize": 6092224,
+                "originalFileName": "segner.csv",
+                "UNF": "UNF:6:rkn/3n1YhkiNX+ThDw22oQ==",
+                "rootDataFileId": -1,
+                "md5": "e76936dba6b56fcf5db1d8afe98fc16d",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "e76936dba6b56fcf5db1d8afe98fc16d"
+                },
+                "tabularData": true,
+                "creationDate": "2020-04-27",
+                "publicationDate": "2020-04-29",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "Stolma-stovo.jpg",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19053,
+                "persistentId": "doi:10.18710/XH0KCE/48L1R7",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/48L1R7",
+                "filename": "Stolma-stovo.jpg",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 775520,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078f9d-ae722c6ec0e8",
+                "rootDataFileId": -1,
+                "md5": "9c12084662a8aced8be9ef6be7bb62c5",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "9c12084662a8aced8be9ef6be7bb62c5"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "Sylvsteinen.jpg",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19051,
+                "persistentId": "doi:10.18710/XH0KCE/NSD2VB",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/NSD2VB",
+                "filename": "Sylvsteinen.jpg",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 324019,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078fa8-25e973d721e5",
+                "rootDataFileId": -1,
+                "md5": "8839a5d4f3a46896b8781e4511161710",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "8839a5d4f3a46896b8781e4511161710"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "Tussaeikjo 1.jpg",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19041,
+                "persistentId": "doi:10.18710/XH0KCE/70GJFC",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/70GJFC",
+                "filename": "Tussaeikjo 1.jpg",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 428282,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078fb2-172b30b7891e",
+                "rootDataFileId": -1,
+                "md5": "81b631bfa8053876a043ca9f4ae992e9",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "81b631bfa8053876a043ca9f4ae992e9"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "Tussaeikjo 2.jpg",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19044,
+                "persistentId": "doi:10.18710/XH0KCE/DNI56G",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/DNI56G",
+                "filename": "Tussaeikjo 2.jpg",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 325045,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078fbb-0308b43c2658",
+                "rootDataFileId": -1,
+                "md5": "a7fe5b290751b5a8f3127a015e2572e8",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "a7fe5b290751b5a8f3127a015e2572e8"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            },
+            {
+              "label": "Tussaeikjo 3.jpg",
+              "restricted": false,
+              "directoryLabel": "media",
+              "version": 1,
+              "datasetVersionId": 3270,
+              "dataFile": {
+                "id": 19049,
+                "persistentId": "doi:10.18710/XH0KCE/PPRCAS",
+                "pidURL": "https://doi.org/10.18710/XH0KCE/PPRCAS",
+                "filename": "Tussaeikjo 3.jpg",
+                "contentType": "image/jpeg",
+                "friendlyType": "JPEG Image",
+                "filesize": 186757,
+                "storageIdentifier": "S3://uit-dataverseno-prod01:171c5078fc2-ae36f244602d",
+                "rootDataFileId": -1,
+                "md5": "13d130a52232d5ffa92358d492c63474",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "13d130a52232d5ffa92358d492c63474"
+                },
+                "tabularData": false,
+                "creationDate": "2020-04-29",
+                "publicationDate": "2020-04-29",
+                "directoryLabel": "media",
+                "lastUpdateTime": "2023-09-28T17:38:41Z",
+                "fileAccessRequest": true
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "pid": "doi:10.7910/DVN/MUYD7T",
+    "api_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi%3A10.7910%2FDVN%2FMUYD7T",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "pid": "doi:10.7910/DVN/ODIQMN",
+    "api_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi%3A10.7910%2FDVN%2FODIQMN",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "pid": "doi:10.7910/DVN/QKGBSE",
+    "api_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi%3A10.7910%2FDVN%2FQKGBSE",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "pid": "doi:10.7910/DVN/IXOHKB",
+    "api_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi%3A10.7910%2FDVN%2FIXOHKB",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "pid": "doi:10.7910/DVN/H51KV6",
+    "api_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi%3A10.7910%2FDVN%2FH51KV6",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "pid": "doi:10.57745/SINZFK",
+    "api_url": "https://entrepot.recherche.data.gouv.fr/api/datasets/:persistentId/?persistentId=doi%3A10.57745%2FSINZFK",
+    "result": {
+      "status": "OK",
+      "data": {
+        "id": 596537,
+        "identifier": "SINZFK",
+        "persistentUrl": "https://doi.org/10.57745/SINZFK",
+        "protocol": "doi",
+        "authority": "10.57745",
+        "publisher": "Recherche Data Gouv",
+        "publicationDate": "2024-12-20",
+        "storageIdentifier": "univ-lille://10.57745/SINZFK",
+        "metadataLanguage": "en",
+        "latestVersion": {
+          "id": 281715,
+          "datasetId": 596537,
+          "datasetPersistentId": "doi:10.57745/SINZFK",
+          "storageIdentifier": "univ-lille://10.57745/SINZFK",
+          "versionNumber": 1,
+          "versionMinorNumber": 1,
+          "versionState": "RELEASED",
+          "distributionDate": "2024-12-10",
+          "lastUpdateTime": "2026-06-09T13:03:02Z",
+          "releaseTime": "2026-06-09T13:03:02Z",
+          "createTime": "2025-12-08T09:57:29Z",
+          "publicationDate": "2024-12-20",
+          "citationDate": "2024-12-20",
+          "termsOfUse": "CC-BY-NC-SA-4.0",
+          "fileAccessRequest": false,
+          "metadataBlocks": {
+            "citation": {
+              "displayName": "Citation Metadata",
+              "name": "citation",
+              "fields": [
+                {
+                  "typeName": "title",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "The Digitised Dataset of Slovenian Folk Song Ballads"
+                },
+                {
+                  "typeName": "subtitle",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "404 Slovenian folk songs ballads with family themes, collected between the years 1819 and 1995"
+                },
+                {
+                  "typeName": "datasetContact",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "datasetContactName": {
+                        "typeName": "datasetContactName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Giraud, Mathieu"
+                      },
+                      "datasetContactAffiliation": {
+                        "typeName": "datasetContactAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "CNRS"
+                      },
+                      "datasetContactEmail": {
+                        "typeName": "datasetContactEmail",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "mathieu.giraud@univ-lille.fr"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "author",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "authorName": {
+                        "typeName": "authorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Borsan, Vanessa Nina"
+                      },
+                      "authorAffiliation": {
+                        "typeName": "authorAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Univ. Lille, CNRS, Centrale Lille, UMR 9189 CRIStAL, F-59000 Lille, France"
+                      },
+                      "authorIdentifierScheme": {
+                        "typeName": "authorIdentifierScheme",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "ORCID"
+                      },
+                      "authorIdentifier": {
+                        "typeName": "authorIdentifier",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "0000-0001-8421-4409"
+                      }
+                    },
+                    {
+                      "authorName": {
+                        "typeName": "authorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Kovačič, Mojca"
+                      },
+                      "authorAffiliation": {
+                        "typeName": "authorAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "ZRC SAZU Institute of Ethnomusicology, Slovenia"
+                      },
+                      "authorIdentifierScheme": {
+                        "typeName": "authorIdentifierScheme",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "ORCID"
+                      },
+                      "authorIdentifier": {
+                        "typeName": "authorIdentifier",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "0000-0003-2496-6881"
+                      }
+                    },
+                    {
+                      "authorName": {
+                        "typeName": "authorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Giraud, Mathieu"
+                      },
+                      "authorAffiliation": {
+                        "typeName": "authorAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Univ. Lille, CNRS, Centrale Lille, UMR 9189 CRIStAL, F-59000 Lille, France"
+                      },
+                      "authorIdentifierScheme": {
+                        "typeName": "authorIdentifierScheme",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "ORCID"
+                      },
+                      "authorIdentifier": {
+                        "typeName": "authorIdentifier",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "0000-0003-2741-8047"
+                      }
+                    },
+                    {
+                      "authorName": {
+                        "typeName": "authorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Pisk, Marjeta"
+                      },
+                      "authorAffiliation": {
+                        "typeName": "authorAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "ZRC SAZU Institute of Ethnomusicology, Slovenia"
+                      },
+                      "authorIdentifierScheme": {
+                        "typeName": "authorIdentifierScheme",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "ORCID"
+                      },
+                      "authorIdentifier": {
+                        "typeName": "authorIdentifier",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "0000-0001-9350-7481"
+                      }
+                    },
+                    {
+                      "authorName": {
+                        "typeName": "authorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Pesek, Matevž"
+                      },
+                      "authorAffiliation": {
+                        "typeName": "authorAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "University of Ljubljana, Faculty of computer and information science, Slovenia"
+                      },
+                      "authorIdentifierScheme": {
+                        "typeName": "authorIdentifierScheme",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "ORCID"
+                      },
+                      "authorIdentifier": {
+                        "typeName": "authorIdentifier",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "0000-0001-9101-0471"
+                      }
+                    },
+                    {
+                      "authorName": {
+                        "typeName": "authorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Marolt, Matija"
+                      },
+                      "authorAffiliation": {
+                        "typeName": "authorAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "University of Ljubljana, Faculty of computer and information science, Slovenia"
+                      },
+                      "authorIdentifierScheme": {
+                        "typeName": "authorIdentifierScheme",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "ORCID"
+                      },
+                      "authorIdentifier": {
+                        "typeName": "authorIdentifier",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "0000-0002-0619-8789"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "contributor",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "contributorType": {
+                        "typeName": "contributorType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "Data Manager"
+                      },
+                      "contributorName": {
+                        "typeName": "contributorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Leguy, Emmanuel"
+                      },
+                      "contributorAffiliation": {
+                        "typeName": "contributorAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Univ. Lille, CNRS, Centrale Lille, UMR 9189 CRIStAL, F-59000 Lille, France"
+                      },
+                      "contributorIdentifierScheme": {
+                        "typeName": "contributorIdentifierScheme",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "ORCID"
+                      },
+                      "contributorIdentifier": {
+                        "typeName": "contributorIdentifier",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "0000-0002-9415-4961"
+                      }
+                    },
+                    {
+                      "contributorType": {
+                        "typeName": "contributorType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "Researcher"
+                      },
+                      "contributorName": {
+                        "typeName": "contributorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Groult, Richard"
+                      },
+                      "contributorAffiliation": {
+                        "typeName": "contributorAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Univ Rouen Normandie, INSA Rouen Normandie, Université Le Havre Normandie, Normandie Univ LITIS UR 4108, F-76000 Rouen, France"
+                      },
+                      "contributorIdentifierScheme": {
+                        "typeName": "contributorIdentifierScheme",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "ORCID"
+                      },
+                      "contributorIdentifier": {
+                        "typeName": "contributorIdentifier",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "0000-0002-2704-6629"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "productionPlace",
+                  "multiple": true,
+                  "typeClass": "primitive",
+                  "value": [
+                    "Slovenia"
+                  ]
+                },
+                {
+                  "typeName": "distributor",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "distributorName": {
+                        "typeName": "distributorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Recherche Data Gouv"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "distributionDate",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "2024-12-10"
+                },
+                {
+                  "typeName": "dsDescription",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "dsDescriptionValue": {
+                        "typeName": "dsDescriptionValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "<h1 id=\"slovenian-folk-song-ballads\">Slovenian Folk Song Ballads</h1>\n<p><strong>404 Slovenian folk song ballads with family themes, collected between the years 1819 and 1995.</strong></p>\n<p>This dataset is an archive of the <strong>“Slovenian Folk Song Ballads”</strong> corpus (scores, measure maps, analyses, recordings, synchronizations, metadata). It provides both raw data and data for integration with the Dezrann music web platform: <a href=\"https://www.dezrann.net/explore/slovenian-folk-song-ballads\" class=\"uri\">https://www.dezrann.net/explore/slovenian-folk-song-ballads</a>.</p>\n<p>Family songs are <em>folk song ballads</em>, i.e., songs with relatively short but repetitive melodic sections through which the singer narrates a longer story through the lyrics. The melody and lyrics are known not to be fully dependent on each other, meaning, the same melody could be adapted for another lyric and vice versa. Thematically, they fall into the category of those that sing about <em>family destinies</em>, including several motifs from Slovenian, Slavic, and broader European themes. The content often focuses on describing the natural course of family life, from courtship to childbirth. The themes and motifs of family ballads (feudal, rural environment, the time of Turkish invasions, pilgrimages, etc.) revolve around socio-legal relations and both immediate and broader family matters in historical periods from which individual ballads originate.</p>\n<p>The collection of Slovenian folk song ballads contains transcribed field material collected by Slovenian ethnologists, folklorists, ethnomusicologists and various colleagues of <a href=\"https://gni.zrc-sazu.si/en\">Glasbenonarodopisni inštitut ZRC SAZU</a> spanning from the years 1819 to 1995. Categorized thematically as family ballads, this collection features 404 folk songs, and includes the initial verse of the lyrics, extensive metadata, and musical analysis, encompassing contours, harmony, and song structure (melody and lyric) (see <a href=\"https://hal.science/hal-04142315v1/file/2023-ismir-descriptors-pattern-matching.pdf\">(Borsan et al., 2023)</a> and (Borsan et al., under submission)). 23 of these songs have historical recordings.</p>\n<p><strong>License:</strong> CC-BY-NC-SA-4.0</p>\n<p><strong>Maintainers:</strong> Vanessa Nina Borsan <a href=\"mailto:vanessa@algomus.fr\" class=\"email\">vanessa@algomus.fr</a>, Mathieu Giraud <a href=\"mailto:mathieu@algomus.fr\" class=\"email\">mathieu@algomus.fr</a></p>\n<p><strong>References</strong></p>\n<ul>\n<li>(Borsan et al., submitted)</li>\n<li><a href=\"https://dx.doi.org/10.57745/SINZFK\" class=\"uri\">https://dx.doi.org/10.57745/SINZFK</a></li>\n<li><a href=\"https://www.algomus.fr/data\" class=\"uri\">https://www.algomus.fr/data</a></li>\n</ul>\n<p><strong>Dataset content</strong></p>\n<ul>\n<li><code>slovenian-folk-song-ballads.json</code>. Main archive catalog, with metadata, as described on <a href=\"https://doc.dezrann.net/metadata\" class=\"uri\">https://doc.dezrann.net/metadata</a></li>\n<li><code>score/</code>: Scores</li>\n<li><code>measure-map/</code>: Measure maps as defined by <a href=\"https://doi.org/10.1145/3625135.3625136\" class=\"uri\">https://doi.org/10.1145/3625135.3625136</a>,</li>\n<li><code>analysis/</code>: Analyses, in <code>.dez</code> format, as described on <a href=\"https://doc.dezrann.net/dez-format\" class=\"uri\">https://doc.dezrann.net/dez-format</a></li>\n<li><code>audio/</code>: Audio recordings</li>\n<li><code>synchro/</code>: Sychronizations between musical time and audio time, as described on <a href=\"https://doc.dezrann.net/synchro\" class=\"uri\">https://doc.dezrann.net/synchro</a></li>\n</ul>"
+                      },
+                      "dsDescriptionLanguage": {
+                        "typeName": "dsDescriptionLanguage",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "English"
+                      },
+                      "dsDescriptionDate": {
+                        "typeName": "dsDescriptionDate",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "2024"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "language",
+                  "multiple": true,
+                  "typeClass": "controlledVocabulary",
+                  "value": [
+                    "English",
+                    "Slovene"
+                  ]
+                },
+                {
+                  "typeName": "subject",
+                  "multiple": true,
+                  "typeClass": "controlledVocabulary",
+                  "value": [
+                    "Arts and Humanities",
+                    "Computer and Information Science"
+                  ]
+                },
+                {
+                  "typeName": "keyword",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "keywordValue": {
+                        "typeName": "keywordValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "music corpus"
+                      }
+                    },
+                    {
+                      "keywordValue": {
+                        "typeName": "keywordValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "folk songs"
+                      }
+                    },
+                    {
+                      "keywordValue": {
+                        "typeName": "keywordValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "ethnomusicology"
+                      }
+                    },
+                    {
+                      "keywordValue": {
+                        "typeName": "keywordValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "music annotation"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "kindOfData",
+                  "multiple": true,
+                  "typeClass": "controlledVocabulary",
+                  "value": [
+                    "Audiovisual",
+                    "Dataset",
+                    "Sound"
+                  ]
+                },
+                {
+                  "typeName": "kindOfDataOther",
+                  "multiple": true,
+                  "typeClass": "primitive",
+                  "value": [
+                    "Music analysis"
+                  ]
+                },
+                {
+                  "typeName": "dataOrigin",
+                  "multiple": true,
+                  "typeClass": "controlledVocabulary",
+                  "value": [
+                    "survey data",
+                    "analysis data",
+                    "audiovisual corpus"
+                  ]
+                },
+                {
+                  "typeName": "software",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "softwareName": {
+                        "typeName": "softwareName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Dezrann"
+                      },
+                      "softwareVersion": {
+                        "typeName": "softwareVersion",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "2024.12"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "publication",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "publicationRelationType": {
+                        "typeName": "publicationRelationType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "IsCitedBy"
+                      },
+                      "publicationCitation": {
+                        "typeName": "publicationCitation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Vanessa Nina Borsan, Mathieu Giraud, Richard Groult, Thierry Lecroq, Adding descriptors to melodies improves pattern matching: a study on Slovenian folk songs, ISMIR 2023"
+                      },
+                      "publicationIDType": {
+                        "typeName": "publicationIDType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "doi"
+                      },
+                      "publicationIDNumber": {
+                        "typeName": "publicationIDNumber",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "10.5281/zenodo.10265328"
+                      },
+                      "publicationURL": {
+                        "typeName": "publicationURL",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "https://dx.doi.org/10.5281/zenodo.10265328"
+                      }
+                    },
+                    {
+                      "publicationRelationType": {
+                        "typeName": "publicationRelationType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "IsSupplementTo"
+                      },
+                      "publicationCitation": {
+                        "typeName": "publicationCitation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Vanessa Nina Borsan, Mojca Kovačič, Mathieu Giraud, Marjeta Pisk,\nMatevž Pesek, Matija Marolt,Introducing the digitised dataset of Slovenian folk ballads, Ethnomusicological Forum, 1-32, 2025"
+                      },
+                      "publicationIDType": {
+                        "typeName": "publicationIDType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "doi"
+                      },
+                      "publicationIDNumber": {
+                        "typeName": "publicationIDNumber",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "10.1080/17411912.2025.2588780"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "timePeriodCovered",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "timePeriodCoveredStart": {
+                        "typeName": "timePeriodCoveredStart",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "1819"
+                      },
+                      "timePeriodCoveredEnd": {
+                        "typeName": "timePeriodCoveredEnd",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "1995"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "depositor",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Giraud, Mathieu"
+                },
+                {
+                  "typeName": "dateOfDeposit",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "2024-12-10"
+                }
+              ]
+            },
+            "geospatial": {
+              "displayName": "Geospatial Metadata",
+              "name": "geospatial",
+              "fields": [
+                {
+                  "typeName": "geographicCoverage",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "country": {
+                        "typeName": "country",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "Slovenia"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "socialscience": {
+              "displayName": "Social Science and Humanities Metadata",
+              "name": "socialscience",
+              "fields": []
+            },
+            "journal": {
+              "displayName": "Journal Metadata",
+              "name": "journal",
+              "fields": []
+            },
+            "semantics": {
+              "displayName": "Semantic resource",
+              "name": "semantics",
+              "fields": []
+            }
+          },
+          "files": [
+            {
+              "description": "Archive of the “Slovenian Folk Song Ballads” corpus (scores, measure maps, analyses, recordings, synchronizations, metadata). It provides both raw data and data for integration with the Dezrann music web platform.",
+              "label": "slovenian-folk-song-ballads.zip",
+              "restricted": false,
+              "version": 1,
+              "datasetVersionId": 281715,
+              "dataFile": {
+                "id": 597431,
+                "persistentId": "doi:10.57745/ETCSA1",
+                "pidURL": "https://doi.org/10.57745/ETCSA1",
+                "filename": "slovenian-folk-song-ballads.zip",
+                "contentType": "application/zip",
+                "filesize": 23346092,
+                "description": "Archive of the “Slovenian Folk Song Ballads” corpus (scores, measure maps, analyses, recordings, synchronizations, metadata). It provides both raw data and data for integration with the Dezrann music web platform.",
+                "storageIdentifier": "univ-lille://prod-univ-lille:193e362cff6-cc8adb38796c",
+                "rootDataFileId": -1,
+                "md5": "f5b352fc6321853ea18888b3b1279d84",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "f5b352fc6321853ea18888b3b1279d84"
+                },
+                "creationDate": "2024-12-20"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+]

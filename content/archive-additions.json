@@ -1,0 +1,268 @@
+[
+  {
+    "id": "ethno-folkloristic-archive-university-of-bergen",
+    "name": "Ethno-Folkloristic Archive, University of Bergen",
+    "original_name": "ETHNO-FOLKLORISTIC ARCHIVE, UNIVERSITY OF BERGEN",
+    "country": "Norway",
+    "country_code": "norway",
+    "path": "/archives/norway",
+    "key": "EFA",
+    "link_kind": "institution-abbreviation",
+    "link_source": "https://www4.uib.no/universitetsbiblioteket/spesialsamlingene/etno-folkloristisk-arkiv",
+    "native_name": "Etno-folkloristisk arkiv",
+    "locations": [
+      {
+        "city": "Bergen",
+        "lat": 60.39,
+        "lng": 5.32,
+        "precision": "city"
+      }
+    ],
+    "digital_resources": [
+      "samla-no"
+    ],
+    "verified_on": "2026-12-16",
+    "sources": [
+      "https://www4.uib.no/universitetsbiblioteket/spesialsamlingene/etno-folkloristisk-arkiv",
+      "https://www.uib.no/forskning/forskningsinfrastruktur/samla-digitalisering-av-norske-tradisjonsarkiv"
+    ],
+    "content_html": "<section><p>The Ethno-Folkloristic Archive (EFA) at the University of Bergen documents storytelling, traditions and everyday life from the nineteenth century onwards. It contains written records, photographs and sound recordings, with particular strengths in Western Norway.</p><h3>Collections</h3><p>The archive was established in the early 1970s, building on the Bergen Museum folklore collection founded in 1921 by Torleiv Hannaas. Its holdings include folktales, legends, songs, children’s culture, folk medicine and folk belief.</p><h3>Digital access</h3><p>Older EFA collections are available through <a href=\"https://samla.no\">SAMLA</a>, alongside the Norwegian Folklore Archive (NFS) and Norwegian Ethnological Research (NEG). The University of Bergen led the SAMLA project, and its University Library is responsible for technical development. Some material has access restrictions.</p><h3>Web</h3><p><a href=\"https://www4.uib.no/universitetsbiblioteket/spesialsamlingene/etno-folkloristisk-arkiv\">Archive website</a><br><a href=\"https://www.uib.no/forskning/forskningsinfrastruktur/samla-digitalisering-av-norske-tradisjonsarkiv\">SAMLA project and partner institutions</a></p><h3>Email</h3><p><a href=\"mailto:efa@uib.no\">efa@uib.no</a></p></section>"
+  },
+  {
+    "id": "institute-for-language-and-folklore",
+    "name": "Institute for Language and Folklore (Isof)",
+    "original_name": "INSTITUTE FOR LANGUAGE AND FOLKLORE (ISOF)",
+    "native_name": "Institutet för språk och folkminnen",
+    "country": "Sweden",
+    "country_code": "sweden",
+    "path": "/archives/sweden",
+    "key": "ISOF",
+    "link_kind": "short-name",
+    "link_source": "https://www.isof.se/om-oss/om-myndigheten/vara-arkiv",
+    "locations": [
+      {
+        "city": "Uppsala",
+        "lat": 59.86,
+        "lng": 17.64,
+        "precision": "city"
+      },
+      {
+        "city": "Göteborg",
+        "lat": 57.71,
+        "lng": 11.97,
+        "precision": "city"
+      }
+    ],
+    "verified_on": "2026-12-16",
+    "sources": [
+      "https://www.isof.se/om-oss/om-myndigheten/vara-arkiv",
+      "https://www.isof.se/om-oss/om-myndigheten/vara-arkiv/besok-vara-arkiv-och-bibliotek/arkiv-och-bibliotek-i-uppsala",
+      "https://www.isof.se/om-oss/om-myndigheten/vara-arkiv/besok-vara-arkiv-och-bibliotek/arkiv-och-bibliotek-i-goteborg",
+      "https://www.isof.se/folkminnen/folke"
+    ],
+    "content_html": "<section><p>The Institute for Language and Folklore (Isof) preserves and researches Sweden’s dialects, folklore and names.</p><h3>Collections</h3><p>Its holdings document everyday life, traditions, folk belief, oral narratives and language. The archives and reference libraries welcome researchers in Uppsala and Göteborg; Isof also holds collections associated with Lund and Umeå.</p><h3>Access</h3><p>Arrange visits with the relevant archive. Selected folklore records, questionnaires and recordings are available through the Folke digital archive service.</p><h3>Web</h3><p><a href=\"https://www.isof.se/om-oss/om-myndigheten/vara-arkiv\">Archive overview</a><br><a href=\"https://www.isof.se/om-oss/om-myndigheten/vara-arkiv/besok-vara-arkiv-och-bibliotek/arkiv-och-bibliotek-i-uppsala\">Archive and library in Uppsala</a><br><a href=\"https://www.isof.se/om-oss/om-myndigheten/vara-arkiv/besok-vara-arkiv-och-bibliotek/arkiv-och-bibliotek-i-goteborg\">Archive and library in Göteborg</a><br><a href=\"https://www.isof.se/folkminnen/folke\">Folke</a></p><h3>Email</h3><p><a href=\"mailto:uppsala@isof.se\">uppsala@isof.se</a><br><a href=\"mailto:goteborg@isof.se\">goteborg@isof.se</a></p></section>"
+  },
+  {
+    "id": "cork-folklore-project",
+    "name": "Cork Folklore Project",
+    "original_name": "CORK FOLKLORE PROJECT",
+    "native_name": "Tionscadal Béaloidis Chorcaí",
+    "country": "Ireland",
+    "country_code": "ireland",
+    "path": "/archives/ireland",
+    "key": "CFP",
+    "link_kind": "short-name",
+    "link_source": "https://www.ucc.ie/en/future-humanities/researchclustersandcentres/thecorkfolkloreproject/",
+    "locations": [
+      {
+        "city": "Cork",
+        "lat": 51.9,
+        "lng": -8.47,
+        "precision": "city"
+      }
+    ],
+    "verified_on": "2026-12-16",
+    "sources": [
+      "https://www.ucc.ie/en/future-humanities/researchclustersandcentres/thecorkfolkloreproject/",
+      "https://corkfolklore.org/",
+      "https://corkfolklore.org/archivecatalolgue/welcome",
+      "https://www.corkmemorymap.org/"
+    ],
+    "content_html": "<section><p>The Cork Folklore Project is a community-based oral history archive, founded in 1996 in partnership with University College Cork and community organisations.</p><h3>Collections</h3><p>Recorded interviews document everyday experience, work, play, migration, traditions and social change in Cork. The project works with local communities to collect, preserve and share oral testimony.</p><h3>Access</h3><p>Explore its online catalogue and Cork Memory Map. Contact the project for research enquiries and access to recordings. Clíona O’Carroll is its Research Director.</p><h3>Web</h3><p><a href=\"https://www.ucc.ie/en/future-humanities/researchclustersandcentres/thecorkfolkloreproject/\">University College Cork profile</a><br><a href=\"https://corkfolklore.org/\">Project website</a><br><a href=\"https://corkfolklore.org/archivecatalolgue/welcome\">Online catalogue</a><br><a href=\"https://www.corkmemorymap.org/\">Cork Memory Map</a></p><h3>Email</h3><p><a href=\"mailto:folklorearchive@gmail.com\">folklorearchive@gmail.com</a></p></section>",
+    "board_connections": [
+      "Clíona O’Carroll"
+    ]
+  },
+  {
+    "id": "ucc-folklore-ethnology-archive",
+    "name": "University College Cork Folklore and Ethnology Archive",
+    "original_name": "UNIVERSITY COLLEGE CORK FOLKLORE AND ETHNOLOGY ARCHIVE",
+    "native_name": "",
+    "country": "Ireland",
+    "country_code": "ireland",
+    "path": "/archives/ireland",
+    "key": "UCCFEA",
+    "link_kind": "short-name",
+    "link_source": "https://www.ucc.ie/en/bealoideas/research/archives/departmentarchive/",
+    "locations": [
+      {
+        "city": "Cork",
+        "lat": 51.9,
+        "lng": -8.47,
+        "precision": "city"
+      }
+    ],
+    "verified_on": "2026-12-16",
+    "sources": [
+      "https://www.ucc.ie/en/bealoideas/research/archives/departmentarchive/"
+    ],
+    "content_html": "<section><p>The University College Cork Folklore and Ethnology Archive is a research facility within the university’s Department of Folklore and Ethnology.</p><h3>Collections</h3><p>Multimedia holdings include fieldwork by staff and students and material from external depositors, covering rural and urban folklore, folklife and popular culture.</p><h3>Access</h3><p>The departmental website links to a sound-recording catalogue created from the analogue reel-to-reel and cassette collections. Archival material can be consulted on site. This departmental archive is distinct from the Cork Folklore Project.</p><h3>Web</h3><p><a href=\"https://www.ucc.ie/en/bealoideas/research/archives/departmentarchive/\">Departmental archive and catalogue</a></p><h3>Email</h3><p><a href=\"mailto:Bealoideas.Folklore@ucc.ie\">Bealoideas.Folklore@ucc.ie</a></p></section>"
+  },
+  {
+    "id": "zpkm-deutsches-volksliedarchiv",
+    "name": "Centre for Popular Culture and Music – German Folk Song Archive",
+    "original_name": "CENTRE FOR POPULAR CULTURE AND MUSIC – GERMAN FOLK SONG ARCHIVE",
+    "native_name": "Zentrum für Populäre Kultur und Musik – Deutsches Volksliedarchiv",
+    "country": "Germany",
+    "country_code": "germany",
+    "path": "/archives/germany",
+    "key": "ZPKM",
+    "link_kind": "short-name",
+    "link_source": "https://uni-freiburg.de/zpkm/sammlungen/",
+    "locations": [
+      {
+        "city": "Freiburg im Breisgau",
+        "lat": 47.999,
+        "lng": 7.842,
+        "precision": "city"
+      }
+    ],
+    "verified_on": "2026-12-16",
+    "sources": [
+      "https://uni-freiburg.de/zpkm/sammlungen/",
+      "https://uni-freiburg.de/zpkm/recherche/",
+      "https://uni-freiburg.de/ekw/mueske/"
+    ],
+    "content_html": "<section><p>The Centre for Popular Culture and Music (ZPKM) at the University of Freiburg preserves research collections on popular musical culture, including the German Folk Song Archive founded in 1914.</p><h3>Collections</h3><p>The German Folk Song Archive holds traditional and popular songs, fieldwork records and historical song broadsides. The centre also maintains musical-theatre, popular-music and audio-equipment collections.</p><h3>Access</h3><p>Contact the library before visiting the reading room. The centre’s research guide explains catalogue and digital access options, including digitised song records and broadsides.</p><h3>Web</h3><p><a href=\"https://uni-freiburg.de/zpkm/sammlungen/\">Collections</a><br><a href=\"https://uni-freiburg.de/zpkm/recherche/\">Research and digital access</a></p><h3>Email</h3><p><a href=\"mailto:bibliothek@zpkm.uni-freiburg.de\">bibliothek@zpkm.uni-freiburg.de</a></p></section>",
+    "board_connections": [
+      "Johannes Müske"
+    ]
+  },
+  {
+    "id": "elte-folklore-department-archive",
+    "name": "ELTE Department of Folklore Archive",
+    "original_name": "ELTE DEPARTMENT OF FOLKLORE ARCHIVE",
+    "native_name": "ELTE BTK Folklore Tanszék Archívum",
+    "country": "Hungary",
+    "country_code": "hungary",
+    "path": "/archives/hungary",
+    "key": "ELTE-Folklore",
+    "link_kind": "short-name",
+    "link_source": "https://folklorearchive.elte.hu/kide/",
+    "locations": [
+      {
+        "city": "Budapest",
+        "lat": 47.498,
+        "lng": 19.04,
+        "precision": "city"
+      }
+    ],
+    "verified_on": "2026-12-16",
+    "sources": [
+      "https://folklorearchive.elte.hu/kide/",
+      "https://www.btk.elte.hu/szervezetek/folklore-tanszek",
+      "https://nomadit.co.uk/conference/sief2023/paper/70834",
+      "https://folklorearchive.elte.hu/kide/item-set/243"
+    ],
+    "content_html": "<section><p>The Department of Folklore at Eötvös Loránd University maintains a folklore archive built from departmental fieldwork and related material.</p><h3>Collections</h3><p>Its physical archive includes fieldwork manuscripts. The public Kide collection presents interviews, manuscripts, digital photographs and historical family photographs associated with fieldwork in Kide.</p><h3>Access</h3><p>Consult the department for archival research. The Kide site provides online collection records; parts of its introductory documentation are unfinished. Emese Ilyefalvi described the departmental archive’s digital development at SIEF2023 and is credited as a contributor to the Kide historical photograph collection.</p><h3>Web</h3><p><a href=\"https://folklorearchive.elte.hu/kide/\">Kide digital collections</a><br><a href=\"https://www.btk.elte.hu/szervezetek/folklore-tanszek\">Department of Folklore</a><br><a href=\"https://nomadit.co.uk/conference/sief2023/paper/70834\">Archive development presentation</a></p></section>",
+    "board_connections": [
+      "Emese Ilyefalvi"
+    ]
+  },
+  {
+    "id": "goitein-yemenite-ethnographic-archive",
+    "name": "S. D. Goitein’s Yemenite Ethnographic Archive",
+    "original_name": "S. D. GOITEIN’S YEMENITE ETHNOGRAPHIC ARCHIVE",
+    "native_name": "",
+    "country": "Israel",
+    "country_code": "israel",
+    "path": "/archives/israel",
+    "key": "Goitein",
+    "link_kind": "short-name",
+    "link_source": "https://rosenzweig.huji.ac.il/people/tom-fogel",
+    "locations": [
+      {
+        "city": "Jerusalem",
+        "lat": 31.77,
+        "lng": 35.22,
+        "precision": "city"
+      }
+    ],
+    "verified_on": "2026-12-16",
+    "sources": [
+      "https://rosenzweig.huji.ac.il/people/tom-fogel",
+      "https://www.nli.org.il/en/discover/archives/archives-list",
+      "https://jsai.huji.ac.il/sites/default/files/jsai/files/toc_53_2022.pdf"
+    ],
+    "content_html": "<section><p>S. D. Goitein’s Yemenite ethnographic research materials are preserved in Jerusalem, including holdings at the Ben-Zvi Institute and the National Library of Israel.</p><h3>Collections</h3><p>The Ben-Zvi holdings include transcribed Yemenite Arabic narratives, folksongs, proverbs, tales and documentation of Goitein’s research with informants and assistants.</p><h3>Access</h3><p>Tom Fogel’s Hebrew University profile documents his research and cataloguing work with both holdings. Consult the holding institution for access; these links do not imply unrestricted online access to the full ethnographic archive.</p><h3>Web</h3><p><a href=\"https://rosenzweig.huji.ac.il/people/tom-fogel\">Research and archive description</a><br><a href=\"https://www.nli.org.il/en/discover/archives/archives-list\">National Library archive listings</a><br><a href=\"https://jsai.huji.ac.il/sites/default/files/jsai/files/toc_53_2022.pdf\">Study of the Yemenite archive</a></p></section>",
+    "board_connections": [
+      "Tom Fogel"
+    ]
+  },
+  {
+    "id": "repository-of-ethnographic-material",
+    "name": "Repository of Ethnographic Material, Institute of Latvian History",
+    "original_name": "REPOSITORY OF ETHNOGRAPHIC MATERIAL, INSTITUTE OF LATVIAN HISTORY",
+    "native_name": "Etnogrāfisko materiālu krātuve",
+    "country": "Latvia",
+    "country_code": "latvia",
+    "path": "/archives/latvia",
+    "key": "LVI-EMK",
+    "link_kind": "short-name",
+    "link_source": "https://www.lvi.lu.lv/en/repositories-and-laboratory/repository-of-ethnographic-material/",
+    "locations": [
+      {
+        "city": "Riga",
+        "lat": 56.95,
+        "lng": 24.11,
+        "precision": "city"
+      }
+    ],
+    "verified_on": "2026-12-16",
+    "sources": [
+      "https://www.lvi.lu.lv/en/repositories-and-laboratory/repository-of-ethnographic-material/",
+      "https://www.lvi.lu.lv/en/repositories-and-laboratory/repository-of-ethnographic-material/translate-to-english-fondu-raditaji/"
+    ],
+    "content_html": "<section><p>The Repository of Ethnographic Material at the Institute of Latvian History, University of Latvia, preserves sources collected through ethnographic fieldwork since 1947.</p><h3>Collections</h3><p>Field notes, drawings, photographs, negatives and documents cover traditional material culture, rural lifeways, vernacular architecture, dress, food, occupations, family and seasonal traditions, and folk applied art.</p><h3>Access</h3><p>Electronic collection inventories are organised by Latvia’s historical regions. Consult the repository’s rules and arrange access to the original material or send a research enquiry.</p><h3>Web</h3><p><a href=\"https://www.lvi.lu.lv/en/repositories-and-laboratory/repository-of-ethnographic-material/\">Repository website</a><br><a href=\"https://www.lvi.lu.lv/en/repositories-and-laboratory/repository-of-ethnographic-material/translate-to-english-fondu-raditaji/\">Collection inventories</a></p><h3>Email</h3><p><a href=\"mailto:boldane@lu.lv\">boldane@lu.lv</a><br><a href=\"mailto:ilze.ulmane@lu.lv\">ilze.ulmane@lu.lv</a></p></section>"
+  },
+  {
+    "id": "university-of-alberta-archives",
+    "name": "University of Alberta Archives",
+    "original_name": "UNIVERSITY OF ALBERTA ARCHIVES",
+    "native_name": "",
+    "country": "Canada",
+    "country_code": "canada",
+    "path": "/archives/canada",
+    "key": "UAlberta-Archives",
+    "link_kind": "short-name",
+    "link_source": "https://library.ualberta.ca/archives",
+    "locations": [
+      {
+        "city": "Edmonton",
+        "lat": 53.55,
+        "lng": -113.49,
+        "precision": "city"
+      }
+    ],
+    "verified_on": "2026-12-16",
+    "sources": [
+      "https://library.ualberta.ca/archives",
+      "https://library.ualberta.ca/archives/contact",
+      "https://www.ualberta.ca/en/kule-folklore-centre/news/2023/august/web-optimized-kule-folklore-centre-annual-report-2022-23-2.pdf"
+    ],
+    "content_html": "<section><p>The University of Alberta Archives is the official repository for the university’s permanently valuable records and institutional memory.</p><h3>Collections</h3><p>Its holdings document the university’s activities and history. This institutional archive is distinct from the Bohdan Medwidsky Ukrainian Folklore Archives, which has its own entry in this directory.</p><h3>Access</h3><p>Consult the archives website and contact the archives team for research and access. Maryna Chernyavska is listed as Digital Archivist; her earlier role at the Ukrainian Folklore Archives ended in 2022.</p><h3>Web</h3><p><a href=\"https://library.ualberta.ca/archives\">Archive website</a><br><a href=\"https://library.ualberta.ca/archives/contact\">Research enquiries and staff</a></p><h3>Email</h3><p><a href=\"mailto:archives@ualberta.ca\">archives@ualberta.ca</a></p></section>",
+    "board_connections": [
+      "Maryna Chernyavska"
+    ]
+  }
+]

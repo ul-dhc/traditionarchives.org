@@ -1,0 +1,119 @@
+/* Living Record: expressive editorial composition, with the original copy. */
+body[data-direction] main.landing{--editorial-deep:#174c49;--editorial-wash:#e8eeea}
+body[data-direction] .landing-hero-wrap{padding-bottom:88px}
+body[data-direction] .landing-hero-wrap .hero-image{aspect-ratio:2.7/1}
+body[data-direction] .landing-section{padding-block:90px 100px}
+body[data-direction] .landing-heading{margin-bottom:48px}
+body[data-direction] .landing-heading h2{
+ font-family:Arial,Helvetica,sans-serif;font-size:clamp(3.2rem,6.6vw,6.3rem);
+ font-weight:650;letter-spacing:-.065em;line-height:.98;
+}
+body[data-direction] .landing-section#news{background:var(--paper)}
+body[data-direction] .landing-section#news .section-inner{border-top:1px solid var(--line);padding-top:48px}
+body[data-direction] .news-preview-grid{
+ grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+ column-gap:9%;row-gap:32px;
+}
+body[data-direction] .news-preview:first-child{grid-row:span 2;padding-right:5%}
+body[data-direction] .news-preview:first-child h3{
+ font-size:clamp(2.4rem,4.2vw,4.2rem);line-height:1.04;max-width:19ch;
+}
+body[data-direction] .news-preview:not(:first-child) h3{font-size:clamp(1.6rem,2.1vw,2.05rem);max-width:30ch}
+body[data-direction] .news-preview:not(:first-child) p{max-width:48ch}
+body[data-direction] .news-preview:nth-child(3){border-top:1px solid var(--line);padding-top:30px}
+body[data-direction] .news-preview .text-link{margin-top:0;padding-top:18px}
+body[data-direction] .news-preview:first-child .news-meta{margin-top:24px}
+body[data-direction] .news-preview:first-child>p:not(.news-meta){margin-top:22px;max-width:44ch}
+body[data-direction] .landing-section#about{padding-block:100px 110px;background:var(--band-news)}
+body[data-direction] .landing-section#about .section-inner,
+body[data-direction] .landing-section#contacts .section-inner{
+ display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:8%;align-items:start;
+}
+body[data-direction] .landing-section#about .landing-heading,
+body[data-direction] .landing-section#contacts .landing-heading{margin:0}
+body[data-direction] .landing-section#about .section-body{max-width:65ch;padding-top:6px}
+body[data-direction] .landing-section#about .about-intro p{-webkit-line-clamp:6;margin-bottom:0}
+body[data-direction] .landing-section#about .section-more{margin-top:24px}
+body[data-direction] .landing-section#board{background:var(--paper);padding-block:96px 110px}
+body[data-direction] .landing-section#board .landing-heading{margin-bottom:32px}
+body[data-direction] .landing-section#board .board-section>.eyebrow{margin-bottom:30px;color:var(--accent)}
+body[data-direction] .landing-section#board .people-grid{gap:54px 5%}
+body[data-direction] .landing-section#board .portrait-frame{overflow:hidden;background:var(--photo-bg)}
+body[data-direction] .landing-section#board .person-photo{max-width:none;aspect-ratio:1/1;transition:transform .35s ease}
+body[data-direction] .landing-section#board .person:hover .person-photo{transform:scale(1.025)}
+body[data-direction] .landing-section#board .person-name{font-size:clamp(1.35rem,1.8vw,1.85rem);letter-spacing:-.04em;margin-top:22px}
+body[data-direction] .landing-section#board .section-more{margin-top:40px}
+body[data-direction] .landing-section#resources{background:var(--band-news);padding-block:90px 104px}
+body[data-direction] .resource-paths{gap:7%}
+body[data-direction] .resource-path{padding:0;min-width:0}
+body[data-direction] .resource-visual{
+ height:240px;display:flex;align-items:center;justify-content:center;margin-bottom:30px;overflow:hidden;
+}
+body[data-direction] .resource-visual-digital{background:#f6f4ef}
+body[data-direction] .resource-visual-digital img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+body[data-direction] .resource-path:hover .resource-visual-digital img{transform:scale(1.025)}
+body[data-direction] .resource-visual-book{background:var(--band-board)}
+body[data-direction] .resource-visual-book img{width:auto;height:202px;max-width:90%;object-fit:contain;box-shadow:0 10px 24px #25241f24;transform:none;transition:transform .3s ease}
+body[data-direction] .resource-path:hover .resource-visual-book img{transform:translateY(-3px)}
+body[data-direction] .resource-path h3{font-size:clamp(2.3rem,3.8vw,3.65rem);max-width:16ch;margin-block:18px;line-height:1.06}
+body[data-direction] .resource-path p:not(.eyebrow){min-height:3.1em}
+body[data-direction] .landing-section#contacts{
+ background:var(--editorial-deep);color:#fcfbf8;--ink:#fcfbf8;--accent:#d2e8de;--muted:#d2ddd7;
+ padding-block:92px 100px;
+}
+body[data-direction] .landing-section#contacts .section-body{padding-top:6px}
+body[data-direction] .landing-section#contacts .prose{font-family:Arial,Helvetica,sans-serif;font-size:1.0625rem;line-height:1.55}
+body[data-direction] .landing-section#contacts .prose p{margin-bottom:1.25em}
+body[data-direction] .landing-section#contacts a{color:var(--accent)}
+body[data-direction] .landing-section#contacts a:focus-visible{outline-color:var(--accent)}
+:root[data-theme="dark"] body[data-direction] main.landing{--editorial-deep:#153e3b;--editorial-wash:#263b35}
+@media(max-width:1050px){
+ body[data-direction] .landing-heading h2{font-size:clamp(3rem,7vw,5rem)}
+ body[data-direction] .news-preview-grid{column-gap:6%}
+ body[data-direction] .landing-section#about .section-inner,body[data-direction] .landing-section#contacts .section-inner{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:6%}
+ body[data-direction] .resource-visual{height:210px}
+ body[data-direction] .resource-visual-book img{height:176px}
+}
+@media(max-width:760px){
+ body[data-direction] .landing-hero-wrap{padding-bottom:40px}
+ body[data-direction] .landing-hero-wrap .hero-image{aspect-ratio:1.35/1}
+ body[data-direction] .landing-section{padding-block:56px 64px}
+ body[data-direction] .landing-heading{margin-bottom:32px}
+ body[data-direction] .landing-heading h2{font-size:clamp(3rem,12vw,4.8rem)}
+ body[data-direction] .landing-section#news{padding-top:18px}
+ body[data-direction] .landing-section#news .section-inner{padding-top:34px}
+ body[data-direction] .news-preview-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+ body[data-direction] .news-preview:first-child{grid-row:auto;padding:0 0 28px;border-bottom:1px solid var(--line)}
+ body[data-direction] .news-preview:first-child h3{font-size:2.65rem;max-width:22ch}
+ body[data-direction] .news-preview:not(:first-child) h3{font-size:1.8rem}
+ body[data-direction] .news-preview:nth-child(3){padding-top:28px}
+ body[data-direction] .landing-section#about,body[data-direction] .landing-section#board,body[data-direction] .landing-section#resources,body[data-direction] .landing-section#contacts{padding-block:60px 68px}
+ body[data-direction] .landing-section#about .section-inner,body[data-direction] .landing-section#contacts .section-inner{grid-template-columns:minmax(0,1fr);gap:30px}
+ body[data-direction] .landing-section#about .section-body,body[data-direction] .landing-section#contacts .section-body{padding-top:0}
+ body[data-direction] .landing-section#about .about-intro p{-webkit-line-clamp:6}
+ body[data-direction] .landing-section#board .person-name{font-size:1.45rem;margin-top:18px}
+ body[data-direction] .landing-section#board .people-grid{gap:40px 24px}
+ body[data-direction] .resource-paths{gap:48px}
+ body[data-direction] .resource-visual{height:210px;margin-bottom:24px}
+ body[data-direction] .resource-path h3{font-size:2.6rem}
+ body[data-direction] .resource-path p:not(.eyebrow){min-height:0}
+}
+@media(prefers-reduced-motion:reduce){body[data-direction] main.landing *{transition:none!important;animation:none!important}}
+
+/* Approved immersive multimodal archive graph. */
+body[data-direction] .resource-visual-digital{position:relative;background:#081d27;isolation:isolate;height:auto;aspect-ratio:1}
+.resource-visual-digital canvas{display:block;width:100%;height:100%}
+body[data-direction] .resource-visual-book{height:auto;aspect-ratio:1}
+body[data-direction] .resource-visual-book img{width:62%;height:auto;max-height:80%;max-width:80%;object-fit:contain}
+
+/* Small section headings remain recognisable at every viewport. */
+body[data-direction] .landing .board-section>.eyebrow,
+body[data-direction] .landing .resource-path>.eyebrow,
+body[data-direction] .landing .hero-copy>.eyebrow{
+ font-size:1.05rem;line-height:1.45;font-weight:650;letter-spacing:.065em;
+}
+@media(max-width:760px){
+ body[data-direction] .landing .board-section>.eyebrow,
+ body[data-direction] .landing .resource-path>.eyebrow,
+ body[data-direction] .landing .hero-copy>.eyebrow{font-size:1rem}
+}

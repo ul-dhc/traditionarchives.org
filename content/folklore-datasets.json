@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "title": "Folklore datasets",
+  "collection": "datasets",
+  "records": [
+    {
+      "thumbnail": "",
+      "contact": "",
+      "publications": [],
+      "established": null,
+      "collection": "datasets",
+      "types": [
+        "dataset"
+      ],
+      "verified_on": "2026-12-16",
+      "id": "uganke",
+      "title": "Collection of Slovenian riddles Uganke 1.0",
+      "subtitle": "Slovenian folklore riddles",
+      "description": "A corpus of 2,790 Slovenian riddles from fieldwork, manuscripts, newspapers, journals and printed collections, with questions, answers, sources and linguistic annotation.",
+      "links": [
+        "https://www.clarin.si/repository/xmlui/handle/11356/2023"
+      ],
+      "countries": [
+        "Slovenia"
+      ],
+      "languages": "Slovenian.",
+      "materials": [
+        "texts",
+        "metadata"
+      ],
+      "genres": [
+        "folk riddles"
+      ],
+      "formats": [
+        "TEI",
+        "TSV",
+        "CoNLL-U",
+        "vertical corpus"
+      ],
+      "license": "CC BY 4.0",
+      "thumbnail_label": "Uganke",
+      "thumbnail_caption": "2,790 riddles",
+      "institutions": [
+        "ZRC SAZU",
+        "CLARIN.SI"
+      ]
+    },
+    {
+      "thumbnail": "",
+      "contact": "",
+      "publications": [],
+      "established": null,
+      "collection": "datasets",
+      "types": [
+        "dataset"
+      ],
+      "verified_on": "2026-12-16",
+      "id": "pregovori",
+      "title": "Collection of Slovenian paremiological units Pregovori 1.1",
+      "subtitle": "Slovenian proverbs and sayings",
+      "description": "A corpus of 37,390 Slovenian proverbs linked to their bibliographical sources, with diplomatic and critical transcriptions and linguistic annotation.",
+      "links": [
+        "https://www.clarin.si/repository/xmlui/handle/11356/1853"
+      ],
+      "countries": [
+        "Slovenia"
+      ],
+      "languages": "Slovenian.",
+      "materials": [
+        "texts",
+        "metadata"
+      ],
+      "genres": [
+        "proverbs",
+        "folk sayings"
+      ],
+      "formats": [
+        "TEI",
+        "TSV",
+        "vertical corpus"
+      ],
+      "license": "CC BY 4.0",
+      "thumbnail_label": "Pregovori",
+      "thumbnail_caption": "37,390 proverbs",
+      "institutions": [
+        "ZRC SAZU",
+        "CLARIN.SI"
+      ]
+    },
+    {
+      "thumbnail": "",
+      "contact": "",
+      "publications": [],
+      "established": null,
+      "collection": "datasets",
+      "types": [
+        "dataset"
+      ],
+      "verified_on": "2026-12-16",
+      "id": "vestlandssegner",
+      "title": "Vestlandssegner",
+      "subtitle": "Folk legends from Western Norway",
+      "description": "The dataset underlying Segner.no, containing folk legends and associated metadata from Western Norway. The repository provides JSON, tabular data, documentation and photographs.",
+      "links": [
+        "https://doi.org/10.18710/XH0KCE"
+      ],
+      "countries": [
+        "Norway"
+      ],
+      "languages": "Norwegian.",
+      "materials": [
+        "texts",
+        "metadata",
+        "photographs"
+      ],
+      "genres": [
+        "folk legends"
+      ],
+      "formats": [
+        "JSON",
+        "tabular data",
+        "JPEG"
+      ],
+      "license": "CC0 1.0",
+      "thumbnail_label": "Segner",
+      "thumbnail_caption": "Western Norwegian legends",
+      "institutions": [
+        "Western Norway University of Applied Sciences",
+        "DataverseNO"
+      ]
+    },
+    {
+      "thumbnail": "",
+      "contact": "",
+      "publications": [],
+      "established": null,
+      "collection": "datasets",
+      "types": [
+        "dataset"
+      ],
+      "verified_on": "2026-12-16",
+      "id": "slovenian-folk-song-ballads",
+      "title": "The Digitised Dataset of Slovenian Folk Song Ballads",
+      "subtitle": "404 Slovenian ballads",
+      "description": "A multimodal dataset of 404 Slovenian folk song ballads with family themes, including scores, recordings, metadata, musical analyses and synchronisations.",
+      "links": [
+        "https://doi.org/10.57745/SINZFK"
+      ],
+      "countries": [
+        "Slovenia"
+      ],
+      "languages": "Slovenian songs; English repository metadata.",
+      "materials": [
+        "music notation",
+        "audio recordings",
+        "metadata"
+      ],
+      "genres": [
+        "folksongs",
+        "ballads"
+      ],
+      "formats": [
+        "ZIP archive"
+      ],
+      "license": "CC BY-NC-SA 4.0",
+      "thumbnail_label": "Ballads",
+      "thumbnail_caption": "404 songs",
+      "institutions": [
+        "ZRC SAZU",
+        "University of Ljubljana",
+        "University of Lille",
+        "Recherche Data Gouv"
+      ]
+    },
+    {
+      "thumbnail": "",
+      "contact": "",
+      "publications": [],
+      "established": null,
+      "collection": "datasets",
+      "types": [
+        "dataset"
+      ],
+      "verified_on": "2026-12-16",
+      "id": "svedia-folklore",
+      "title": "Swedish Diachronic corpus: folklore",
+      "subtitle": "Realkatalogen folklore texts",
+      "description": "Transcriptions of folklore material from the Folklife Archives in Lund, distributed as part of the Swedish Diachronic Corpus with downloadable text, linguistic annotation and word statistics.",
+      "links": [
+        "https://sprakbanken.se/en/resources/svedia-informal-folklore"
+      ],
+      "countries": [
+        "Sweden"
+      ],
+      "languages": "Swedish.",
+      "materials": [
+        "texts",
+        "metadata",
+        "linguistic annotation"
+      ],
+      "genres": [
+        "folklore",
+        "everyday life"
+      ],
+      "formats": [
+        "XML",
+        "TXT",
+        "CoNLL",
+        "CSV"
+      ],
+      "license": "CC BY 4.0",
+      "thumbnail_label": "Folklore",
+      "thumbnail_caption": "Swedish Diachronic Corpus",
+      "institutions": [
+        "Språkbanken",
+        "Folklife Archives in Lund"
+      ]
+    },
+    {
+      "thumbnail": "",
+      "contact": "",
+      "publications": [],
+      "established": null,
+      "collection": "datasets",
+      "types": [
+        "dataset"
+      ],
+      "verified_on": "2026-12-16",
+      "id": "lpt-legend-corpus",
+      "title": "Latvian Folk Legend Corpus of LPT (in Latvian)",
+      "subtitle": "Pēteris Šmits’s Latvian legends",
+      "description": "A corpus of 3,586 Latvian legends published in volumes 13–15 of Pēteris Šmits’s Latviešu pasakas un teikas (1925–1937), with refined metadata. This is the repository dataset associated with the Latvian Folk Legends platform.",
+      "links": [
+        "https://repository.clarin.lv/repository/xmlui/handle/20.500.12574/147"
+      ],
+      "countries": [
+        "Latvia"
+      ],
+      "languages": "Latvian.",
+      "materials": [
+        "texts",
+        "metadata"
+      ],
+      "genres": [
+        "folk legends"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": "CC BY 4.0",
+      "thumbnail_label": "Teikas",
+      "thumbnail_caption": "Latvian Folk Legend Corpus",
+      "institutions": [
+        "University of Latvia",
+        "CLARIN-LV"
+      ],
+      "related_resource": "teikas"
+    }
+  ]
+}

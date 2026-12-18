@@ -1,0 +1,834 @@
+{
+  "checked_on": "2026-12-16",
+  "baseline_records": 17,
+  "archives_reviewed": 25,
+  "scope": "Bounded official-source scan of all listed institutions. Newly found does not mean newly launched. Candidates are not automatically published or added to the dataset.",
+  "institutions": [
+    {
+      "index": 0,
+      "key": "LFK",
+      "institution": "Archives of Latvian Folklore",
+      "status": "existing platform plus unlisted specialist resources",
+      "candidates": [
+        {
+          "title": "garamantas.lv",
+          "url": "https://garamantas.lv",
+          "supporting_page": "https://www.lfk.lv/e-resursi",
+          "access": "Multimodal digital folklore archive.",
+          "in_existing_catalogue": true,
+          "launch_date": null,
+          "limitations": "Keep one platform record; its photographs, audio, video and collections are not automatically separate platforms."
+        },
+        {
+          "title": "Dainuskapis.lv",
+          "url": "https://dainuskapis.lv/",
+          "supporting_page": "https://www.lfk.lv/e-resursi",
+          "access": "Latvju dainas song texts and digitised Cabinet of Folksongs material; authoritative LFK source-reference guidance also recognises the site.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Direct site could not be opened by research tool. A 2026 LFK project announcement describes a future renewed site and corpus, not an already completed relaunch.",
+          "additional_source": "https://lfk.lv/FLPP-projektu-konkursa-atbalstits-LFMI-projekts-par-Krisjana-Barona-mantojuma-parskatisanu"
+        },
+        {
+          "title": "Latvian–German folktales and legends parallel corpus",
+          "url": "https://pasakas.lfk.lv/wiki/Main_Page",
+          "supporting_page": "https://www.lfk.lv/e-resursi",
+          "access": "Parallel corpus of the final three volumes of Pēteris Šmits’s Latvian tales and legends, containing legends.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Institutional resources page was last modified in 2017; direct corpus could not be opened. Check manually before adding as live resource."
+        },
+        {
+          "title": "Autobiography Collection",
+          "url": "http://garamantas.lv/lv/repository/1115628/Autobiografiju-krajums",
+          "supporting_page": "https://lfk.lv/krajums/autobiografijas",
+          "access": "Diaries, life stories and memoirs, with manuscript transcription opportunities.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Collection within already-listed garamantas.lv, not a new platform. Collection work began in early 2018; that is not a verified platform launch date. Publication/access conditions differ by donor."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "key": "GianniBosio",
+      "institution": "Archivio Sonoro Franco Coggiola – Circolo Gianni Bosio",
+      "status": "unlisted online finding aid verified; full remote audio access not established",
+      "candidates": [
+        {
+          "title": "Archivio Sonoro Franco Coggiola – catalogue and collections",
+          "url": "https://www.circologiannibosio.it/archivio/",
+          "supporting_page": "https://www.circologiannibosio.it/archivio/",
+          "access": "Collection descriptions, a free-text search form across recording descriptions, and recording-location map.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "The official page describes public listening by appointment. Do not label the complete archive as freely streamable; several collection descriptions show broken WordPress shortcodes. Selected podcasts appear on official homepage."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "key": "Arni",
+      "institution": "Árni Magnússon Institute – Folkloric Collection",
+      "status": "unlisted umbrella portal confirmed, with overlap to existing Sagnagrunnur",
+      "candidates": [
+        {
+          "title": "Ísmús",
+          "url": "https://www.ismus.is/",
+          "supporting_page": "https://www.arnastofnun.is/is/gagnasofn-um-handrit-thjodfraedi-og-ornefni",
+          "access": "Search and listen to substantial parts of the folklore sound archive; also links printed legends and fairy tales.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "verified_update": "New version opened March 2022; institutional article dated 15 August 2022.",
+          "additional_source": "https://arnastofnun.is/is/utgafa-og-gagnasofn/pistlar/ismus-bru-milli-prentadra-thjodsagna-og-hljodrita",
+          "limitations": "Research tool encounters Anubis bot protection. Sagnagrunnur is already listed separately; model umbrella/component relationships rather than count duplicate holdings."
+        },
+        {
+          "title": "nafnið.is",
+          "url": "https://nafnid.is/",
+          "supporting_page": "https://www.arnastofnun.is/is/gagnasofn-um-handrit-thjodfraedi-og-ornefni",
+          "access": "Digitised documents from the institute’s place-name collection.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Related research resource broader than the folklore recordings; direct service not separately explored."
+        },
+        {
+          "title": "Bragi",
+          "url": "https://bragi.arnastofnun.is/",
+          "supporting_page": "https://www.arnastofnun.is/is/gagnasofn-um-handrit-thjodfraedi-og-ornefni",
+          "access": "Interactive database for poetic metres and literary texts, with linguistic research uses.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Related specialist tool; broader literary remit, so optional rather than automatic folklore-archive catalogue inclusion."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "key": "BMUFA",
+      "institution": "Bohdan Medwidsky Ukrainian Folklore Archives",
+      "status": "three unlisted access platforms confirmed by current institutional guide",
+      "candidates": [
+        {
+          "title": "BMUFA Archival Database",
+          "url": "https://archives.ukrfolk.ca/",
+          "supporting_page": "https://www.ualberta.ca/en/kule-folklore-centre/bmufa-archives/using-the-archives.html",
+          "access": "Primary archival descriptions and some digital materials.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Direct service could not be opened by research tool. Institutional guide warns archival records have varying access and reuse conditions; do not infer every record has a digital object."
+        },
+        {
+          "title": "BMUFA Artifacts / Museum Collection",
+          "url": "https://collections.ukrfolk.ca/",
+          "supporting_page": "https://www.ualberta.ca/en/kule-folklore-centre/bmufa-archives/using-the-archives.html",
+          "access": "Museum objects including paintings, instruments, textiles and ceramics.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "additional_source": "https://www.ualberta.ca/en/museums/museum-collections/ukrainian-folklore-archives.html",
+          "current_alternative": "https://search.museums.ualberta.ca/",
+          "limitations": "Current guide names collections.ukrfolk.ca, while its Search Artifacts button leads to museum collection page and its current search. Link maintenance/manual check required."
+        },
+        {
+          "title": "Local Culture and Diversity on the Prairies – Aviary",
+          "url": "https://ualberta.aviaryplatform.com/collections/1776",
+          "supporting_page": "https://www.ualberta.ca/en/kule-folklore-centre/bmufa-archives/using-the-archives.html",
+          "access": "Recorded interviews on everyday life, ethnic identity and regional variation; guide reports about 400 interviews / 800 hours.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Aviary collection explicitly marks items open access, with per-item rights statements. Actual playback was not tested; login forms in page HTML do not mean the whole collection requires login."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "key": "FolkloreBelarus",
+      "institution": "The Collection of Folklore Records in Belarus",
+      "status": "no current public digital resource verified",
+      "candidates": [],
+      "existing_institutional_link": "http://spadchyna.basnet.by:8080/clbel/index.html",
+      "attempted": "https://spadchyna.basnet.by/",
+      "limitations": "Existing directory points to a legacy port-8080 collection site. Current endpoint could not be reached with research tool; no independently verified official replacement found in bounded review. Do not add a resource or state that no resource exists. Needs manual/institutional follow-up."
+    },
+    {
+      "index": 5,
+      "key": "Folkemindesamling",
+      "institution": "Danish Folklore Archives",
+      "status": "unlisted direct institutional access routes; existing Danish Folklore Nexus is distinct",
+      "candidates": [
+        {
+          "title": "Folklore sound-recording registrants",
+          "url": "https://soeg.kb.dk/discovery/collectionDiscovery?collectionId=812191020450005763&inst=45KBDK_KGL&vid=45KBDK_KGL%3AKGL",
+          "supporting_page": "https://www.kb.dk/en/find-materials/collections/folklore-archive",
+          "access": "Searchable/downloadable recording registers; institutional page states a large part of digitised folklore sound can be heard.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Not all holdings are open online. Official guide says images may require reading-room visits and some materials are restricted. Direct Primo page could not be parsed by research tool.",
+          "additional_source": "https://www.kb.dk/en/find-materials/guides/folklore-and-material-about-culture-everyday-life"
+        },
+        {
+          "title": "Personal song books",
+          "url": "https://digitalesamlinger.kb.dk/manus/musman/2010/dec/viser/subject6015/da/",
+          "supporting_page": "https://www.kb.dk/en/find-materials/collections/folklore-archive",
+          "access": "Three digitised handwritten nineteenth-century songbooks highlighted by Royal Danish Library.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "A curated collection, not the whole folklore archive. Official link verified but direct viewer could not be parsed."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "key": "SaoneEtLoire",
+      "institution": "Departmental Archive of Saône-et-Loire",
+      "status": "general digital collections and open data confirmed; folklore-specific online corpus not verified",
+      "candidates": [
+        {
+          "title": "Archives71 digitised collections",
+          "url": "https://www.archives71.fr/",
+          "supporting_page": "https://www.data.gouv.fr/datasets/donnees-mises-a-disposition-par-les-archives-departementales-de-saone-et-loire",
+          "access": "Digitised documents, postcards, photographs, plans and heritage inventories.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Official portal requires JavaScript and cookies; its folklore/ethnographic holdings were not isolated in this review. Do not portray all institutional digitisation as a dedicated folklore corpus."
+        },
+        {
+          "title": "Saône-et-Loire archive Open Data",
+          "url": "https://www.data.gouv.fr/datasets/donnees-mises-a-disposition-par-les-archives-departementales-de-saone-et-loire",
+          "supporting_page": "https://www.data.gouv.fr/datasets/donnees-mises-a-disposition-par-les-archives-departementales-de-saone-et-loire",
+          "access": "Four CSV datasets: nineteenth-century cadastral plans, postcards, aerial photographs, heritage inventory.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "verified_update": "Dataset last updated 3 April 2019; this is not a new launch.",
+          "limitations": "Broader cultural heritage scope; catalogue fit should be explicit. The official page identifies producer Département de Saône-et-Loire and Open Licence."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "key": "Elphinstone",
+      "institution": "Elphinstone Institute Archives",
+      "status": "archive catalogue still in progress; separate teaching/text resource publicly available",
+      "candidates": [
+        {
+          "title": "Elphinstone Kist / Search the Doric",
+          "url": "https://www.abdn.ac.uk/elphinstone/kist/search-the-doric/",
+          "supporting_page": "https://www.abdn.ac.uk/elphinstone/resources/elphinstone-kist/",
+          "access": "Searchable/downloadable North-East Scots resource with poetry, prose, song lyrics, reminiscence and educational categories.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Not the institute’s full audiovisual archive. Current archive page still says digitisation and catalogue publication are in progress.",
+          "additional_source": "https://www.abdn.ac.uk/elphinstone/resources/archives/"
+        },
+        {
+          "title": "James Madison Carpenter Collection Project",
+          "url": "https://www.abdn.ac.uk/elphinstone/research-projects/current/carpenter/",
+          "supporting_page": "https://www.abdn.ac.uk/elphinstone/research-projects/current/carpenter/",
+          "access": "Institutional project describing a digitised traditional-song and folk-play collection and an online catalogue.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Promising related resource but not ready for direct inclusion: institutional page links an old VWML Full English route, which did not open. Needs current collection-specific destination verification."
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "key": "ERA",
+      "institution": "Estonian Folklore Archives",
+      "status": "existing Kivike plus unlisted searchable specialist resources",
+      "candidates": [
+        {
+          "title": "Kivike",
+          "url": "https://kivike.kirmus.ee",
+          "supporting_page": "https://www.folklore.ee/era/leidmine/arhe.htm",
+          "access": "Digitised manuscripts and other archive materials.",
+          "in_existing_catalogue": true,
+          "launch_date": null,
+          "limitations": "Keep existing record; use links from specialist resources to relevant manuscripts rather than duplicate catalogue entries."
+        },
+        {
+          "title": "Estonian Runosongs’ Database / Eesti regilaulude andmebaas",
+          "url": "https://www.folklore.ee/regilaul/andmebaas/?ln=en",
+          "supporting_page": "https://www.folklore.ee/regilaul/andmebaasist",
+          "access": "Search texts and metadata by place, collector, time and genre; maps and TXT/XML exports; links back to manuscript images via archival references in Kivike.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "verified_update": "Official page identifies development since 2003 and coverage 2003–2026; no exact launch date stated.",
+          "limitations": "Distinct from already-listed Finnish Runoregi. Interface states maximum 1000 songs per export; registration controls exist."
+        },
+        {
+          "title": "Uka-uka – children’s games archive",
+          "url": "https://www.folklore.ee/ukauka/arhiiv/",
+          "supporting_page": "https://www.folklore.ee/ebaas/",
+          "access": "Children’s game descriptions, childhood memories, pictures and publications from ERA collections.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Collection homepage has an introduction dated 28 August 2013, which confirms age but not precise system launch. Current public corpus is not newly created just because it is absent from this catalogue."
+        },
+        {
+          "title": "Estonian sayings and phraseologisms",
+          "url": "https://folklore.ee/eesti-utlused/konekaanud/",
+          "supporting_page": "https://folklore.ee/eesti-utlused/konekaanud/",
+          "access": "Search roughly 25,400 texts, including ERA/EKI manuscript material and published phraseological dictionary content.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "verified_update": "Official page states initial version 1997 and updated version 2023.",
+          "limitations": "Collaborative corpus combining institutional sources; record institutional relationships rather than attribute all content solely to ERA."
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "institution": "Ethnographic Manuscript Collection, Lithuanian Institute of History",
+      "key": "LithuanianHistory",
+      "existing_resources": [],
+      "candidates": [
+        {
+          "title": "Etnologijos fondo (F-73) dokumentai",
+          "url": "https://www.istorija.lt/biblioteka/katalogai/etnologijos-fondo-f-73-dokumentai/1307",
+          "supporting_pages": [
+            "https://www.istorija.lt/biblioteka/221",
+            "https://www.istorija.lt/biblioteka/katalogai/rankrastyno-fondu-sarasas/1329"
+          ],
+          "provides": "Official online finding aids: ethnology fund inventory, photographic register and subject index, linked as downloadable files.",
+          "existing_catalogue": false,
+          "recommendation": "add as finding aid/catalogue, not as open digital archive",
+          "launch_date": null,
+          "page_updated": "2025-06-04",
+          "limitations": "No full digitised ethnographic collection verified. The institutional atvira.istorija.lt/fondai link was inaccessible via the web tool, so its coverage is unverified. Do not confuse this institution with the Lithuanian Folklore Archive already in the catalogue."
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "institution": "Finnish Literature Society",
+      "key": "SKS",
+      "existing_resources": [
+        "SKS Finna",
+        "Runoregi"
+      ],
+      "candidates": [
+        {
+          "title": "SKVR and JR corpora",
+          "url": "https://aineistot.finlit.fi/exist/apps/skvr",
+          "supporting_pages": [
+            "https://aineistot.finlit.fi/exist/apps/skvr/ohjeet.html"
+          ],
+          "provides": "Search and metadata browsing of published SKVR poems and the unpublished-poetry JR corpus, persistent poem URNs, XML/TEI data and CSV metadata exports.",
+          "existing_catalogue": false,
+          "recommendation": "add one record for this service, with both corpora; link to Runoregi as a related research interface, not a duplicate",
+          "launch_date": "2024",
+          "launch_date_precision": "current service/version, year explicitly documented; original SKVR database dates to 2004/2006",
+          "limitations": "Finnish interface. Mobile interface lacks desktop facets. Some JR informant data is anonymised. Official help states the XML/TEI data uses CC BY 4.0."
+        },
+        {
+          "title": "Tietävä: Phonograms",
+          "url": "https://tietava.finlit.fi/en/phonograms/",
+          "supporting_pages": [
+            "https://www.finlit.fi/en/resources-online/"
+          ],
+          "provides": "Curated sound recordings, photographs, collector information and field reports concerning early phonograms recorded in 1904–1956.",
+          "existing_catalogue": false,
+          "recommendation": "add as curated audio/learning resource, separate from the comprehensive SKS Finna catalogue",
+          "launch_date": null,
+          "limitations": "A selected learning collection, not all SKS audio holdings; Finnish and English versions are offered."
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "institution": "Folklife Archives in Lund",
+      "key": "Folklivsarkivet",
+      "existing_resources": [],
+      "candidates": [
+        {
+          "title": "Folklivsarkivet: manuscript and collection databases",
+          "url": "https://www.folklivsarkivet.lu.se/sok-i-samlingarna/sa-har-soker-du-i-samlingarna/",
+          "direct_application": "https://ht-filemaker.ht.lu.se/fmi/webd/M-ark",
+          "supporting_pages": [
+            "https://www.folklivsarkivet.lu.se/sok-i-samlingarna/manuskriptarkivet/"
+          ],
+          "provides": "Institutional gateway to manuscript, image and farm databases. M-ark and Real support manuscript discovery; Real provides some downloadable PDF material.",
+          "existing_catalogue": false,
+          "recommendation": "add one collection-search gateway with named subordinate links instead of one record per legacy database",
+          "launch_date": null,
+          "limitations": "Swedish interface; guest login and JavaScript required for FileMaker. Metadata visibility does not mean every item is digitised."
+        },
+        {
+          "title": "Skånes musiksamlingar database",
+          "url": "https://ht-filemaker.ht.lu.se/fmi/webd/Musik",
+          "supporting_pages": [
+            "https://www.folklivsarkivet.lu.se/skanes-musiksamlingar/sok-i-databasen/"
+          ],
+          "provides": "Searchable music records with MP3 listening where supplied, plus some PDF/JPG documents and MP4 video files. Sheet music and song texts also have separate downloadable lists.",
+          "existing_catalogue": false,
+          "recommendation": "add as sound/multimedia collection or subordinate resource of the Lund gateway",
+          "launch_date": null,
+          "page_updated": "2024-02-26",
+          "limitations": "Guest login without credentials; JavaScript application. Some records have no sound file and require contact with the archive."
+        }
+      ],
+      "publication_note": "The complete Skrifter från Folklivsarkivet series became available through Lund Open Books according to the institutional announcement dated 2024-06-01: https://www.folklivsarkivet.lu.se/article/skrifter-fraan-folklivsarkivet-i-lund-blir-tillgaengliga-vida-open-books-vid-lu/ . Direct series: https://books.lub.lu.se/catalog/series/folklivsarkivet . Put this in Publications, not in the archive-dataset list."
+    },
+    {
+      "index": 12,
+      "institution": "The Folklore Society Archives",
+      "key": "FolkloreSociety",
+      "existing_resources": [],
+      "candidates": [
+        {
+          "title": "Folklore Society archives at UCL: online catalogue and finding aids",
+          "url": "https://archives.ucl.ac.uk/CalmView/Overview.aspx",
+          "supporting_pages": [
+            "https://www.folklore-society.com/the-folklore-society-library-and-archives/"
+          ],
+          "provides": "Search FLS in UCL's archive catalogue for brief descriptions of selected boxes; the Society supplies a fuller working spreadsheet on request.",
+          "existing_catalogue": false,
+          "recommendation": "optional finding-aid record, explicitly distinguished from digitised archival content",
+          "launch_date": null,
+          "limitations": "The institution says most box contents have not been indexed or catalogued. Access to originals is arranged with UCL. Separate digital journal/newsletter access is membership-dependent and belongs under Publications."
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "institution": "Hellenic Folklore Research Centre, Academy of Athens",
+      "key": "HellenicFolklore",
+      "existing_resources": [],
+      "candidates": [
+        {
+          "title": "Hellenic Folklore Research Centre digital repository (verification pending)",
+          "url": "https://repository.academyofathens.gr/keel/index.php/en/listItems",
+          "supporting_pages": [
+            "https://digitallibrary.academyofathens.gr/archive/item/10826?lang=en",
+            "https://academyofathens.gr/en/ereyna/kentra/ereyna-laografias/kentron-ereynis-tis-ellinikis-laografias"
+          ],
+          "provides": "The directory already links the manuscript catalogue. The modern Academy digital library confirms the institutional identity and digitisation work, but the centre entity page is not itself a collection-search gateway.",
+          "existing_catalogue": false,
+          "recommendation": "hold pending current access verification; do not promote the authority record as an open archive",
+          "launch_date": null,
+          "limitations": "Legacy repository and centre website were inaccessible through the web tool. Academy digital-library PDFs exist, but broad online access to this centre's archival manuscripts/audio was not established in this bounded check."
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "institution": "Irish National Folklore Collection, University College Dublin",
+      "key": "NFC",
+      "existing_resources": [
+        "Dúchas",
+        "Hidden Heritages (related cross-collection research tool)"
+      ],
+      "candidates": [
+        {
+          "title": "Dúchas: The Audio Collection",
+          "url": "https://www.duchas.ie/en/cbef/recordings",
+          "supporting_pages": [
+            "https://www.duchas.ie/en/info/about",
+            "https://www.duchas.ie/en/info/cbe"
+          ],
+          "provides": "Public audio collection with archival-reference, person, place and track-type filtering; current result list and individual recordings are online.",
+          "existing_catalogue": true,
+          "existing_record_id": "duchas",
+          "recommendation": "update Dúchas record with an explicit audio link and material type; do not create a duplicate platform record",
+          "launch_date": null,
+          "limitations": "Audio launch date not verified. Dúchas also serves manuscript and photographic collections; public availability does not imply unrestricted reuse."
+        }
+      ],
+      "other_note": "The official UCD 2023/24 annual report documents an online exhibition of 250 photographs of Irish Folklore Commission informants. A direct current exhibition link was not verified, so it remains a lead, not a publish-ready resource. Source: https://www.ucd.ie/president/t4media/UCD%20Annual%20Report%20of%20the%20President%20-%201%20September%202023%20to%2031%20August%202024.pdf"
+    },
+    {
+      "index": 15,
+      "institution": "Israel Folktale Archives",
+      "key": "IFA",
+      "existing_resources": [],
+      "candidates": [
+        {
+          "title": "IFA Database",
+          "url": "https://primo-icc-prod.hosted.exlibrisgroup.com/primo-explore/search?lang=en_US&vid=ASAI",
+          "supporting_pages": [
+            "https://lib.haifa.ac.il/en/ifas-collection-of-folktales/",
+            "https://lib.haifa.ac.il/ifa/טיפים-לחיפוש-אסעי/",
+            "https://lib.haifa.ac.il/en/ifa/selected-tales-from-the-archives/"
+          ],
+          "provides": "Institution-linked catalogue supporting folktale discovery by narrator, recorder, community, genre, tale type, keywords and recording year. An official companion page offers selected English tales.",
+          "existing_catalogue": false,
+          "recommendation": "add as catalogue/search service with access caveat, linking selected English tales as a complementary route",
+          "launch_date": null,
+          "limitations": "Primo requires JavaScript. Full corpus text access and download rights were not verified; do not describe the entire archive as openly downloadable."
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "zero_based_index": 16,
+      "institution": "Lithuanian Folklore Archives of the Institute of Lithuanian Literature and Folklore",
+      "key": "LTR",
+      "existing_resources": [
+        "Database of Lithuanian Folklore Archive"
+      ],
+      "candidates": [
+        {
+          "title": "The Folklore Sound Recordings Database",
+          "url": "https://irasai.archyvas.llti.lt/?lang=en",
+          "supporting_pages": [
+            "https://www.llti.lt/lt/archyvas",
+            "https://archyvas.llti.lt/lt/straipsniai/informacija_lankytojams"
+          ],
+          "provides": "Search and listening access to phonograph-cylinder and disc recordings; tape records also have metadata. Lithuanian and English interfaces.",
+          "existing_catalogue": false,
+          "recommendation": "Add as a distinct sound database or explicit linked service under the existing Lithuanian archive platform. The old /irasai address redirects here.",
+          "launch_date": null,
+          "history": "Development began in 2006; a player and old recordings metadata were added during 2010–2012.",
+          "limitations": "The archive currently warns of intermittent manuscript and audio/video database disruption during upgrades. Tape records LTRF mg 1–1963 are metadata-only, unlike cylinders/discs."
+        },
+        {
+          "title": "eLPP: Lithuanian Proverbs and Proverbial Phrases",
+          "url": "https://elpp.archyvas.llti.lt/",
+          "supporting_pages": [
+            "https://www.llti.lt/lt/duomenynas/"
+          ],
+          "provides": "Searchable proverb types and supporting information; Lithuanian/English navigation and some English equivalents are visible.",
+          "existing_catalogue": false,
+          "recommendation": "Add as a distinct genre-specific text database.",
+          "launch_date": null,
+          "limitations": "Not all records have translated equivalents; launch year was not established."
+        },
+        {
+          "title": "Knygadvaris: Jonas Basanavičius Folklore Library",
+          "url": "https://www.knygadvaris.lt/",
+          "supporting_pages": [
+            "https://www.llti.lt/lt/duomenynas/"
+          ],
+          "provides": "Digital research edition of a 15-volume folklore library, with text access, people/audio indexes, complex and typological search.",
+          "existing_catalogue": false,
+          "recommendation": "Add as a digital textual edition, related to LTR rather than a general catalogue duplicate.",
+          "launch_date": null,
+          "limitations": "Older web interface. Copyright footer says 2010, but that is not sufficient proof of launch date."
+        },
+        {
+          "title": "Zenonas Slaviūnas: Sutartinės",
+          "url": "https://www.sutartines.info/slaviunas/",
+          "supporting_pages": [
+            "https://archyvas.llti.lt/index.html"
+          ],
+          "provides": "Electronic edition of sutartinės, with sound-recording, map and search routes; Lithuanian and English interfaces.",
+          "existing_catalogue": false,
+          "recommendation": "Add as a digital edition/audio resource; the archive also separately links Stasys Paliulis instrumental music.",
+          "launch_date": null,
+          "limitations": "Copyright footer says 2015 but the launch date has not been established. Underlying print-edition dates are not service-launch dates."
+        },
+        {
+          "title": "Aruodai",
+          "url": "https://www.aruodai.lt/",
+          "supporting_pages": [
+            "https://www.llti.lt/lt/duomenynas/",
+            "https://www.llti.lt/lt/sakytine/"
+          ],
+          "provides": "Official LLTI-linked Lithuanian heritage information system, with separate folklore repertory/catalogue links.",
+          "existing_catalogue": false,
+          "recommendation": "Candidate pending live-service verification; institution support is established.",
+          "launch_date": null,
+          "limitations": "Direct service could not be opened by the web tool, so current search/download functionality is unverified."
+        },
+        {
+          "title": "LTR Photographic Database",
+          "url": "https://archyvas.llti.lt/nuotraukos/",
+          "supporting_pages": [
+            "https://www.llti.lt/lt/archyvas",
+            "https://archyvas.llti.lt/lt/straipsniai/informacija_lankytojams"
+          ],
+          "provides": "Institution officially links a photographic database distinct from the manuscript and sound databases.",
+          "existing_catalogue": false,
+          "recommendation": "Add explicit subordinate photo link only after current access verification; do not claim broad downloadable photo coverage.",
+          "launch_date": null,
+          "limitations": "Direct database could not be opened in this bounded check."
+        }
+      ],
+      "other_note": "Current existing LTR profile has apparently unrelated BMUFA/Ukrainian-Canadian collection prose copied into its description. Flag for source-faithful correction review, not silently rewrite."
+    },
+    {
+      "key": "MassArchives",
+      "institution": "Massachusetts Archives",
+      "status": "unlisted digital repository and folklore collection located",
+      "candidates": [
+        {
+          "title": "Massachusetts Archives Digital Repository",
+          "url": "https://digitalarchives.sec.state.ma.us/",
+          "supporting_page": "https://www.sec.state.ma.us/divisions/archives/collections/digital-records.htm",
+          "access": "Digitised state archival collections, including Folk Arts & Heritage documentation.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Official institutional link and repository search index verified; direct repository retrieval failed in research tool. State Library of Massachusetts is a different institution."
+        },
+        {
+          "title": "Folk Arts & Heritage Collection, 1982–2016",
+          "url": "https://digitalarchives.sec.state.ma.us/",
+          "supporting_page": "https://digitalarchives.sec.state.ma.us/wp-content/uploads/2024/10/Folk_Arts_and_Heritage_Guide_October_2024.pdf",
+          "access": "Folklife field documentation: interviews, photographs, logs and recordings.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "A collection within the repository, not a second platform; guide dated October 2024.",
+          "parent_url": "https://digitalarchives.sec.state.ma.us/"
+        }
+      ],
+      "index": 17
+    },
+    {
+      "key": "Meertens",
+      "institution": "Meertens Institute",
+      "status": "existing narrative platform plus unlisted specialist databases",
+      "candidates": [
+        {
+          "title": "Volksverhalenbank",
+          "url": "https://www.verhalenbank.nl/",
+          "supporting_page": "https://meertens.knaw.nl/collectie-type/databank/",
+          "access": "Folk narrative database.",
+          "in_existing_catalogue": true,
+          "launch_date": null
+        },
+        {
+          "title": "Nederlandse Liederenbank",
+          "url": "https://www.liederenbank.nl/",
+          "supporting_page": "https://meertens.knaw.nl/meertens-collectie/nederlandse-liederenbank/",
+          "access": "Song texts, melodies, source references and some audio.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Digitised content varies by item; database is not a new 2026 launch."
+        },
+        {
+          "title": "Kaartenbank",
+          "url": "https://kaartenbank.meertens.knaw.nl/",
+          "supporting_page": "https://meertens.knaw.nl/meertens-collectie/kaartenbank/",
+          "access": "Dialect and ethnological maps and map-title index.",
+          "in_existing_catalogue": false,
+          "launch_date": null
+        },
+        {
+          "title": "Nederlandse Dialectenbank",
+          "url": "https://www.meertens.knaw.nl/ndb/",
+          "supporting_page": "https://meertens.knaw.nl/meertens-collectie/soundbites/",
+          "access": "Recorded conversations through a speaking map.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Institutional listing verified; legacy direct route needs manual usability check."
+        },
+        {
+          "title": "Bedevaart en Bedevaartplaatsen in Nederland",
+          "url": "https://meertens.knaw.nl/meertens-collectie/bol/",
+          "supporting_page": "https://meertens.knaw.nl/collectie-type/databank/",
+          "access": "Pilgrimage-site research database.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Current institutional landing verified; underlying database link should be tested before publication."
+        }
+      ],
+      "notes": "Institution explicitly lists Vragenlijstenbank as no longer online; do not promote as a working new resource.",
+      "index": 18
+    },
+    {
+      "key": "NortheastFolklore",
+      "institution": "Northeast Archives of Folklore and Oral History, Maine Folklife Center",
+      "status": "important platform migration verified",
+      "candidates": [
+        {
+          "title": "UMaine institutional repository / Specto",
+          "url": "https://maine.primo.exlibrisgroup.com/nde/collectionDiscovery?collectionId=81521275480008681&lang=en&vid=01MAINE_INST%3ADigCol",
+          "supporting_page": "https://library.umaine.edu/new-institutional-repository/",
+          "access": "New university repository includes Northeast Archives of Folklore and Oral History.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "University confirms migration and collection inclusion; direct interface could not be retrieved by research tool. Old Digital Commons links require replacement.",
+          "change_date": "2026-06-30",
+          "date_meaning": "Old Digital Commons sunset date, not an independently verified exact new-platform launch date.",
+          "additional_source": "https://digitalcommons.library.umaine.edu/folklife/"
+        }
+      ],
+      "index": 19
+    },
+    {
+      "key": "Folkemusikk",
+      "institution": "Norwegian Collection of Folk Music, National Library of Norway",
+      "status": "unlisted catalogue and public audio access located",
+      "candidates": [
+        {
+          "title": "WebbFIOL – Norsk folkemusikksamling",
+          "url": "https://nb.webbfiol.se/",
+          "supporting_page": "https://www.nb.no/samlingen/musikk/folkemusikk/",
+          "access": "Searchable folk-music archive catalogue.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "National Library explicitly requires creating a user account."
+        },
+        {
+          "title": "Norsk folkemusikksamling public-domain audio",
+          "url": "https://osf.io/s7mgp/files",
+          "supporting_page": "https://www.nb.no/samlingen/musikk/folkemusikk/",
+          "access": "Audio collection linked by the National Library as recordings that have entered the public domain.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Official link verified; direct OSF file listing unavailable in research tool. Do not extend public-domain claim to entire archive."
+        },
+        {
+          "title": "Nettbiblioteket – digitised folk-music manuscripts and editions",
+          "url": "https://www.nb.no/search",
+          "supporting_page": "https://www.nb.no/samlingen/musikk/folkemusikk/",
+          "access": "Digitised written folk tunes and fiddle-music editions.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "General platform; individual objects have different access conditions. Link specific collection searches when curating."
+        }
+      ],
+      "index": 20
+    },
+    {
+      "key": "NEG",
+      "institution": "Norwegian Ethnological Research",
+      "status": "two existing platforms confirmed; access restrictions matter",
+      "candidates": [
+        {
+          "title": "Samla",
+          "url": "https://samla.no",
+          "supporting_page": "https://norskfolkemuseum.no/tilgang-til-klausulert-arkivmateriale",
+          "access": "Digitised NEG archive.",
+          "in_existing_catalogue": true,
+          "launch_date": null,
+          "limitations": "Restricted scanned NEG material requires FEIDE or supported ID-porten authentication."
+        },
+        {
+          "title": "Minner",
+          "url": "https://minner.no",
+          "supporting_page": "https://norskfolkemuseum.no/Samlingene",
+          "access": "Memory collecting and contributions.",
+          "in_existing_catalogue": true,
+          "launch_date": null
+        },
+        {
+          "title": "DigitaltMuseum – Norsk Folkemuseum",
+          "url": "https://digitaltmuseum.no/",
+          "supporting_page": "https://norskfolkemuseum.no/Samlingene",
+          "access": "Photograph, object and building collections.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Broader museum platform, not the NEG questionnaire archive; add as related material only with clear collection scope."
+        }
+      ],
+      "index": 21
+    },
+    {
+      "key": "NFS",
+      "institution": "Norwegian Folklore Archive",
+      "status": "existing shared archive plus distinct narrative search interfaces",
+      "candidates": [
+        {
+          "title": "Samla",
+          "url": "https://samla.no",
+          "supporting_page": "https://www.uib.no/forskning/forskningsinfrastruktur/samla-digitalisering-av-norske-tradisjonsarkiv",
+          "access": "Shared digitised tradition archive includes NFS.",
+          "in_existing_catalogue": true,
+          "launch_date": null
+        },
+        {
+          "title": "Eventyr og sagn",
+          "url": "https://www2.hf.uio.no/eventyr_og_sagn/",
+          "supporting_page": "https://www.hf.uio.no/humit/ressurser/eventyr-sagn/index.html",
+          "access": "Searchable fairy-tale and legend collection with genre and geographical selection.",
+          "in_existing_catalogue": false,
+          "launch_date": null
+        },
+        {
+          "title": "Sägenkartan / Sagnkartet",
+          "url": "https://sagenkartan.isof.se/",
+          "supporting_page": "https://www.sls.fi/publications/sagenkartan/",
+          "access": "Mapped legend texts, including Norwegian Folklore Archive material.",
+          "in_existing_catalogue": false,
+          "launch_date": "2017",
+          "limitations": "Shared platform, not a separate record per partner. Norwegian expansion in 2018; Finland-Swedish expansion in 2020."
+        }
+      ],
+      "index": 22
+    },
+    {
+      "key": "SLS",
+      "institution": "Society of Swedish Literature in Finland",
+      "status": "several unlisted public folklore and ethnographic resources",
+      "candidates": [
+        {
+          "title": "SLS Finna",
+          "url": "https://sls.finna.fi/",
+          "supporting_page": "https://www.sls.fi/en/search-and-order/",
+          "access": "Archival descriptions and digitised manuscripts, photographs, audio, scores and films.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Only part of holdings are online; additional material is available in reading rooms."
+        },
+        {
+          "title": "Finlands svenska folkdiktning",
+          "url": "https://folkdiktning.sls.fi/",
+          "supporting_page": "https://www.sls.fi/en/our-digital-editions-and-databases/",
+          "access": "Digitised Finland-Swedish folklore volumes and music.",
+          "in_existing_catalogue": false,
+          "launch_date": null
+        },
+        {
+          "title": "Finlandssvenska ordspråk och talesätt",
+          "url": "https://ordsprak.sls.fi/",
+          "supporting_page": "https://www.sls.fi/en/our-digital-editions-and-databases/",
+          "access": "Searchable proverbs and sayings by theme and location.",
+          "in_existing_catalogue": false,
+          "launch_date": null
+        },
+        {
+          "title": "Sägenkartan / Sagnkartet",
+          "url": "https://sagenkartan.isof.se/",
+          "supporting_page": "https://www.sls.fi/publications/sagenkartan/",
+          "access": "Shared Nordic legend map.",
+          "in_existing_catalogue": false,
+          "launch_date": "2017",
+          "limitations": "Deduplicate shared platform; SLS participation added in 2020."
+        },
+        {
+          "title": "Hilma Granqvist's archive",
+          "url": "https://granqvist.sls.fi/",
+          "supporting_page": "https://www.sls.fi/en/our-digital-editions-and-databases/",
+          "access": "Ethnographic field notes, photographs, correspondence and publications.",
+          "in_existing_catalogue": false,
+          "launch_date": null
+        },
+        {
+          "title": "Talko",
+          "url": "https://tekstlab.uio.no/",
+          "supporting_page": "https://www.sls.fi/en/our-digital-editions-and-databases/",
+          "access": "Tagged spoken-language corpus.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "limitations": "Official SLS description requires CLARIN login; exact corpus login endpoint should be curated, not generic host."
+        }
+      ],
+      "index": 23
+    },
+    {
+      "key": "StudentEthnography",
+      "institution": "Student Ethnographic Association of Belarus",
+      "status": "current access blocked; historical routes not promoted as verified working services",
+      "candidates": [
+        {
+          "title": "ETHNO.by",
+          "url": "https://ethno.by/",
+          "supporting_page": "https://ethno.by/",
+          "access": "Ethnographic knowledge base described by existing archive profile.",
+          "in_existing_catalogue": false,
+          "launch_date": null,
+          "verification": "blocked",
+          "limitations": "Current site returns request-verification screen. Audio/photo/video routes are historical profile links, not independently verified current endpoints.",
+          "historical_links": [
+            "https://ethno.by/audyioteka/",
+            "https://ethno.by/fotateka/",
+            "https://ethno.by/videateka/"
+          ]
+        }
+      ],
+      "index": 24
+    }
+  ]
+}

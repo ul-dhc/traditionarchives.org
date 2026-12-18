@@ -1,0 +1,127 @@
+{
+  "archives-of-latvian-folklore": {
+    "key": "LFK",
+    "kind": "institution-abbreviation",
+    "source": "https://www.lfk.lv/krajums/avotu-norades"
+  },
+  "archivio-sonoro-franco-coggiola-circolo-gianni-bosio": {
+    "key": "GianniBosio",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/italy"
+  },
+  "arni-magnuson-institute-for-icelandic-studies-folkloric-collection": {
+    "key": "Arni",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/iceland"
+  },
+  "bohdan-medwidsky-ukrainian-folklore-archives": {
+    "key": "BMUFA",
+    "kind": "institution-abbreviation",
+    "source": "https://www.ualberta.ca/en/kule-folklore-centre/about/endowments.html"
+  },
+  "the-collection-of-folklore-records-in-belarus": {
+    "key": "FolkloreBelarus",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/belarus"
+  },
+  "danish-folklore-archives": {
+    "key": "Folkemindesamling",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/denmark"
+  },
+  "departmental-archive-of-saone-et-loire": {
+    "key": "SaoneEtLoire",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/france"
+  },
+  "elphinstone-institute-archives": {
+    "key": "Elphinstone",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/uk"
+  },
+  "estonian-folklore-archives": {
+    "key": "ERA",
+    "kind": "institution-abbreviation",
+    "source": "https://www.folklore.ee/era/leidmine/arhe.htm"
+  },
+  "the-ethnographic-manuscript-collection-at-the-lithuanian-institute-of-history": {
+    "key": "LithuanianHistory",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/lithuania"
+  },
+  "finnish-literature-society": {
+    "key": "SKS",
+    "kind": "institution-abbreviation",
+    "source": "https://www.finlit.fi/en/rules-of-use/"
+  },
+  "folklife-archives-in-lund": {
+    "key": "Folklivsarkivet",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/sweden"
+  },
+  "the-folklore-society-archives": {
+    "key": "FolkloreSociety",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/uk"
+  },
+  "hellenic-folklore-research-centre-academy-of-athens": {
+    "key": "HellenicFolklore",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/greece"
+  },
+  "the-irish-national-folklore-collection-university-college-dublin": {
+    "key": "NFC",
+    "kind": "institution-abbreviation",
+    "source": "https://www.duchas.ie/en/info/cbe"
+  },
+  "israel-folktale-archives": {
+    "key": "IFA",
+    "kind": "institution-abbreviation",
+    "source": "https://lib.haifa.ac.il/en/ifa/about-ifa/"
+  },
+  "lithuanian-folklore-archives-of-the-institute-of-lithuanian-literature-and-folklore": {
+    "key": "LTR",
+    "kind": "institution-abbreviation",
+    "source": "https://archyvas.llti.lt/lt/straipsniai/fondai"
+  },
+  "massachusetts-archives": {
+    "key": "MassArchives",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/us"
+  },
+  "merteens-institute": {
+    "key": "Meertens",
+    "kind": "name-based",
+    "source": "https://meertens.knaw.nl/over-het-meertens-instituut/"
+  },
+  "northeast-archives-of-folklore-and-oral-history-at-the-maine-folklife-center": {
+    "key": "NortheastFolklore",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/us"
+  },
+  "norwegian-collection-of-folk-music": {
+    "key": "Folkemusikk",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/norway"
+  },
+  "norwegian-ethnological-research": {
+    "key": "NEG",
+    "kind": "institution-abbreviation",
+    "source": "https://norskfolkemuseum.no/norsk-etnologisk-granskings-arkiv"
+  },
+  "norwegian-folklore-archive": {
+    "key": "NFS",
+    "kind": "institution-abbreviation",
+    "source": "https://www.hf.uio.no/ikos/tjenester/kunnskap/samlinger/norsk-folkeminnesamling/om/"
+  },
+  "the-society-of-swedish-literature-in-finland": {
+    "key": "SLS",
+    "kind": "institution-abbreviation",
+    "source": "https://www.sls.fi/en/what-is-the-society-of-swedish-literature-in-finland/"
+  },
+  "student-ethnographic-association-of-belarus": {
+    "key": "StudentEthnography",
+    "kind": "name-based",
+    "source": "https://www.traditionarchives.org/archives/belarus"
+  }
+}

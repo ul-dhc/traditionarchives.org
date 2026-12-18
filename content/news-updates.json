@@ -1,0 +1,111 @@
+[
+  {
+    "id": "sief2027",
+    "title": "Frontiers: hidden, visible, mobile",
+    "meta": "3–6 August 2027 | Bolzano, Italy & online",
+    "summary": "The SIEF2027 panels are now published, including sessions on tradition archives, digitisation ethics, translation and computational methods. Paper and poster proposals are due by 18 January 2027.",
+    "paragraphs": [
+      "SIEF2027 will take place at the Free University of Bozen-Bolzano and online. The congress theme is “Frontiers: hidden, visible, mobile”.",
+      "The panel call has closed. The congress website lists the call for papers and posters for 16 December 2026–18 January 2027. Consult the individual session pages for proposal options and the latest information."
+    ],
+    "sessions": [
+      {
+        "code": "T0135",
+        "title": "Where do archives begin and end? Shifting frontiers of tradition archives",
+        "convenors": "Panel and workshop convened by Cliona O’Carroll and Liviu Pop.",
+        "url": "https://nomadit.co.uk/conference/sief2027/p/21582"
+      },
+      {
+        "code": "T0111",
+        "title": "Recirculating Racism, Antigypsyism and Antisemitism? Ethical Issues with Tradition Archives and Digitization Projects [Working Group on Archives]",
+        "convenors": "Roundtable convened by Charlotte Hylten-Cavallius and Helmut Groschwitz.",
+        "url": "https://nomadit.co.uk/conference/sief2027/p/21556"
+      },
+      {
+        "code": "T0056",
+        "title": "Crossing Frontiers in Folklore Archives: Translation, Comparison and Computational Methods",
+        "convenors": "Panel convened by Liina Saarlo, Olha Petrovych and Venla Sykäri.",
+        "url": "https://nomadit.co.uk/conference/sief2027/p/21481"
+      },
+      {
+        "code": "T0018",
+        "title": "Meeting silences: More-than-Human Frontiers in Ethnography and Archives",
+        "convenors": "Panel convened by Kristinn Schram and Tiber Falzett.",
+        "url": "https://nomadit.co.uk/conference/sief2027/p/21271"
+      }
+    ],
+    "links": [
+      {
+        "label": "Congress website",
+        "url": "https://www.siefhome.org/congresses/sief2027/"
+      },
+      {
+        "label": "Browse all panels",
+        "url": "https://nomadit.co.uk/conference/sief2027/panels"
+      }
+    ],
+    "verified_on": "2026-12-16",
+    "tag": "#SIEF2027",
+    "published_on": "2026-12-16",
+    "image": {
+      "asset": "sief2027-logo-blue.png",
+      "alt": "SIEF2027 congress artwork: Hidden, Visible, Mobile Frontiers",
+      "credit": "Congress logo: Gianluca Camillini, Free University of Bozen-Bolzano. Source: SIEF2027.",
+      "source": "https://www.siefhome.org/congresses/sief2027/"
+    }
+  },
+  {
+    "id": "folklore-creative-industries-bergen-2026",
+    "title": "Folklore and Creative Industries",
+    "meta": "19–20 October 2026 | Bergen, Norway",
+    "summary": "A University of Bergen workshop explored the use of folklore archives in creative industries, bringing together perspectives from archival research, music and film.",
+    "paragraphs": [
+      "The Forum for Digital Folklore Archives and Creative Industries organised this workshop at the University of Bergen. Its public announcement names contributors from music and film, including singer Gunnhild Storli and screenwriter Espen Aukan.",
+      "The workshop was scheduled for 19 October, 13:00–16:30, and 20 October, 09:00–14:30, in Seminar Room 1, Øysteinsgate 1. The announcement appears in the research group’s autumn 2026 programme."
+    ],
+    "links": [
+      {
+        "label": "Workshop announcement and programme information",
+        "url": "https://www4.uib.no/en/research/research-groups/vernacular-narratives-customs-and-beliefs"
+      }
+    ],
+    "verified_on": "2026-12-16",
+    "image": {
+      "asset": "bergen-kyrre-kverndokk-2026.png",
+      "alt": "Kyrre Kverndokk opening the Folklore and Creative Industries workshop in Bergen.",
+      "credit": "Kyrre Kverndokk opening the workshop.",
+      "kind": "photograph"
+    }
+  },
+  {
+    "id": "tradition-archives-in-motion-2026",
+    "title": "Tradition Archives in Motion",
+    "meta": "29 June – 1 July 2026 | Freiburg, Germany",
+    "summary": "The SIEF Working Group on Archives met in Freiburg for an international conference on good practices and challenges with folklore collections, including digitisation, access, preservation and community engagement.",
+    "paragraphs": [
+      "Tradition Archives in Motion: Sounding out Good Practices and Challenges with Folk Collections took place from 29 June to 1 July 2026. The Centre for Popular Culture and Music at the University of Freiburg hosted the conference in cooperation with the SIEF Working Group on Archives and the Institute for Cultural Analysis of the Germans of Eastern Europe (IKDE).",
+      "Around 35 participants shared 20 presentations over three days. Discussions addressed digital collections, ethical questions, participatory approaches and sustainable archival practice. The programme included visits to the ZPKM and IKDE."
+    ],
+    "links": [
+      {
+        "label": "Programme and abstracts",
+        "url": "https://uni-freiburg.de/zpkm/wp-content/uploads/sites/43/Abstracts_SIEF-Archives_2026.pdf"
+      },
+      {
+        "label": "Conference website",
+        "url": "https://uni-freiburg.de/zpkm/tradition-archives-2026/"
+      },
+      {
+        "label": "Conference report in the SIEF Newsletter",
+        "url": "https://www.siefhome.org/publications/newsletter/24-2/item7.shtml"
+      }
+    ],
+    "image": {
+      "asset": "news-4b252dd8d31a8c2f.jpg",
+      "alt": "Archival storage drawers at the University of Freiburg, German Folk Song Archive",
+      "credit": "Photo: Ralf Rühmeier / University of Freiburg / ZPKM.",
+      "source": "https://uni-freiburg.de/zpkm/tradition-archives-2026/"
+    },
+    "verified_on": "2026-12-16"
+  }
+]

@@ -1,0 +1,693 @@
+{
+  "schema_version": "1.0",
+  "title": "Digital folklore resources",
+  "source": "https://docs.google.com/spreadsheets/d/1WjKggmVh1iInJS6kambp67f0Myi-0V20Ge0BACZqVvc/edit",
+  "imported_on": "2026-12-16",
+  "license": null,
+  "records": [
+    {
+      "id": "folke",
+      "title": "FOLKE",
+      "subtitle": "Digital Interface for Swedish Folklore Materials",
+      "description": "Folke is a digital archive platform developed by the Institute for Language and Folklore (ISOF) in Sweden, offering open access to handwritten folklore materials, dialect recordings, questionnaires, etc. from the 1800s onward. It consists of two complementary services: **→ Folke Sök**, a user-friendly interface for browsing and transcribing materials by location or keyword, and **→ Folke Forska**, a research-focused tool with advanced search and visualization features for scholarly exploration.",
+      "links": [
+        "https://sok.folke.isof.se",
+        "https://forska.folke.isof.se"
+      ],
+      "countries": [
+        "Sweden"
+      ],
+      "types": [
+        "digital archive",
+        "crowdsourcing tool",
+        "map-based tool",
+        "search service"
+      ],
+      "established": 2021,
+      "contact": "folke[at]isof.se",
+      "languages": "Materials in Swedish. \nInterface in Swedish.",
+      "publications": [],
+      "materials": [
+        "manuscripts",
+        "texts"
+      ],
+      "thumbnail": "https://i.ibb.co/dJ03F8VX/folke.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "garamantas-lv",
+      "title": "garamantas.lv",
+      "subtitle": "Digital Archive of Latvian Folklore",
+      "description": "The digital archive of the Archives of Latvian Folklore (ALF), part of the Institute of Literature, Folklore and Art at the University of Latvia. It is part of HUMMA.LV digital infrastructure and offers public access to a wide range of materials – including manuscripts, audio recordings, images, and life writing – from the ALF and other collections. In addition to providing access, the platform includes tools for collecting and crowdsourcing, such as manuscript transcription. The latest campaign, *Centenary Task Force*, was launched in 2024 to mark the 100th anniversary of the ALF.",
+      "links": [
+        "https://garamantas.lv",
+        "https://lfk100.garamantas.lv"
+      ],
+      "countries": [
+        "Latvia"
+      ],
+      "types": [
+        "digital archive",
+        "crowdsourcing tool",
+        "part of larger digital infrastructure",
+        "map-based tool",
+        "search service"
+      ],
+      "established": 2014,
+      "contact": "garamantas[at]lulfmi.lv",
+      "languages": "Materials available in Latvian and regional dialects, Latgalian, Roma, Livonian, German, Polish, Belarus, Russian. \nInterface in Latvian, Latgalian, English.",
+      "publications": [
+        "Reinsone, S., & Laime, S. (2022). Latviešu folkloras krātuves digitālais arhīvs garamantas.lv: izveidošana un attīstības perspektīvas [Digital Archive of Latvian Folklore Garamantas.lv: Development Perspectives]. Letonica, 47, 50–69. https://doi.org/10.35539/LTNC.2022.0047.S.R.S.L.52.69",
+        "Laime, S., & Reinsone, S. (2024). HUMMA.LV: Towards a collaborative digital platform for humanities and arts in Latvia. Baltic Journal of Modern Computing, 12(4), 487–492. https://doi.org/10.22364/bjmc.2024.12.4.10"
+      ],
+      "materials": [
+        "manuscripts",
+        "texts",
+        "audio recordings",
+        "photos"
+      ],
+      "thumbnail": "https://i.ibb.co/0yxF2DR7/garamantas.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "samla-no",
+      "title": "samla.no",
+      "subtitle": "Digital Infrastructure of Norwegian Tradition Archives",
+      "description": "Norway’s national digital archive for folklore and cultural heritage, uniting collections from the University of Oslo, the University of Bergen, and the Norwegian Museum of Cultural History. The platform provides structured, open access to a wide range of materials, including folktales, ballads, customs, ethnographic notes, audio recordings, and images – documenting both everyday traditions and regional cultural expressions.",
+      "links": [
+        "https://samla.no"
+      ],
+      "countries": [
+        "Norway"
+      ],
+      "types": [
+        "digital archive",
+        "search service"
+      ],
+      "established": 2024,
+      "contact": "samla[at]uib.no",
+      "languages": "Materials in Norwegian. \nInterface in Norwegian (Bokmål, Nynorsk) and English.\n",
+      "publications": [
+        "Foldvik, T. (2024, November 20). Searchable Norwegian tradition archives – The SAMLA project. Sustainable Digital Scholarly Editions Network. https://doi.org/10.58079/12rm8",
+        "Kverndokk, K. 2022. SAMLA: Nå digitaliserer vi norske tradisjonsarkiver. Folkeminner Vol. 73: 44 – 56.",
+        "Ågotnes. H-J. 2024. Norske folkeminnesamlingar tilgjengelege i eit felles digitalt arkiv: SAMLA. Heimen, 61(3), 257 - 26"
+      ],
+      "materials": [
+        "manuscripts",
+        "texts",
+        "photos"
+      ],
+      "thumbnail": "https://i.ibb.co/MkqCCXpD/samla.png",
+      "institutions": [
+        "University of Bergen – Ethno-Folkloristic Archive (EFA)",
+        "University of Oslo – Norwegian Folklore Archive (NFS)",
+        "Norsk Folkemuseum – Norwegian Ethnological Research (NEG)"
+      ],
+      "lead_institution": "University of Bergen",
+      "technical_development": "University Library of Bergen",
+      "archive_keys": [
+        "EFA",
+        "NFS",
+        "NEG"
+      ],
+      "sources": [
+        "https://www.uib.no/forskning/forskningsinfrastruktur/samla-digitalisering-av-norske-tradisjonsarkiv"
+      ],
+      "verified_on": "2026-12-16",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "duchas",
+      "title": "Dúchas",
+      "subtitle": "Irish National Folklore Collection",
+      "description": "The digital platform Dúchas.ie is Ireland’s national folklore repository, developed by the National Folklore Collection (NFC) at University College Dublin, in collaboration with the Department of Culture, Heritage and the Gaeltacht. It provides free public access to a vast range of digitized archival materials – including school essays, folktales, legends, customs, and ethnographic information – collected primarily during the 20th century. The digital platform features the *Schools’ Collection (1937–39)*, contributed by schoolchildren across Ireland, alongside manuscripts from the *Main Manuscript Collection*, *Photographic Collection*, and others.  \nIn addition to access and research tools, Dúchas.ie promotes participatory engagement through **Meitheal Dúchas.ie**, a community-driven crowdsourcing initiative that invites users to transcribe and enrich archival texts.\n",
+      "links": [
+        "https://www.duchas.ie",
+        "https://www.duchas.ie/en/meitheal"
+      ],
+      "countries": [
+        "Ireland"
+      ],
+      "types": [
+        "digital archive",
+        "crowdsourcing tool",
+        "search service"
+      ],
+      "established": null,
+      "contact": "eolas[at]duchas.ie",
+      "languages": "Materials in Irish (Gaeilge), English, Scots Gaelic, and Manx.\nInterface in Irish and English.",
+      "publications": [
+        "Ó Raghallaigh, B., Scannell, K., & Dowling, M. (2019). Improving full-text search results on dúchas.ie using language technology. In Proceedings of the Celtic Language Technology Workshop (pp. 63–69). Association for Computational Linguistics. https://aclanthology.org/W19-6909",
+        "Ó Cleircín, G., Mac Eacháin, C., & Bale, A. (2015). Managing the digitization and online publication of sensitive heritage material in the Dúchas project. New Review of Information Networking, 20(1–2), 194–199. https://doi.org/10.1080/13614576.2015.1112613"
+      ],
+      "materials": [],
+      "thumbnail": "https://i.ibb.co/rRnCL7mK/duchas.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "hidden-heritages",
+      "title": "Hidden Heritages",
+      "subtitle": "Online Portal of Scottish and Irish Gaelic Folktales",
+      "description": "Hidden Heritages is an online portal hosting over 5,500 digitised Scottish and Irish Gaelic folktales, drawn from the School of Scottish Studies Archives and the Irish National Folklore Collection. Users can search and filter stories (e.g. by theme, date and language), explore interactive maps and, in some cases, access original fieldwork recordings through the Tobar an Dualchais / Kist o Riches portal.",
+      "links": [
+        "https://www.hiddenheritages.ai"
+      ],
+      "countries": [
+        "UK",
+        "Scotland",
+        "Ireland"
+      ],
+      "types": [
+        "digital collection",
+        "map-based tool"
+      ],
+      "established": 2025,
+      "contact": "hiddenheritages[at]ed.ac.uk",
+      "languages": "Materials in Irish Gaelic, Scottish Gaelic, and English.\nInterface in English, Gaeilge (Irish Gaelic), and Gàidhlig (Scottish Gaelic).",
+      "publications": [
+        "Lamb, W., Ó Raghallaigh, B., Alex, B., Falzett, T., & Hillers, B. (Eds.). (2026). Decoding the oral traditions of Scotland and Ireland: From manuscripts to models. Edinburgh University Press",
+        "Lamb, W., Han, D., Klejch, O., Alex, B., & Bell, P. (2025). Synthesising a corpus of Gaelic traditional narrative with cross-lingual text expansion. In Proceedings of the 5th Celtic Language Technology Workshop (pp. 12–26). https://aclanthology.org/2025.cltw-1.2.pdf",
+        "Meaney, J.-A., Alex, B., & Lamb, W. (2024). Evaluating and adapting large language models to represent folktales in low-resource languages. In Proceedings of the 4th International Conference on Natural Language Processing for Digital Humanities (pp. 319–324). https://aclanthology.org/2024.nlp4dh-1.31.pdf"
+      ],
+      "materials": [],
+      "thumbnail": "https://i.ibb.co/Jw4sCYL8/hidden-heritages.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "sagnagrunnur",
+      "title": "Sagnagrunnur",
+      "subtitle": "A Geographically Mapped Database of Icelandic Folk Legends",
+      "description": "Sagnagrunnur is a map-based digital database of Icelandic folk legends, developed at the Árni Magnússon Institute for Icelandic Studies. It visualizes tales geographically, linking them to both the places mentioned in the legends and the homes of storytellers and collectors. The database includes material from major collections recorded between the mid-19th and early 20th centuries.",
+      "links": [
+        "https://sagnagrunnur.arnastofnun.is/"
+      ],
+      "countries": [
+        "Iceland"
+      ],
+      "types": [
+        "digital collection",
+        "map-based tool"
+      ],
+      "established": 2014,
+      "contact": "terry[at]hi.is",
+      "languages": "Materials in Icelandic.\nInterface in Icelandic and English.",
+      "publications": [
+        "Gunnell, T. (2010). Sagnagrunnur: A new database of Icelandic folk legends in print. Folklore: Electronic Journal of Folklore, 45, 151–162. Eesti Kirjandusmuuseum. https://doi.org/10.7592/FEJF2010.45.gunnell"
+      ],
+      "materials": [],
+      "thumbnail": "https://i.ibb.co/C55JwsFv/sagnagrunnur.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "kivike",
+      "title": "Kivike",
+      "subtitle": "Central Archival System of the Estonian Literary Museum",
+      "description": "Kivike is the digital archive and access portal of the Estonian Literary Museum. It brings together a wide range of cultural heritage materials, including extensive collections from the Estonian Folklore Archives, such as digitized manuscripts, sound recordings, photographs, and fieldwork documentation related to folk traditions.",
+      "links": [
+        "https://kivike.kirmus.ee"
+      ],
+      "countries": [
+        "Estonia"
+      ],
+      "types": [
+        "digital archive",
+        "search service"
+      ],
+      "established": null,
+      "contact": "kivike[at]kirmus.ee",
+      "languages": "Interface in Estonian. ",
+      "publications": [
+        "Kulasalu, K. (2015). Estonian folklore, cultural history and literature in a digital form: The file repository and archival information system Kivike. Folklore: Electronic Journal of Folklore, 60, 141–160. https://www.ceeol.com/search/article-detail?id=288096"
+      ],
+      "materials": [],
+      "thumbnail": "https://i.ibb.co/cXr4JF1G/kivike.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "runoregi",
+      "title": "Runoregi",
+      "subtitle": "User interface for Finnish Tetrameter Poetry",
+      "description": "Runoregi is a Web-based user interface for browsing a large corpus of Finnic tetrameter poetry. In addition to combining several independent collections, it also provides innovative similarity detection and visualization algorithms, allowing the user to quickly move between related texts, read similar texts in a side-by-side view, find occurrences of lines and passages regardless of linguistic variation, and more.\n",
+      "links": [
+        "https://runoregi.fi"
+      ],
+      "countries": [
+        "Finland",
+        "Estonia"
+      ],
+      "types": [
+        "text corpus",
+        "visualization tool"
+      ],
+      "established": null,
+      "contact": "",
+      "languages": "Interface in English.",
+      "publications": [
+        "Janicki, M. M., Kallio, K., Väina, M., & Mäkelä, E. (2024). Developing a digital research environment for Finnic oralpoetry. Baltic Journal of Modern Computing, 12(4), 535–547. https://doi.org/10.22364/bjmc.2024.12.4.15",
+        "Maciej Janicki, Kati Kallio & Mari Sarv (2022). Exploring Finnic written oral folk poetry through string similarity. Digital Scholarship in the Humanities. https://doi.org/10.1093/llc/fqac034"
+      ],
+      "materials": [
+        "texts"
+      ],
+      "thumbnail": "https://i.ibb.co/N2Q27MSM/runoregi.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "danish-folklore-nexus",
+      "title": "Danish Folklore Nexus",
+      "subtitle": "",
+      "description": "The Danish Folklore Nexus is a digital research environment for exploring the extensive Evald Tang Kristensen Collection of Danish folklore. It provides innovative tools for navigating thousands of legends, folktales, and ethnographic records through keyword searches, geographic mapping, and topic-based visualizations. Interfaces like WitchHunter and GhostScope allow users to trace patterns in themes such as witchcraft, haunting, and myth across time and place. The Nexus is also integrated into the ISEBEL search service, supporting broader comparative research across multiple folklore collections.\n",
+      "links": [
+        "https://scando.ist.berkeley.edu/folklorenexus"
+      ],
+      "countries": [
+        "US",
+        "Denmark"
+      ],
+      "types": [
+        "digital collection",
+        "map-based tool",
+        "text corpus",
+        "visualization tool"
+      ],
+      "established": null,
+      "contact": "",
+      "languages": "Interface in English. Materials in Danish. ",
+      "publications": [
+        "Tangherlini, T. R., & Broadwell, P. M. (2014). Sites of (re)Collection: Creating the Danish Folklore Nexus. Journal of Folklore Research, 51(2), 223–247. https://doi.org/10.2979/jfolkrese.51.2.223",
+        "Broadwell, P. M., & Tangherlini, T. R. (2016). WitchHunter: Tools for the geo-semantic exploration of a Danish folklore corpus. Journal of American Folklore, 129(511), 14–42. https://doi.org/10.5406/jamerfolk.129.511.0014"
+      ],
+      "materials": [],
+      "thumbnail": "https://i.ibb.co/7J0HXZxc/danish-folklore.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "wossidia",
+      "title": "WossiDiA\n",
+      "subtitle": "Wossidlo Digital Archive",
+      "description": "Wossidia is a comprehensive research platform built around the Wossidlo Digital Archive (WossiDiA), which presents the extensive ethnographic and folklore collection of Richard Wossidlo (1859–1939). At its core, WossiDiA offers access to nearly two million digitized manuscript pages – notes, correspondence, and excerpts – documenting dialects, customs, narratives, and everyday culture in Mecklenburg. Using a specially developed hypergraph database, Wossidia enables users to navigate Wossidlo’s original card index logic, explore complex thematic and regional linkages, and access transcriptions and metadata-rich resources. Together, these tools preserve and make searchable an unparalleled record of folk traditions and linguistic diversity in northern Germany, supporting both academic research and public engagement.\n",
+      "links": [
+        "https://www.wossidia.de",
+        "https://apps.wossidia.de"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "types": [
+        "digital archive"
+      ],
+      "established": null,
+      "contact": "petra.himstedt-vaid[at]uni-rostock.de",
+      "languages": "Materials in German. Interface in German and English. ",
+      "publications": [
+        "Schmitt, C., Schering, A.-C. (2023). WossiDiA: A pioneer of digitized tradition archives and its hypergraph technology. Fabula, 64(1–2), 128–157. https://doi.org/10.1515/fabula-2023-0007"
+      ],
+      "materials": [],
+      "thumbnail": "https://i.ibb.co/0RztqxBw/wossidlo.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "sks-finna",
+      "title": "SKS Finna",
+      "subtitle": "Access Portal to the Archive and Library Collections of the Finnish Literature Society",
+      "description": "SKS Finna is the digital access portal of the Finnish Literature Society (SKS), providing access to part of its extensive archival and library collections, including Finnish, Karelian and Ingrian folklore materials, manuscripts, publications, and open access books. It is part of Finna, Finland’s national search service that brings together the collections of archives, libraries, and museums into one searchable platform.",
+      "links": [
+        "https://finlit.finna.fi"
+      ],
+      "countries": [
+        "Finland"
+      ],
+      "types": [
+        "digital archive",
+        "search service",
+        "part of larger digital infrastructure"
+      ],
+      "established": null,
+      "contact": "arkisto[at]finlit.fi",
+      "languages": "Interface in Finnish, Swedish and English.",
+      "publications": [],
+      "materials": [
+        "metadata for library and archival colletions",
+        "open access books and digitized archival items (manuscripts",
+        "sound recordings",
+        "photographs",
+        "drawings) relating to folklore",
+        "literature and cultural history"
+      ],
+      "thumbnail": "https://i.ibb.co/Rk2JdyDw/finna.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "isebel",
+      "title": "ISEBEL",
+      "subtitle": "Intelligent Search Engine for Belief Legends",
+      "description": "ISEBEL (Intelligent Search Engine for Belief Legends) is a multilingual digital search platform that aggregates folktales and metadata from five European regions: the Netherlands, Flanders, Denmark, North-East Germany, and Iceland. It draws from major folklore databases such as the Folktale Database of the Low Countries (Merteens Institute), the Danish Folktale Database, WossiDiA (University of Rostock), and Sagnagrunnur. The platform focuses on orally transmitted legends – stories about ghosts, hauntings, devils, witches, werewolves, hidden treasures, and similar supernatural themes. Users can search in English or in the original story languages (Dutch, Frisian, Flemish, Danish, (Low) German, and Icelandic), with support for Boolean queries and direct links to the source collections. ",
+      "links": [
+        "https://search.isebel.eu"
+      ],
+      "countries": [
+        "International",
+        "Denmark",
+        "Iceland",
+        "Germany",
+        "Netherlands",
+        "US"
+      ],
+      "types": [
+        "multilingual search engine",
+        "metadata aggregator",
+        "search service"
+      ],
+      "established": null,
+      "contact": "",
+      "languages": "Interface in English. Materials in Dutch, Frisian, Flemish, Danish, (Low) German, and Icelandic.",
+      "publications": [
+        "Meder, T., Himstedt-Vaid, P., & Meyer, H. (2023). The ISEBEL project: Collecting international narrative heritage ina multilingual search engine. Fabula, 64(1–2), 107–127. https://doi.org/10.1515/fabula-2023-0006"
+      ],
+      "materials": [],
+      "thumbnail": "https://i.ibb.co/8DWBs95t/isebel.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "verhalenbank-nl",
+      "title": "verhalenbank.nl",
+      "subtitle": "Dutch Folktale Database",
+      "description": "The Folktale Bank of the Low Countries, maintained by the Meertens Institute, is a digital archive of over 100,000 folktales from the Netherlands and Flanders. It includes a wide range of genres – fairy tales, legends, jokes, riddles, and more – in Dutch, Frisian, and regional languages. Enriched with metadata and classification, the database serves both researchers and the public, allowing users to browse, search, and contribute stories. Selected materials are also integrated into the international ISEBEL legend search engine.\n\n\n\n\n\n\n\n\n",
+      "links": [
+        "https://www.verhalenbank.nl"
+      ],
+      "countries": [
+        "Netherlands"
+      ],
+      "types": [
+        "digital collection",
+        "map-based tool"
+      ],
+      "established": null,
+      "contact": "",
+      "languages": "Interface in Dutch. Materials in Dutch, Frisian, and regional dialects.",
+      "publications": [],
+      "materials": [],
+      "thumbnail": "https://i.ibb.co/Myf0W4Cz/merteens.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "database-of-lithuanian-folklore-archive",
+      "title": "Database of Lithuanian Folklore Archive",
+      "subtitle": "",
+      "description": "A digital platform developed by the Institute of Lithuanian Literature and Folklore that provides access to Lithuanian folklore heritage. It features digitised manuscripts, audio recordings, photographs, and metadata, with materials spanning from the 19th century to today. ",
+      "links": [
+        "https://tautosakos-rankrastynas.lt"
+      ],
+      "countries": [
+        "Lithuania"
+      ],
+      "types": [
+        "digital archive"
+      ],
+      "established": null,
+      "contact": "archive[at]llti.lt",
+      "languages": "Interface in Lithuanian and English. ",
+      "publications": [],
+      "materials": [],
+      "thumbnail": "https://i.ibb.co/TqDGn4LJ/tautosako.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "tobar-an-dualchais-kist-o-riches",
+      "title": "Tobar an Dualchais / Kist o Riches",
+      "subtitle": "Digital Platform for Scottish Audio Recordings",
+      "description": "Tobar an Dualchais / Kist o Riches is Scotland’s key digital platform for accessing audio recordings of the nation’s oral and cultural heritage. Drawing from the archives of the School of Scottish Studies, The Canna Collection, and BBC Radio nan Gàidheal, the resource offers recordings of songs, stories, poetry, traditions, and local histories from the 1930s onwards.",
+      "links": [
+        "https://www.tobarandualchais.co.uk"
+      ],
+      "countries": [
+        "UK",
+        "Scotland"
+      ],
+      "types": [
+        "digital archive"
+      ],
+      "established": null,
+      "contact": "",
+      "languages": "Interface in English and Gaelic. Materials in Gaelic, Scots and English.",
+      "publications": [],
+      "materials": [
+        "audio recordings"
+      ],
+      "thumbnail": "https://i.ibb.co/3ZHhvh9/tobar.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "minner",
+      "title": "Minner",
+      "subtitle": "Memory Collecting Platform",
+      "description": "Minner.no is a crowdsourcing platform developed by Norsk Folkemuseum, Nordiska Museet, and KulturIT to collect personal memories and experiences from across Norway. Individuals can contribute stories or join thematic projects led by cultural institutions.",
+      "links": [
+        "https://minner.no"
+      ],
+      "countries": [
+        "Norway"
+      ],
+      "types": [
+        "crowdsourcing tool"
+      ],
+      "established": null,
+      "contact": "audun.kjus[at]norskfolkemuseum.no",
+      "languages": "Interface in Norwegian (Bokmål and Nynorsk) and English.",
+      "publications": [],
+      "materials": [
+        "texts",
+        "questionnaires"
+      ],
+      "thumbnail": "https://i.ibb.co/j9R1Z12w/minner.png",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "minnen",
+      "title": "Minnen",
+      "subtitle": "Memory Collecting Platform",
+      "description": "Minnen.se is a collaborative crowdsourcing platform run by museums and cultural heritage institutions in Sweden for collecting and preserving personal memories and stories. Contributors can respond to thematic calls or archived topics, helping build a shared digital memory bank. Developed in partnership with KulturIT in Norway. ",
+      "links": [
+        "https://minnen.se"
+      ],
+      "countries": [
+        "Sweden"
+      ],
+      "types": [
+        "crowdsourcing tool"
+      ],
+      "established": null,
+      "contact": "minnen[at]nordiskamuseet.se",
+      "languages": "Interface in Swedish and English.",
+      "publications": [],
+      "materials": [
+        "texts",
+        "questionnaires"
+      ],
+      "thumbnail": "https://i.ibb.co/wh5z4qWy/minnen.png",
+      "link_correction": {
+        "previous_url": "https://minner.se",
+        "source": "https://www.nordiskamuseet.se/utforska/samlingar/",
+        "checked_on": "2026-12-16",
+        "note": "Corrected Swedish platform hostname to institution-confirmed Minnen.se; direct interactive operation not verified."
+      },
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "teikas",
+      "title": "Latvian Folk Legends",
+      "subtitle": "Teikas – Latvian Folk Legend Platform",
+      "description": "A digital platform developed at the Digital Humanities Centre, Faculty of Humanities, University of Latvia, for exploring Latvian folk legends from volumes 13–15 of Pēteris Šmits’s Latviešu pasakas un teikas (1925–1937). It offers Latvian texts with German translations, source metadata, a text browser, maps and network visualisations. The platform is currently under development.",
+      "links": [
+        "https://dhc.lu.lv/teikas/"
+      ],
+      "countries": [
+        "Latvia"
+      ],
+      "types": [
+        "digital archive",
+        "map-based tool",
+        "search service"
+      ],
+      "established": null,
+      "contact": "dhc@lu.lv",
+      "languages": "Texts in Latvian, with German translations. Interface language options: Latvian, German and English.",
+      "publications": [],
+      "materials": [
+        "texts"
+      ],
+      "thumbnail": "",
+      "institutions": [
+        "Digital Humanities Centre, Faculty of Humanities, University of Latvia"
+      ],
+      "sources": [
+        "https://dhc.lu.lv/teikas/",
+        "https://dhc.lu.lv/teikas/par-projektu/"
+      ],
+      "verified_on": "2026-12-16",
+      "status": "under development",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "id": "folklore-archiving-during-the-pandemic",
+      "title": "Folklore Archiving during the Pandemic",
+      "subtitle": "SIEF2021 Working Group on Archives poster",
+      "description": "Folklore and tradition archives have been busy documenting everyday life and cultural expressions related to the pandemic, as well as continued working on other archival projects. Projects presented in the SIEF2021 poster provide a sample of our work. We encourage you to be curious, learn about these projects, and explore them following this link:",
+      "links": [
+        "https://sites.google.com/ualberta.ca/sief2021-wga/poster"
+      ],
+      "countries": [
+        "International"
+      ],
+      "types": [
+        "online exhibition"
+      ],
+      "established": 2021,
+      "contact": "",
+      "languages": "Interface in English.",
+      "publications": [],
+      "materials": [
+        "project descriptions",
+        "poster"
+      ],
+      "thumbnail": "",
+      "thumbnail_label": "SIEF2021",
+      "thumbnail_caption": "Folklore archiving during the pandemic",
+      "institutions": [
+        "SIEF Working Group on Archives"
+      ],
+      "sources": [
+        "https://www.traditionarchives.org/resources/digital-resources",
+        "https://sites.google.com/ualberta.ca/sief2021-wga/poster"
+      ],
+      "verified_on": "2026-12-16",
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "countries": [
+        "Finland"
+      ],
+      "established": null,
+      "contact": "arkivet@sls.fi",
+      "languages": "Swedish.",
+      "publications": [],
+      "thumbnail": "https://www.sls.fi/wp-content/uploads/2023/02/SLS_logo_hoger_3rad_RGB.png",
+      "institutions": [
+        "Svenska litteratursällskapet i Finland (SLS)"
+      ],
+      "archive_keys": [
+        "SLS"
+      ],
+      "verified_on": "2026-12-16",
+      "id": "sls-finna",
+      "title": "SLS Finna",
+      "subtitle": "Svenska litteratursällskapets arkiv och bibliotek",
+      "description": "The search service for the archives and library of the Society of Swedish Literature in Finland (SLS). It provides collection descriptions and digitised manuscripts, photographs, sound recordings, music notation, maps and films. Only part of the archival holdings is available online; further material is accessible in the research rooms.",
+      "links": [
+        "https://sls.finna.fi/"
+      ],
+      "types": [
+        "digital archive",
+        "search service"
+      ],
+      "materials": [
+        "manuscripts",
+        "photographs",
+        "audio recordings",
+        "music notation",
+        "maps",
+        "video"
+      ],
+      "thumbnail_label": "SLS",
+      "thumbnail_caption": "Finna",
+      "sources": [
+        "https://sls.finna.fi/",
+        "https://www.sls.fi/en/search-and-order/"
+      ],
+      "collection": "digital-archives-and-collections",
+      "thumbnail_asset": "images/sls-logo.png",
+      "thumbnail_source": "https://www.sls.fi/en/",
+      "thumbnail_alt": "Svenska litteratursällskapet i Finland (SLS) logo"
+    },
+    {
+      "countries": [
+        "Finland"
+      ],
+      "established": null,
+      "contact": "arkivet@sls.fi",
+      "languages": "Swedish.",
+      "publications": [],
+      "thumbnail": "",
+      "institutions": [
+        "Svenska litteratursällskapet i Finland (SLS)"
+      ],
+      "archive_keys": [
+        "SLS"
+      ],
+      "verified_on": "2026-12-16",
+      "id": "finlands-svenska-folkdiktning",
+      "title": "Finlands svenska folkdiktning",
+      "subtitle": "The Swedish folk poetry of Finland",
+      "description": "A digital edition of Finland-Swedish folk traditions, including tales, legends, proverbs, riddles, folk music, folk belief and games. It brings together digitised folklore volumes and edited music volumes, with melodies available to listen to and download.",
+      "links": [
+        "https://folkdiktning.sls.fi/"
+      ],
+      "types": [
+        "digital collection",
+        "search service"
+      ],
+      "materials": [
+        "texts",
+        "music notation",
+        "audio recordings"
+      ],
+      "thumbnail_label": "FSF",
+      "thumbnail_caption": "Finlands svenska folkdiktning",
+      "sources": [
+        "https://www.sls.fi/en/our-digital-editions-and-databases/",
+        "https://folkdiktning.sls.fi/"
+      ],
+      "collection": "digital-archives-and-collections"
+    },
+    {
+      "countries": [
+        "Finland"
+      ],
+      "established": null,
+      "contact": "arkivet@sls.fi",
+      "languages": "Swedish.",
+      "publications": [],
+      "thumbnail": "",
+      "institutions": [
+        "Svenska litteratursällskapet i Finland (SLS)"
+      ],
+      "archive_keys": [
+        "SLS"
+      ],
+      "verified_on": "2026-12-16",
+      "id": "finlandssvenska-ordsprak-och-talesatt",
+      "title": "Finlandssvenska ordspråk och talesätt",
+      "subtitle": "Finland-Swedish proverbs and sayings",
+      "description": "A searchable collection of Finland-Swedish proverbs and sayings recorded in dialect between 1880 and 2005. Entries can be explored by keyword, place or thematic category.",
+      "links": [
+        "https://ordsprak.sls.fi/"
+      ],
+      "types": [
+        "digital collection",
+        "search service"
+      ],
+      "materials": [
+        "texts"
+      ],
+      "thumbnail_label": "Ordspråk",
+      "thumbnail_caption": "SLS · Proverbs and sayings",
+      "sources": [
+        "https://ordsprak.sls.fi/",
+        "https://www.sls.fi/en/search-and-order/"
+      ],
+      "collection": "digital-archives-and-collections"
+    }
+  ],
+  "collection": "digital-archives-and-collections"
+}

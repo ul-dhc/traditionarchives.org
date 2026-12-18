@@ -1,0 +1,345 @@
+{
+  "checked_on": "2026-12-16",
+  "original_resources_reviewed": 17,
+  "current_catalogue_records": 18,
+  "method": "Bounded official institutional resources/collection hub review and direct platform retrieval where possible. This is not a full holdings audit or a guarantee of interactive operation. Existing archive scan is linked by key. Newly found does not mean newly launched.",
+  "resources": [
+    {
+      "resource_id": "folke",
+      "resource": "FOLKE",
+      "institution_or_partners": "Institute for Language and Folklore (ISOF)",
+      "related_archive_keys": [],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://www.isof.se/folkminnen/vara-folkminnesarkiv/utforska-folkminnessamlingarna"
+      ],
+      "result": "Institutional resources hub confirms Folke and additional Hitta folkmusiken, Matkartan, Sägenkartan and open archive data. The direct Folke endpoint renders a JavaScript loading shell to the research tool. Original established=2021 needs review: the ISOF 2023 annual report describes a launch in early 2022."
+    },
+    {
+      "resource_id": "garamantas-lv",
+      "resource": "garamantas.lv",
+      "institution_or_partners": "Archives of Latvian Folklore, ILFA, University of Latvia",
+      "related_archive_keys": [
+        "LFK"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://www.lfk.lv/e-resursi",
+        "https://lfk.lv/krajums/autobiografijas"
+      ],
+      "result": "Institutional e-resources checked in the 25-archive review. Dainuskapis and the legacy parallel corpus are not automatically new standalone records. Direct garamantas retrieval was blocked by the research tool; this is not evidence that the site is offline."
+    },
+    {
+      "resource_id": "samla-no",
+      "resource": "samla.no",
+      "institution_or_partners": "University of Bergen (lead; EFA), University of Oslo (NFS), Norsk Folkemuseum (NEG)",
+      "related_archive_keys": [
+        "NFS",
+        "NEG"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://www.uib.no/forskning/forskningsinfrastruktur/samla-digitalisering-av-norske-tradisjonsarkiv",
+        "https://samla.no/viewer/",
+        "https://www.hf.uio.no/humit/ressurser/eventyr-sagn/index.html",
+        "https://www.sls.fi/publications/sagenkartan/",
+        "https://norskfolkemuseum.no/tilgang-til-klausulert-arkivmateriale",
+        "https://norskfolkemuseum.no/Samlingene"
+      ],
+      "result": "SAMLA main page and UiB project page confirm three archival collections. The project was led from UiB; the University Library handles technical development. EFA was absent from our institution directory and has now been added as #EFA. Older EFA and NFS holdings and NEG questionnaires through 2016 are included; not every object is unrestricted."
+    },
+    {
+      "resource_id": "duchas",
+      "resource": "Dúchas",
+      "institution_or_partners": "National Folklore Collection, University College Dublin; Dublin City University collaboration",
+      "related_archive_keys": [
+        "NFC"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://www.duchas.ie/en",
+        "https://www.duchas.ie/en/cbef/recordings"
+      ],
+      "result": "Live collections navigation confirms manuscripts, schools, photographs and audio. Audio and transcription are parts of the existing platform, not duplicate platforms. Institutional further-resource search is covered by NFC review."
+    },
+    {
+      "resource_id": "hidden-heritages",
+      "resource": "Hidden Heritages",
+      "institution_or_partners": "University of Edinburgh and Dublin City University; SSSA and NFC source collections",
+      "related_archive_keys": [
+        "NFC"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://www.hiddenheritages.ai/en/about",
+        "https://library.ed.ac.uk/heritage-collections/collections-and-search/research-resources/school-of-scottish-studies-archives",
+        "https://www.duchas.ie/en/cbef/recordings"
+      ],
+      "result": "The project is run by Edinburgh and DCU, using Scottish Studies and NFC collections. Automated transcriptions require accuracy caveats. Irish texts use the Dúchas API. The Edinburgh institution also offers Calum Maclean and Maclagan access routes; these must not be presented as newly launched."
+    },
+    {
+      "resource_id": "sagnagrunnur",
+      "resource": "Sagnagrunnur",
+      "institution_or_partners": "University of Iceland project; advanced access through Ísmús / Árni Magnússon Institute",
+      "related_archive_keys": [
+        "Arni"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://sagnagrunnur.arnastofnun.is/",
+        "https://www.arnastofnun.is/is/gagnasofn-um-handrit-thjodfraedi-og-ornefni"
+      ],
+      "result": "The platform identifies Terry Gunnell at the University of Iceland and Trausti Dagsson, with the mapped version dated 2014, and links an advanced Ísmús version. The original catalogue description attributes development only to Árni Magnússon Institute: this needs attribution review. Do not duplicate Sagnagrunnur when adding the broader Ísmús portal."
+    },
+    {
+      "resource_id": "kivike",
+      "resource": "Kivike",
+      "institution_or_partners": "Estonian Literary Museum / Estonian Folklore Archives",
+      "related_archive_keys": [
+        "ERA"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://kivike.kirmus.ee",
+        "https://www.folklore.ee/era/leidmine/arhe.htm",
+        "https://www.folklore.ee/regilaul/andmebaasist",
+        "https://www.folklore.ee/ebaas/",
+        "https://folklore.ee/eesti-utlused/konekaanud/"
+      ],
+      "result": "Live virtual reading room and institutional specialist databases checked. Additional Regilaul, Uka-uka and phraseology resources are in the archive review. Only-file and only-text search options distinguish metadata from available digital objects."
+    },
+    {
+      "resource_id": "runoregi",
+      "resource": "Runoregi",
+      "institution_or_partners": "Finnish Literature Society, University of Helsinki and Estonian Literary Museum",
+      "related_archive_keys": [
+        "SKS",
+        "ERA"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://blogs.helsinki.fi/filter-project/tools/",
+        "https://www.kirmus.ee/en/node/1485",
+        "https://aineistot.finlit.fi/exist/apps/skvr",
+        "https://tietava.finlit.fi/en/phonograms/",
+        "https://www.folklore.ee/era/leidmine/arhe.htm",
+        "https://www.folklore.ee/regilaul/andmebaasist",
+        "https://www.folklore.ee/ebaas/",
+        "https://folklore.ee/eesti-utlused/konekaanud/"
+      ],
+      "result": "Official FILTER tools page confirms Runoregi, Octavo and FILTER Visualizations. Direct Runoregi retrieval was unavailable to the research tool. Tools share corpora; preserve this relationship and avoid treating the underlying corpus as another institution. Maintenance after the project is described as time limited, not guaranteed indefinitely."
+    },
+    {
+      "resource_id": "danish-folklore-nexus",
+      "resource": "Danish Folklore Nexus",
+      "institution_or_partners": "University of California, Berkeley research environment; Danish Folklore Archives source collection",
+      "related_archive_keys": [
+        "Folkemindesamling"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://scando.ist.berkeley.edu/folklorenexus/",
+        "https://scando.ist.berkeley.edu/macroscope.html",
+        "https://www.kb.dk/en/find-materials/collections/folklore-archive"
+      ],
+      "result": "Current app gives a JavaScript shell. Official Macroscope hub also documents WitchHunter, GhostScope and ElfYelp. Search indexing and direct hub retrieval differed over the 2024 versus 2013 interface and legacy notices, so old tools require interactive verification before addition. Royal Danish Library direct collection access is covered separately."
+    },
+    {
+      "resource_id": "wossidia",
+      "resource": "WossiDiA",
+      "institution_or_partners": "University of Rostock, Wossidlo Research Unit and University Library",
+      "related_archive_keys": [],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://www.wossidia.de/",
+        "https://www.ub.uni-rostock.de/standorte-einrichtungen/richard-wossidlo-zentrum/wossidlo-archiv/"
+      ],
+      "result": "Both platform and library confirm the digital archive and institutional responsibility. Related local chronicles and ISEBEL are documented; no independently verified new folklore platform was found in the bounded review. Further paper holdings are not automatically digitised."
+    },
+    {
+      "resource_id": "sks-finna",
+      "resource": "SKS Finna",
+      "institution_or_partners": "Finnish Literature Society (SKS)",
+      "related_archive_keys": [
+        "SKS"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://finlit.finna.fi",
+        "https://aineistot.finlit.fi/exist/apps/skvr",
+        "https://tietava.finlit.fi/en/phonograms/"
+      ],
+      "result": "Live institutional Finna gateway confirmed. SKVR/JR and Phonograms are additional access routes documented in the SKS review, not new versions of Finna. A catalogue hit does not always mean full digital access."
+    },
+    {
+      "resource_id": "isebel",
+      "resource": "ISEBEL",
+      "institution_or_partners": "Meertens Institute, University of Rostock and UC Berkeley research collaboration",
+      "related_archive_keys": [
+        "Meertens"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://www.wossidia.de/",
+        "https://isfnr.org/resources/online-digital-databases-of-folkloric-material/",
+        "https://meertens.knaw.nl/collectie-type/databank/",
+        "https://meertens.knaw.nl/meertens-collectie/nederlandse-liederenbank/",
+        "https://meertens.knaw.nl/meertens-collectie/kaartenbank/",
+        "https://meertens.knaw.nl/meertens-collectie/soundbites/"
+      ],
+      "result": "Rostock platform identifies the joint project; ISFNR lists the search URL. Direct search and project endpoints could not be retrieved by the research tool. Sources support the collaboration, but live interactive search and current corpus coverage still need manual verification. Do not label it offline solely from tool failure."
+    },
+    {
+      "resource_id": "verhalenbank-nl",
+      "resource": "verhalenbank.nl",
+      "institution_or_partners": "Meertens Institute",
+      "related_archive_keys": [
+        "Meertens"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://meertens.knaw.nl/collectie-type/databank/",
+        "https://meertens.knaw.nl/meertens-collectie/nederlandse-liederenbank/",
+        "https://meertens.knaw.nl/meertens-collectie/kaartenbank/",
+        "https://meertens.knaw.nl/meertens-collectie/soundbites/"
+      ],
+      "result": "Institutional database registry and specialist platforms checked in archive review. Liederenbank, Kaartenbank and Dialectenbank are candidates. Direct Verhalenbank retrieval unavailable to the research tool. Vragenlijstenbank is reported no longer online and must not be promoted as a live tool."
+    },
+    {
+      "resource_id": "database-of-lithuanian-folklore-archive",
+      "resource": "Database of Lithuanian Folklore Archive",
+      "institution_or_partners": "Institute of Lithuanian Literature and Folklore",
+      "related_archive_keys": [
+        "LTR"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://tautosakos-rankrastynas.lt",
+        "https://irasai.archyvas.llti.lt/?lang=en",
+        "https://elpp.archyvas.llti.lt/",
+        "https://www.knygadvaris.lt/",
+        "https://www.sutartines.info/slaviunas/",
+        "https://www.aruodai.lt/",
+        "https://archyvas.llti.lt/nuotraukos/"
+      ],
+      "result": "Live manuscript/archive database confirmed. Specialist recordings, songs, books and sutartinės access routes are documented in the LTR review. Shared infrastructure and collection scope should be shown explicitly; temporary service interruptions are noted by the institution."
+    },
+    {
+      "resource_id": "tobar-an-dualchais-kist-o-riches",
+      "resource": "Tobar an Dualchais / Kist o Riches",
+      "institution_or_partners": "Collaborative platform using SSSA (University of Edinburgh), National Trust for Scotland Canna Collection and BBC Radio nan Gàidheal",
+      "related_archive_keys": [],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://library.ed.ac.uk/heritage-collections/collections-and-search/research-resources/school-of-scottish-studies-archives",
+        "https://library.ed.ac.uk/heritage-collections/using-the-collections/digitisation"
+      ],
+      "result": "Edinburgh documents the three contributing archives and restricted scope: excerpts are online, while further sound can be available by appointment or request. Direct platform retrieval was unavailable to the research tool. Calum Maclean catalogue and Maclagan scans are additional institutional routes, with registration/on-site limits."
+    },
+    {
+      "resource_id": "minner",
+      "resource": "Minner",
+      "institution_or_partners": "Norsk Folkemuseum / NEG and participating museums; KulturIT platform",
+      "related_archive_keys": [
+        "NEG"
+      ],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://kulturit.org/minne",
+        "https://kulturit.org/minnen/versjon",
+        "https://norskfolkemuseum.no/tilgang-til-klausulert-arkivmateriale",
+        "https://norskfolkemuseum.no/Samlingene"
+      ],
+      "result": "Platform provider and museum reviewed. Each museum owns/manages its own content; KulturIT supplies shared infrastructure. Same software as Swedish Minnen does not make the collections identical. Direct endpoint retrieval unavailable to the research tool; existing NEG review covers institutional alternatives."
+    },
+    {
+      "resource_id": "minnen",
+      "resource": "Minnen",
+      "institution_or_partners": "Nordiska museet and participating Swedish museums; KulturIT platform",
+      "related_archive_keys": [],
+      "checked_on": "2026-12-16",
+      "sources": [
+        "https://www.nordiskamuseet.se/utforska/samlingar/",
+        "https://kulturit.org/minnen/versjon",
+        "https://dokument.nordiskamuseet.se/"
+      ],
+      "result": "Nordiska museet confirms Minnen.se and its separate digital document archive, questionnaires, photographs and publications. IMPORTANT: the imported catalogue URL is https://minner.se, while the institution identifies https://minnen.se. Corrected to the institution-confirmed hostname; neither endpoint could be interactively verified in this bounded tool review. The document portal is a distinct addition candidate, not another name for Minnen."
+    }
+  ],
+  "additional_candidates": [
+    {
+      "institution": "ISOF",
+      "title": "Hitta folkmusiken",
+      "url": "https://hittafolkmusiken.isof.se/",
+      "supporting_page": "https://www.isof.se/folkminnen/vara-folkminnesarkiv/utforska-folkminnessamlingarna",
+      "access_and_limitations": "Searchable sound-recording catalogue with some online listening; other recordings restricted to listening stations."
+    },
+    {
+      "institution": "ISOF",
+      "title": "Matkartan / Matkult",
+      "url": "https://www.matkult.se/",
+      "supporting_page": "https://www.isof.se/folkminnen/vara-folkminnesarkiv/utforska-folkminnessamlingarna",
+      "access_and_limitations": "Traditional food culture, recipes and archival records on a map; thematic portal, not the whole ISOF archive."
+    },
+    {
+      "institution": "ISOF; NFS; SLS",
+      "title": "Sägenkartan",
+      "url": "https://sagenkartan.isof.se/",
+      "supporting_page": "https://www.isof.se/folkminnen/vara-folkminnesarkiv/utforska-folkminnessamlingarna",
+      "access_and_limitations": "Shared legend map; already found in NFS/SLS scan, so deduplicate."
+    },
+    {
+      "institution": "ISOF",
+      "title": "Open archive data",
+      "url": "https://www.isof.se/utforska/oppna-data/oppna-arkivdata",
+      "supporting_page": "https://www.isof.se/folkminnen/vara-folkminnesarkiv/utforska-folkminnessamlingarna",
+      "access_and_limitations": "Dataset access route; individual data licences and scope require per-dataset review."
+    },
+    {
+      "institution": "University of Edinburgh",
+      "title": "Calum Maclean Collection Online Catalogue",
+      "url": "https://www.calum-maclean-project.celtscot.ed.ac.uk/home/",
+      "supporting_page": "https://library.ed.ac.uk/heritage-collections/collections-and-search/research-resources/school-of-scottish-studies-archives",
+      "access_and_limitations": "Institution confirms digital manuscript access; registration requires emailing Heritage Collections. Direct catalogue not interactively verified."
+    },
+    {
+      "institution": "University of Edinburgh",
+      "title": "Maclagan manuscript scans",
+      "url": "https://openbooks.is.ed.ac.uk/",
+      "supporting_page": "https://library.ed.ac.uk/heritage-collections/collections-and-search/research-resources/school-of-scottish-studies-archives",
+      "access_and_limitations": "Some scans available through Open Books; full search database is on-site. General portal needs a collection-specific link before catalogue addition."
+    },
+    {
+      "institution": "University of Helsinki; SKS; ERA",
+      "title": "Octavo",
+      "url": "https://jiemakel.github.io/octavo-nui/",
+      "supporting_page": "https://blogs.helsinki.fi/filter-project/tools/",
+      "access_and_limitations": "Text and metadata search for FILTER corpora; JavaScript interface, linked by official project."
+    },
+    {
+      "institution": "University of Helsinki; SKS; ERA",
+      "title": "FILTER Visualizations",
+      "url": "https://filter-visualizations.rahtiapp.fi/",
+      "supporting_page": "https://blogs.helsinki.fi/filter-project/tools/",
+      "access_and_limitations": "Maps and corpus/type visualisations; project notes limited-duration post-project maintenance."
+    },
+    {
+      "institution": "Nordiska museet",
+      "title": "Digital document archive",
+      "url": "https://dokument.nordiskamuseet.se/",
+      "supporting_page": "https://www.nordiskamuseet.se/utforska/samlingar/",
+      "access_and_limitations": "Institutionally linked digitised documents, questionnaires and memories. Portal tool retrieval unavailable; no claim that all archival holdings are online."
+    },
+    {
+      "institution": "University of Bergen",
+      "title": "Ethno-Folkloristic Archive (EFA)",
+      "url": "https://www4.uib.no/universitetsbiblioteket/spesialsamlingene/etno-folkloristisk-arkiv",
+      "supporting_page": "https://www.uib.no/forskning/forskningsinfrastruktur/samla-digitalisering-av-norske-tradisjonsarkiv",
+      "access_and_limitations": "Institution profile added as #EFA; older collections use existing SAMLA platform, so no duplicate digital-resource record."
+    }
+  ],
+  "approved_additions": [
+    "teikas (digital resource)",
+    "EFA (institution profile)"
+  ]
+}

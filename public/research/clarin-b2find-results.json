@@ -1,0 +1,3459 @@
+[
+  {
+    "query": "folklore",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28folklore%29&rows=100",
+    "count": 7,
+    "items": [
+      {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "63298ab0-23bb-4efc-8553-f2e13de4bfcf",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:36:37.212599",
+        "metadata_modified": "2025-07-06T04:52:14.624623",
+        "name": "c0472d9e-f52a-5597-bd96-c5849a50e145",
+        "notes": "The database contains audio and video material related to traditional culture - songs, folktales, legends, life stories and various collective or individual folklore related performances. The content has been either specifically contributed to the Archives of Latvian Folklore or collected by its staff members.",
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Audio and video database of Latvian folklore",
+        "type": "dataset",
+        "url": null,
+        "version": "095aa68e4f8ca500fd50c594c6d7be27eb920c87918b11b19e584a5f151eeeeb",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Contributor",
+            "value": "Bērziņa-Reinsone, Sanita"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "application/octet-stream; downloadable_files_count: 0"
+          },
+          {
+            "key": "Language",
+            "value": "Latvian"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:11372/LRT-188"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11372/LRT-188"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2014"
+          },
+          {
+            "key": "Publisher",
+            "value": "Archives of Latvian Folklore, Institute of Literature, Folklore and Art, University of Latvia"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://www.lfk.lv/kratuve/records.jsp?lg=en"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz11372LRT18820250624T194145Zcom1185800097C00000007710AAcom112343430col1185800097C00000007710B8Audio and video database of Latvian folkloreBrziaReinsone SanitaThe database contains audio and video material related to traditional culture  songs folktales legends life stories and various collective or individual folklore related performances The content has been either specifically contributed to the Archives of Latvian Folklore or collected by its staff members20140730corpushttphdlhandlenet11372LRT188lavapplicationoctetstreamdownloadablefilescount 0LatviaArchives of Latvian Folklore Institute of Literature Folklore and Art University of Latviahttpwwwlfklvkratuverecordsjsplgen"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "7c3daddd-3704-48e8-9034-9d7f57d4dc37",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:36:50.939141",
+        "metadata_modified": "2025-07-06T04:52:48.176056",
+        "name": "7b09efb5-7e8f-564d-a820-d95e8eef251f",
+        "notes": "Latvian proverbs collected by Archives of Latvian Folklore (~ 20 000 items)",
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Collection of Latvian proverbs",
+        "type": "dataset",
+        "url": null,
+        "version": "1f8fd6bfd2561e34cac953eb4ff163ab288b827ab011adac88beb141858172a2",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Contributor",
+            "value": "Bērziņa-Reinsone, Sanita"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "downloadable_files_count: 0"
+          },
+          {
+            "key": "Language",
+            "value": "Latvian"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:11372/LRT-622"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11372/LRT-622"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2005"
+          },
+          {
+            "key": "Publisher",
+            "value": "Archives of Latvian Folklore, Institute of Literature, Folklore and Art, University of Latvia; Institute of Mathematics and Computer Science, University of Latvia"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://valoda.ailab.lv/folklora/sakamvardi/"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz11372LRT62220250624T194147Zcom1185800097C00000007710AAcom112343430col1185800097C00000007710B8Collection of Latvian proverbsBrziaReinsone SanitaLatvian proverbs collected by Archives of Latvian Folklore  20 000 items2005corpushttphdlhandlenet11372LRT622lavdownloadablefilescount 0LatviaArchives of Latvian Folklore Institute of Literature Folklore and Art University of LatviaInstitute of Mathematics and Computer Science University of Latviahttpvalodaailablvfolklorasakamvardi"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "92da00f3-079a-407e-a171-8fad8505d6f6",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:36:28.038715",
+        "metadata_modified": "2025-07-06T04:55:13.318827",
+        "name": "759dcf22-35cd-5749-86c1-a80416ae3e48",
+        "notes": "E-library of early Latvian folkloristics, contain articles about Latvian folklore and its research dated back to period until 1920. > 200 articles.",
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "E-Library of Early Latvian Folkloristics",
+        "type": "dataset",
+        "url": null,
+        "version": "b563bc0d2083f283150eda1c5b84e3dd5bc37380a60167dbdc5253fcc31d2bcf",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Contributor",
+            "value": "Bērziņa-Reinsone, Sanita"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "downloadable_files_count: 0"
+          },
+          {
+            "key": "Language",
+            "value": "Latvian"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:11372/LRT-713"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11372/LRT-713"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2014"
+          },
+          {
+            "key": "Publisher",
+            "value": "Institute of Mathematics and Computer Science, University of Latvia"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://www.korpuss.lv/feb/"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz11372LRT71320250624T194145Zcom1185800097C00000007710AAcom112343430col1185800097C00000007710B8ELibrary of Early Latvian FolkloristicsBrziaReinsone SanitaElibrary of early Latvian folkloristics contain articles about Latvian folklore and its research dated back to period until 1920  200 articles20140730corpushttphdlhandlenet11372LRT713lavdownloadablefilescount 0LatviaInstitute of Mathematics and Computer Science University of Latviahttpwwwkorpusslvfeb"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Vosylytė, Klementina",
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "acae8917-91da-45b6-af98-f381766ad795",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:35:04.214701",
+        "metadata_modified": "2025-06-19T20:35:04.214705",
+        "name": "c1dda071-dd3c-5554-bba9-3d8a61b526fe",
+        "notes": "Palyginimų žodynas. \nThe dictionary contains comparisons collected from the Dictionary of the Lithuanian Language (I–XX volumes), dialect dictionaries, printed and manuscript collections of folklore, Lithuanian literature. Comparisons in the dictionary are presented according to their key word.",
+        "num_resources": 0,
+        "num_tags": 7,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "The Dictionary of the Comparisons (ELEXIS)",
+        "type": "dataset",
+        "url": null,
+        "version": "c6a323c3db7e860272e06392498051bdf21a2f6a1eeb87965a2bde8731e2496f",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "downloadable_files_count: 0"
+          },
+          {
+            "key": "Language",
+            "value": "Lithuanian"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/1541"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/1541"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2020"
+          },
+          {
+            "key": "Publisher",
+            "value": "Institute of the Lithuanian Language"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "https://doi.org/10.35321/palyginimu-zodynas; https://ekalba.lt/palyginimu-zodynas/apie/PAL%20Apie%20%C5%BDodyn%C4%85"
+          },
+          {
+            "key": "ResourceType",
+            "value": "lexicalConceptualResource"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356154120230327T170119Zhdl113561023hdl113561479The Dictionary of the Comparisons ELEXISVosylyt Klementinamonolingual dictionarygeneral dictionaryspecialised dictionarycomparisonliterary languagedialectlexicographic resourcePalyginim odynas \nThe dictionary contains comparisons collected from the Dictionary of the Lithuanian Language IXX volumes dialect dictionaries printed and manuscript collections of folklore Lithuanian literature Comparisons in the dictionary are presented according to their key word20200707lexicalConceptualResourcehttphdlhandlenet113561541lithttpsdoiorg1035321palyginimuzodynasdownloadablefilescount 0Institute of the Lithuanian LanguagehttpsekalbaltpalyginimuzodynasapiePAL20Apie20C5BDodynC485"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "comparison",
+            "id": "3cd5464a-c330-48f9-b8ce-94b3e6ce68d9",
+            "name": "comparison",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "dialect",
+            "id": "b788fb10-51d5-442c-a6fd-d4cada2deb4a",
+            "name": "dialect",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "general dictionary",
+            "id": "8e9cdff2-cfdd-4bd5-84e7-845edd12df91",
+            "name": "general dictionary",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "lexicographic resource",
+            "id": "6e6ba9c8-70d8-454d-bbf5-8f176d114c0d",
+            "name": "lexicographic resource",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "literary language",
+            "id": "ab2e7b77-7a43-4acc-b4cf-75d17a15000e",
+            "name": "literary language",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "monolingual dictionary",
+            "id": "d01c6457-978a-4148-bdd4-7ff576c0ce62",
+            "name": "monolingual dictionary",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "specialised dictionary",
+            "id": "d779c078-366c-486b-92a2-47a99d822aa3",
+            "name": "specialised dictionary",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Butler Yeats, William",
+        "author_email": null,
+        "creator_user_id": "abade941-d64c-43ac-b1eb-0c162c47f890",
+        "id": "56b4292d-02b3-4840-8c9a-df32b2313134",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-10-01T05:14:13.891021",
+        "metadata_modified": "2026-10-01T05:14:13.891029",
+        "name": "3d1dc1fa-82ac-58ca-8c5f-42257db4b9f7",
+        "notes": "This entry contains the first part of the e-book \"Zbrana poezija 4: Pripovedna poezija\" (Collected poems 4: Narrative poetry) by William Butler Yeats, translated into Slovenian by Nada Grošelj and published by Literary society \"Hiša poezije\" in Ljubljana in 2026 (COBISS.SI-ID: 290920963, ISBN: 978-961-7289-56-5).\r\n\r\nThe fourth and final volume of Yeats's collected poetry in Slovenian brings together four narrative poems rooted in Irish mythology and folklore, exploring heroism, love, ageing, loss and the encounter between pagan legend and Christian tradition.",
+        "num_resources": 0,
+        "num_tags": 2,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Sample from the e-book \"Zbrana poezija 4: Pripovedna poezija\" (Collected poems 4: Narrative poetry)",
+        "type": "dataset",
+        "url": null,
+        "version": "a3e9b67680611dea933958fad5cfba1d63d6498263629b531ee55aee5e991566",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/octet-stream; downloadable_files_count: 1"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/2478"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/2478"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2026"
+          },
+          {
+            "key": "Publisher",
+            "value": "Literary society \"Hiša poezije\""
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "https://ela.cobiss.net/ela/portal/hp"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "Creative Commons - Attribution-ShareAlike 4.0 International (CC BY-SA 4.0); PUB; https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356247820260917T113443Zhdl113561023hdl113562145Sample from the ebook Zbrana poezija 4 Pripovedna poezija Collected poems 4 Narrative poetryButler Yeats WilliamebookpoetryThis entry contains the first part of the ebook Zbrana poezija 4 Pripovedna poezija Collected poems 4 Narrative poetry by William Butler Yeats translated into Slovenian by Nada Groelj and published by Literary society Hia poezije in Ljubljana in 2026 COBISSSIID 290920963 ISBN 9789617289565\r\n\r\nThe fourth and final volume of Yeatss collected poetry in Slovenian brings together four narrative poems rooted in Irish mythology and folklore exploring heroism love ageing loss and the encounter between pagan legend and Christian tradition20260914corpushttphdlhandlenet113562478slvCreative Commons  AttributionShareAlike 40 International CC BYSA 40PUBhttpscreativecommonsorglicensesbysa40textplain charsetutf8applicationoctetstreamdownloadablefilescount 1Literary society Hia poezijehttpselacobissnetelaportalhp"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "e book",
+            "id": "d7dcebe5-7a03-4e0a-a56a-2f18d8065dbf",
+            "name": "e book",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "poetry",
+            "id": "8cfafcde-319b-4e11-b7bc-a61d937846e1",
+            "name": "poetry",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Babič, Saša; Miha, Peče; Erjavec, Tomaž; Ivančič Kutin, Barbara; Šrimpf Vendramin, Katarina; Kropej Telban, Monika; Jakop, Nataša; Stanonik, Marija",
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "2fa24581-8637-4cad-b703-58c01b49df4f",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:35:23.283254",
+        "metadata_modified": "2025-06-19T20:35:23.283258",
+        "name": "5263e518-bf85-5691-9c61-40f74e6b5f9c",
+        "notes": "This corpus collects and annotates the extensive and highly valuable diachronic collection of Slovenian proverbs, 50 years and more in the making at the ZRC SAZU Institute of Slovenian Ethnology. It is composed of the structured 2,515 bibliographical items (1578-2010): printed books, journals, calendars, collecting campaigns in different journals, folklore collecting field-works, personal notes, etc. that served as the sources of the proverbs and the collection of the paremiological units. Each one is represented in two ways: as the diplomatic transcription from the source collection (due to the technical difficulties of the transcribers and human errors in transcription, the transcription of older texts is inconsistent) and as the critical transcription which normalizes the alphabet. \r\n\r\nThe words of the critical transcriptions have also been automatically modernised to contemporary spelling, and these words further annotated with lemmas, MULTEXT-East MSDs and Universal dependencies with the CLASSLA toolchain.\r\n\r\nThe canonical encoding of the corpus is TEI, but the corpus is also distributed in two derived encodings. One is the bibliography and sayings as two TSV files, and the other the vertical file, as used by CQP-type concordancers, such as Sketch Engine.",
+        "num_resources": 0,
+        "num_tags": 4,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Collection of Slovenian paremiological units Pregovori 1.0",
+        "type": "dataset",
+        "url": null,
+        "version": "edd8a89d75a917e18de2dbc97ba3069898014bd9211f834b7dc768618ef723ed",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/zip; downloadable_files_count: 3"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/1455"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/1455"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2022"
+          },
+          {
+            "key": "Publisher",
+            "value": "ZRC SAZU; Jožef Stefan Institute"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://hdl.handle.net/11356/1853; https://isn2.zrc-sazu.si/en/programi-in-projekti/traditional-paremiological-units-in-dialogue-with-contemporary-use"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "CLARIN.SI Licence ACA ID-BY-NC-INF-NORED 1.0; https://clarin.si/repository/xmlui/page/licence-aca-id-by-nc-inf-nored-1.0; ACA"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356145520231003T101540Zhdl113561023hdl113561024Collection of Slovenian paremiological units Pregovori 10Babi SaaMiha PeeErjavec TomaIvani Kutin Barbararimpf Vendramin KatarinaKropej Telban MonikaJakop NataaStanonik Marijaparemiologyfolk sayingsTEIproverbsThis corpus collects and annotates the extensive and highly valuable diachronic collection of Slovenian proverbs 50 years and more in the making at the ZRC SAZU Institute of Slovenian Ethnology It is composed of the structured 2515 bibliographical items 15782010 printed books journals calendars collecting campaigns in different journals folklore collecting fieldworks personal notes etc that served as the sources of the proverbs and the collection of the paremiological units Each one is represented in two ways as the diplomatic transcription from the source collection due to the technical difficulties of the transcribers and human errors in transcription the transcription of older texts is inconsistent and as the critical transcription which normalizes the alphabet \r\n\r\nThe words of the critical transcriptions have also been automatically modernised to contemporary spelling and these words further annotated with lemmas MULTEXTEast MSDs and Universal dependencies with the CLASSLA toolchain\r\n\r\nThe canonical encoding of the corpus is TEI but the corpus is also distributed in two derived encodings One is the bibliography and sayings as two TSV files and the other the vertical file as used by CQPtype concordancers such as Sketch Engine20220111corpushttphdlhandlenet113561455slvhttphdlhandlenet113561853CLARINSI Licence ACA IDBYNCINFNORED 10httpsclarinsirepositoryxmluipagelicenceacaidbyncinfnored10ACAtextplain charsetutf8applicationzipapplicationzipapplicationzipdownloadablefilescount 3ZRC SAZUJoef Stefan Institutehttpsisn2zrcsazusienprogramiinprojektitraditionalparemiologicalunitsindialoguewithcontemporaryuse"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "TEI",
+            "id": "be0f3c97-427b-4ddf-923d-4765e087029d",
+            "name": "TEI",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "folk sayings",
+            "id": "03518115-6541-4c31-9940-90b6031f518f",
+            "name": "folk sayings",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "paremiology",
+            "id": "3a524ea1-d6e2-4efb-b60e-8d28de20d546",
+            "name": "paremiology",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "proverbs",
+            "id": "ffa6ad0c-9de9-415a-9946-11a4b82d4889",
+            "name": "proverbs",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Babič, Saša; Miha, Peče; Erjavec, Tomaž; Ivančič Kutin, Barbara; Šrimpf Vendramin, Katarina; Kropej Telban, Monika; Jakop, Nataša; Stanonik, Marija",
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "492aa2ca-58e3-49f7-912d-b4850a3b5fa2",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:34:58.040576",
+        "metadata_modified": "2025-06-19T20:34:58.040581",
+        "name": "b43681d1-c2c1-5ace-9092-57d1a151e99b",
+        "notes": "This corpus collects and annotates the extensive and highly valuable diachronic collection of 37,390 Slovenian proverbs, 50 years and more in the making at the ZRC SAZU Institute of Slovenian Ethnology. Each proverb is linked to its source, and the sources comprise 2,630 bibliographical items (1578-2010): printed books, journals, calendars, collecting campaigns in different journals, folklore collecting field-works, personal notes, etc.\r\n\r\nEach proverb is represented in two ways: in its diplomatic transcription faithful to its source (due to the technical difficulties of the transcribers and human errors in transcription, the transcription of older texts is inconsistent) and as the critical transcription which modernises the alphabet used.\r\n\r\nThe words of the critical transcriptions have also been automatically modernised to contemporary spelling using cSMTiser (https://github.com/clarinsi/csmtiser) trained on the goo300k corpus of historical Slovenian (http://hdl.handle.net/11356/1025), and these words further annotated with lemmas, MULTEXT-East morphosyntactic descriptions (https://nl.ijs.si/ME/V6/msd/html/msd-sl.html) and Universal dependencies (https://universaldependencies.org/) with the CLASSLA toolchain (https://github.com/clarinsi/classla).\r\n\r\nThe canonical encoding of the corpus is TEI, but the corpus is also distributed in two derived encodings. One is the proverbs and teh bibliography as two TSV files, and the other the vertical file with the proverbs, as used by CQP-type concordancers, such as Sketch Engine.\r\n\r\nAs opposed to the previous version 1.0, this version includes 1,183 more proverbs and 115 more bibliographical items and corrects some errors.",
+        "num_resources": 0,
+        "num_tags": 4,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Collection of Slovenian paremiological units Pregovori 1.1",
+        "type": "dataset",
+        "url": null,
+        "version": "ecf7585ba9d6f089f69f0dbcb09fec304d40eaf341ae2fec8547e662d1abf225",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/zip; downloadable_files_count: 3"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/1853"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/1853"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2023"
+          },
+          {
+            "key": "Publisher",
+            "value": "ZRC SAZU; Jožef Stefan Institute"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://hdl.handle.net/11356/1455; https://isn2.zrc-sazu.si/en/programi-in-projekti/traditional-paremiological-units-in-dialogue-with-contemporary-use"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "Creative Commons - Attribution 4.0 International (CC BY 4.0); https://creativecommons.org/licenses/by/4.0/; PUB"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356185320240506T214405Zhdl113561023hdl113561024Collection of Slovenian paremiological units Pregovori 11Babi SaaMiha PeeErjavec TomaIvani Kutin Barbararimpf Vendramin KatarinaKropej Telban MonikaJakop NataaStanonik Marijaparemiologyfolk sayingsTEIproverbsThis corpus collects and annotates the extensive and highly valuable diachronic collection of 37390 Slovenian proverbs 50 years and more in the making at the ZRC SAZU Institute of Slovenian Ethnology Each proverb is linked to its source and the sources comprise 2630 bibliographical items 15782010 printed books journals calendars collecting campaigns in different journals folklore collecting fieldworks personal notes etc\r\n\r\nEach proverb is represented in two ways in its diplomatic transcription faithful to its source due to the technical difficulties of the transcribers and human errors in transcription the transcription of older texts is inconsistent and as the critical transcription which modernises the alphabet used\r\n\r\nThe words of the critical transcriptions have also been automatically modernised to contemporary spelling using cSMTiser httpsgithubcomclarinsicsmtiser trained on the goo300k corpus of historical Slovenian httphdlhandlenet113561025 and these words further annotated with lemmas MULTEXTEast morphosyntactic descriptions httpsnlijssiMEV6msdhtmlmsdslhtml and Universal dependencies httpsuniversaldependenciesorg with the CLASSLA toolchain httpsgithubcomclarinsiclassla\r\n\r\nThe canonical encoding of the corpus is TEI but the corpus is also distributed in two derived encodings One is the proverbs and teh bibliography as two TSV files and the other the vertical file with the proverbs as used by CQPtype concordancers such as Sketch Engine\r\n\r\nAs opposed to the previous version 10 this version includes 1183 more proverbs and 115 more bibliographical items and corrects some errors20230930corpushttphdlhandlenet113561853slvhttphdlhandlenet113561455Creative Commons  Attribution 40 International CC BY 40httpscreativecommonsorglicensesby40PUBtextplain charsetutf8applicationzipapplicationzipapplicationzipdownloadablefilescount 3ZRC SAZUJoef Stefan Institutehttpsisn2zrcsazusienprogramiinprojektitraditionalparemiologicalunitsindialoguewithcontemporaryuse"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "TEI",
+            "id": "be0f3c97-427b-4ddf-923d-4765e087029d",
+            "name": "TEI",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "folk sayings",
+            "id": "03518115-6541-4c31-9940-90b6031f518f",
+            "name": "folk sayings",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "paremiology",
+            "id": "3a524ea1-d6e2-4efb-b60e-8d28de20d546",
+            "name": "paremiology",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "proverbs",
+            "id": "ffa6ad0c-9de9-415a-9946-11a4b82d4889",
+            "name": "proverbs",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    ]
+  },
+  {
+    "query": "folktale",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28folktale%29&rows=100",
+    "count": 2,
+    "items": [
+      {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "a350849f-397a-4776-8d72-d8911c200f36",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:36:05.106048",
+        "metadata_modified": "2025-07-06T04:54:53.031706",
+        "name": "fd9af609-902f-5078-b0a8-fcaa5f2e3305",
+        "notes": "Latvian fairytales and legends collected by Latvian folklorist Pēteris Šmits, published 1927-1938 (15 volumes). It is the largest published collection of Latvian folktales and legends.",
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Latvian Folktales and Legends",
+        "type": "dataset",
+        "url": null,
+        "version": "905bbecdfa5c1f58f7907516f31cb21b3e9b0d8a04ea9ed8c714d20e0d70aade",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Contributor",
+            "value": "Bērziņa-Reinsone, Sanita"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "downloadable_files_count: 0"
+          },
+          {
+            "key": "Language",
+            "value": "Latvian"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:11372/LRT-620"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11372/LRT-620"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "1999"
+          },
+          {
+            "key": "Publisher",
+            "value": "Institute of Mathematics and Computer Science, University of Latvia"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://valoda.ailab.lv/folklora/pasakas/"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz11372LRT62020250624T194147Zcom1185800097C00000007710AAcom112343430col1185800097C00000007710B8Latvian Folktales and LegendsBrziaReinsone SanitaLatvian fairytales and legends collected by Latvian folklorist Pteris mits published 19271938 15 volumes It is the largest published collection of Latvian folktales and legends1999corpushttphdlhandlenet11372LRT620lavdownloadablefilescount 0LatviaInstitute of Mathematics and Computer Science University of Latviahttpvalodaailablvfolklorapasakas"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "63298ab0-23bb-4efc-8553-f2e13de4bfcf",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:36:37.212599",
+        "metadata_modified": "2025-07-06T04:52:14.624623",
+        "name": "c0472d9e-f52a-5597-bd96-c5849a50e145",
+        "notes": "The database contains audio and video material related to traditional culture - songs, folktales, legends, life stories and various collective or individual folklore related performances. The content has been either specifically contributed to the Archives of Latvian Folklore or collected by its staff members.",
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Audio and video database of Latvian folklore",
+        "type": "dataset",
+        "url": null,
+        "version": "095aa68e4f8ca500fd50c594c6d7be27eb920c87918b11b19e584a5f151eeeeb",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Contributor",
+            "value": "Bērziņa-Reinsone, Sanita"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "application/octet-stream; downloadable_files_count: 0"
+          },
+          {
+            "key": "Language",
+            "value": "Latvian"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:11372/LRT-188"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11372/LRT-188"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2014"
+          },
+          {
+            "key": "Publisher",
+            "value": "Archives of Latvian Folklore, Institute of Literature, Folklore and Art, University of Latvia"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://www.lfk.lv/kratuve/records.jsp?lg=en"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz11372LRT18820250624T194145Zcom1185800097C00000007710AAcom112343430col1185800097C00000007710B8Audio and video database of Latvian folkloreBrziaReinsone SanitaThe database contains audio and video material related to traditional culture  songs folktales legends life stories and various collective or individual folklore related performances The content has been either specifically contributed to the Archives of Latvian Folklore or collected by its staff members20140730corpushttphdlhandlenet11372LRT188lavapplicationoctetstreamdownloadablefilescount 0LatviaArchives of Latvian Folklore Institute of Literature Folklore and Art University of Latviahttpwwwlfklvkratuverecordsjsplgen"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    ]
+  },
+  {
+    "query": "\"fairy tales\"",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28%22fairy+tales%22%29&rows=100",
+    "count": 0,
+    "items": []
+  },
+  {
+    "query": "\"folk songs\"",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28%22folk+songs%22%29&rows=100",
+    "count": 0,
+    "items": []
+  },
+  {
+    "query": "proverbs",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28proverbs%29&rows=100",
+    "count": 6,
+    "items": [
+      {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "722249b6-8170-4054-9b3e-4e25d418e03d",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:36:47.249552",
+        "metadata_modified": "2025-07-06T04:53:41.360659",
+        "name": "83fee28f-13a4-5566-bdc8-9b18be15e4e7",
+        "notes": null,
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Corpus of Proverbs and Other Colloquial Expressions",
+        "type": "dataset",
+        "url": null,
+        "version": "f3a5980f27998b1ba503aaa4cca655da6610798b0abf8d778e39738bfa7f763c",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Contributor",
+            "value": "Suutari, Toni"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "downloadable_files_count: 0"
+          },
+          {
+            "key": "Language",
+            "value": "Finnish"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:11372/LRT-777"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11372/LRT-777"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2014"
+          },
+          {
+            "key": "Publisher",
+            "value": "The Research Institute for the Languages of Finland"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://kaino.kotus.fi/korpus/sp/meta/sp_coll_rdf.xml"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz11372LRT77720250624T194148Zcom1185800097C00000007710AAcom112343430col1185800097C00000007710B8Corpus of Proverbs and Other Colloquial ExpressionsSuutari Toni20140730corpushttphdlhandlenet11372LRT777findownloadablefilescount 0FinlandThe Research Institute for the Languages of Finlandhttpkainokotusfikorpusspmetaspcollrdfxml"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "7c3daddd-3704-48e8-9034-9d7f57d4dc37",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:36:50.939141",
+        "metadata_modified": "2025-07-06T04:52:48.176056",
+        "name": "7b09efb5-7e8f-564d-a820-d95e8eef251f",
+        "notes": "Latvian proverbs collected by Archives of Latvian Folklore (~ 20 000 items)",
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Collection of Latvian proverbs",
+        "type": "dataset",
+        "url": null,
+        "version": "1f8fd6bfd2561e34cac953eb4ff163ab288b827ab011adac88beb141858172a2",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Contributor",
+            "value": "Bērziņa-Reinsone, Sanita"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "downloadable_files_count: 0"
+          },
+          {
+            "key": "Language",
+            "value": "Latvian"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:11372/LRT-622"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11372/LRT-622"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2005"
+          },
+          {
+            "key": "Publisher",
+            "value": "Archives of Latvian Folklore, Institute of Literature, Folklore and Art, University of Latvia; Institute of Mathematics and Computer Science, University of Latvia"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://valoda.ailab.lv/folklora/sakamvardi/"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz11372LRT62220250624T194147Zcom1185800097C00000007710AAcom112343430col1185800097C00000007710B8Collection of Latvian proverbsBrziaReinsone SanitaLatvian proverbs collected by Archives of Latvian Folklore  20 000 items2005corpushttphdlhandlenet11372LRT622lavdownloadablefilescount 0LatviaArchives of Latvian Folklore Institute of Literature Folklore and Art University of LatviaInstitute of Mathematics and Computer Science University of Latviahttpvalodaailablvfolklorasakamvardi"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Babič, Saša; Miha, Peče; Erjavec, Tomaž; Ivančič Kutin, Barbara; Šrimpf Vendramin, Katarina; Kropej Telban, Monika; Jakop, Nataša; Stanonik, Marija",
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "492aa2ca-58e3-49f7-912d-b4850a3b5fa2",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:34:58.040576",
+        "metadata_modified": "2025-06-19T20:34:58.040581",
+        "name": "b43681d1-c2c1-5ace-9092-57d1a151e99b",
+        "notes": "This corpus collects and annotates the extensive and highly valuable diachronic collection of 37,390 Slovenian proverbs, 50 years and more in the making at the ZRC SAZU Institute of Slovenian Ethnology. Each proverb is linked to its source, and the sources comprise 2,630 bibliographical items (1578-2010): printed books, journals, calendars, collecting campaigns in different journals, folklore collecting field-works, personal notes, etc.\r\n\r\nEach proverb is represented in two ways: in its diplomatic transcription faithful to its source (due to the technical difficulties of the transcribers and human errors in transcription, the transcription of older texts is inconsistent) and as the critical transcription which modernises the alphabet used.\r\n\r\nThe words of the critical transcriptions have also been automatically modernised to contemporary spelling using cSMTiser (https://github.com/clarinsi/csmtiser) trained on the goo300k corpus of historical Slovenian (http://hdl.handle.net/11356/1025), and these words further annotated with lemmas, MULTEXT-East morphosyntactic descriptions (https://nl.ijs.si/ME/V6/msd/html/msd-sl.html) and Universal dependencies (https://universaldependencies.org/) with the CLASSLA toolchain (https://github.com/clarinsi/classla).\r\n\r\nThe canonical encoding of the corpus is TEI, but the corpus is also distributed in two derived encodings. One is the proverbs and teh bibliography as two TSV files, and the other the vertical file with the proverbs, as used by CQP-type concordancers, such as Sketch Engine.\r\n\r\nAs opposed to the previous version 1.0, this version includes 1,183 more proverbs and 115 more bibliographical items and corrects some errors.",
+        "num_resources": 0,
+        "num_tags": 4,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Collection of Slovenian paremiological units Pregovori 1.1",
+        "type": "dataset",
+        "url": null,
+        "version": "ecf7585ba9d6f089f69f0dbcb09fec304d40eaf341ae2fec8547e662d1abf225",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/zip; downloadable_files_count: 3"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/1853"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/1853"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2023"
+          },
+          {
+            "key": "Publisher",
+            "value": "ZRC SAZU; Jožef Stefan Institute"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://hdl.handle.net/11356/1455; https://isn2.zrc-sazu.si/en/programi-in-projekti/traditional-paremiological-units-in-dialogue-with-contemporary-use"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "Creative Commons - Attribution 4.0 International (CC BY 4.0); https://creativecommons.org/licenses/by/4.0/; PUB"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356185320240506T214405Zhdl113561023hdl113561024Collection of Slovenian paremiological units Pregovori 11Babi SaaMiha PeeErjavec TomaIvani Kutin Barbararimpf Vendramin KatarinaKropej Telban MonikaJakop NataaStanonik Marijaparemiologyfolk sayingsTEIproverbsThis corpus collects and annotates the extensive and highly valuable diachronic collection of 37390 Slovenian proverbs 50 years and more in the making at the ZRC SAZU Institute of Slovenian Ethnology Each proverb is linked to its source and the sources comprise 2630 bibliographical items 15782010 printed books journals calendars collecting campaigns in different journals folklore collecting fieldworks personal notes etc\r\n\r\nEach proverb is represented in two ways in its diplomatic transcription faithful to its source due to the technical difficulties of the transcribers and human errors in transcription the transcription of older texts is inconsistent and as the critical transcription which modernises the alphabet used\r\n\r\nThe words of the critical transcriptions have also been automatically modernised to contemporary spelling using cSMTiser httpsgithubcomclarinsicsmtiser trained on the goo300k corpus of historical Slovenian httphdlhandlenet113561025 and these words further annotated with lemmas MULTEXTEast morphosyntactic descriptions httpsnlijssiMEV6msdhtmlmsdslhtml and Universal dependencies httpsuniversaldependenciesorg with the CLASSLA toolchain httpsgithubcomclarinsiclassla\r\n\r\nThe canonical encoding of the corpus is TEI but the corpus is also distributed in two derived encodings One is the proverbs and teh bibliography as two TSV files and the other the vertical file with the proverbs as used by CQPtype concordancers such as Sketch Engine\r\n\r\nAs opposed to the previous version 10 this version includes 1183 more proverbs and 115 more bibliographical items and corrects some errors20230930corpushttphdlhandlenet113561853slvhttphdlhandlenet113561455Creative Commons  Attribution 40 International CC BY 40httpscreativecommonsorglicensesby40PUBtextplain charsetutf8applicationzipapplicationzipapplicationzipdownloadablefilescount 3ZRC SAZUJoef Stefan Institutehttpsisn2zrcsazusienprogramiinprojektitraditionalparemiologicalunitsindialoguewithcontemporaryuse"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "TEI",
+            "id": "be0f3c97-427b-4ddf-923d-4765e087029d",
+            "name": "TEI",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "folk sayings",
+            "id": "03518115-6541-4c31-9940-90b6031f518f",
+            "name": "folk sayings",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "paremiology",
+            "id": "3a524ea1-d6e2-4efb-b60e-8d28de20d546",
+            "name": "paremiology",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "proverbs",
+            "id": "ffa6ad0c-9de9-415a-9946-11a4b82d4889",
+            "name": "proverbs",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Donaj, Gregor; Antloga, Špela",
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "c25a1e21-9965-4345-96a6-3f57c7f271f7",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:35:29.265937",
+        "metadata_modified": "2025-06-19T20:35:29.265942",
+        "name": "30cec9b1-fe32-5b7f-86ea-ab1e99fdaf49",
+        "notes": "ParaDiom is a parallel corpus with sentences sampled from existing corpora. The corpus contains 1,000 Slovene sentences with their English translation and 1,000 English sentences with their Slovene translations. The sampled sentences contain idioms, similes, and proverbs, which are annotated in the corpus. Sentences were sampled based on a selection of 100 Slovene and 92 English idioms and similes by searching through sentences in the corpora ccGigafida (http://hdl.handle.net/11356/1035), ParlaMint (http://hdl.handle.net/11356/1431), and The Corpus of Late Modern English Texts (http://fedora.clarin-d.uni-saarland.de/clmet/clmet.html). All sampled sentences were tagged with MULTEXT-East MSD tags, Universal Dependencies morphological features and lemmas using Stanza (https://github.com/stanfordnlp/stanza) for English and CLASSLA for Slovene (https://github.com/clarinsi/classla) sentences. Some idioms were found as part of proverbs, which were also annotated. Half of the sampled sentences were translated by hand, and the other half were translated using machine translation and post-editing. We used the Q-CAT annotation tool (http://hdl.handle.net/11356/1262) to annotate the idiomatic expressions. The annotated noun, adjective and adverbial idioms were given the label MWE ID (‘idiomatic multiword expression’), verb idioms MWE VID (‘verbal idiomatic multiword expression’), similes MWE SIM (‘simile’), and proverbs MWE P (‘proverb’).",
+        "num_resources": 0,
+        "num_tags": 3,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Parallel corpus of idiomatic text ParaDiom 1.0",
+        "type": "dataset",
+        "url": null,
+        "version": "686b88cd5e053cd9b230cdb3bce464f8e67702cb1c5cb6c9a23d2d5a7c2ca82e",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/zip; downloadable_files_count: 1"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene; English"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/1714"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/1714"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2022"
+          },
+          {
+            "key": "Publisher",
+            "value": "Faculty of Electrical Engineering and Computer Science, University of Maribor"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "Creative Commons - Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0); https://creativecommons.org/licenses/by-nc-sa/4.0/; PUB"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356171420230327T170116Zhdl113561023hdl113561024Parallel corpus of idiomatic text ParaDiom 10Donaj GregorAntloga pelaparallel corpusTEIidiomatic expressionsParaDiom is a parallel corpus with sentences sampled from existing corpora The corpus contains 1000 Slovene sentences with their English translation and 1000 English sentences with their Slovene translations The sampled sentences contain idioms similes and proverbs which are annotated in the corpus Sentences were sampled based on a selection of 100 Slovene and 92 English idioms and similes by searching through sentences in the corpora ccGigafida httphdlhandlenet113561035 ParlaMint httphdlhandlenet113561431 and The Corpus of Late Modern English Texts httpfedoraclarindunisaarlanddeclmetclmethtml All sampled sentences were tagged with MULTEXTEast MSD tags Universal Dependencies morphological features and lemmas using Stanza httpsgithubcomstanfordnlpstanza for English and CLASSLA for Slovene httpsgithubcomclarinsiclassla sentences Some idioms were found as part of proverbs which were also annotated Half of the sampled sentences were translated by hand and the other half were translated using machine translation and postediting We used the QCAT annotation tool httphdlhandlenet113561262 to annotate the idiomatic expressions The annotated noun adjective and adverbial idioms were given the label MWE ID idiomatic multiword expression verb idioms MWE VID verbal idiomatic multiword expression similes MWE SIM simile and proverbs MWE P proverb20221115corpushttphdlhandlenet113561714slvengCreative Commons  AttributionNonCommercialShareAlike 40 International CC BYNCSA 40httpscreativecommonsorglicensesbyncsa40PUBtextplain charsetutf8applicationzipdownloadablefilescount 1Faculty of Electrical Engineering and Computer Science University of Maribor"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "TEI",
+            "id": "be0f3c97-427b-4ddf-923d-4765e087029d",
+            "name": "TEI",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "idiomatic expressions",
+            "id": "0391a454-bae8-492c-8443-76954adf6ac2",
+            "name": "idiomatic expressions",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "parallel corpus",
+            "id": "f815bb21-ecb3-44f4-a74d-5ccef76a68f5",
+            "name": "parallel corpus",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Babič, Saša; Miha, Peče; Erjavec, Tomaž; Ivančič Kutin, Barbara; Šrimpf Vendramin, Katarina; Kropej Telban, Monika; Jakop, Nataša; Stanonik, Marija",
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "2fa24581-8637-4cad-b703-58c01b49df4f",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:35:23.283254",
+        "metadata_modified": "2025-06-19T20:35:23.283258",
+        "name": "5263e518-bf85-5691-9c61-40f74e6b5f9c",
+        "notes": "This corpus collects and annotates the extensive and highly valuable diachronic collection of Slovenian proverbs, 50 years and more in the making at the ZRC SAZU Institute of Slovenian Ethnology. It is composed of the structured 2,515 bibliographical items (1578-2010): printed books, journals, calendars, collecting campaigns in different journals, folklore collecting field-works, personal notes, etc. that served as the sources of the proverbs and the collection of the paremiological units. Each one is represented in two ways: as the diplomatic transcription from the source collection (due to the technical difficulties of the transcribers and human errors in transcription, the transcription of older texts is inconsistent) and as the critical transcription which normalizes the alphabet. \r\n\r\nThe words of the critical transcriptions have also been automatically modernised to contemporary spelling, and these words further annotated with lemmas, MULTEXT-East MSDs and Universal dependencies with the CLASSLA toolchain.\r\n\r\nThe canonical encoding of the corpus is TEI, but the corpus is also distributed in two derived encodings. One is the bibliography and sayings as two TSV files, and the other the vertical file, as used by CQP-type concordancers, such as Sketch Engine.",
+        "num_resources": 0,
+        "num_tags": 4,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Collection of Slovenian paremiological units Pregovori 1.0",
+        "type": "dataset",
+        "url": null,
+        "version": "edd8a89d75a917e18de2dbc97ba3069898014bd9211f834b7dc768618ef723ed",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/zip; downloadable_files_count: 3"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/1455"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/1455"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2022"
+          },
+          {
+            "key": "Publisher",
+            "value": "ZRC SAZU; Jožef Stefan Institute"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://hdl.handle.net/11356/1853; https://isn2.zrc-sazu.si/en/programi-in-projekti/traditional-paremiological-units-in-dialogue-with-contemporary-use"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "CLARIN.SI Licence ACA ID-BY-NC-INF-NORED 1.0; https://clarin.si/repository/xmlui/page/licence-aca-id-by-nc-inf-nored-1.0; ACA"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356145520231003T101540Zhdl113561023hdl113561024Collection of Slovenian paremiological units Pregovori 10Babi SaaMiha PeeErjavec TomaIvani Kutin Barbararimpf Vendramin KatarinaKropej Telban MonikaJakop NataaStanonik Marijaparemiologyfolk sayingsTEIproverbsThis corpus collects and annotates the extensive and highly valuable diachronic collection of Slovenian proverbs 50 years and more in the making at the ZRC SAZU Institute of Slovenian Ethnology It is composed of the structured 2515 bibliographical items 15782010 printed books journals calendars collecting campaigns in different journals folklore collecting fieldworks personal notes etc that served as the sources of the proverbs and the collection of the paremiological units Each one is represented in two ways as the diplomatic transcription from the source collection due to the technical difficulties of the transcribers and human errors in transcription the transcription of older texts is inconsistent and as the critical transcription which normalizes the alphabet \r\n\r\nThe words of the critical transcriptions have also been automatically modernised to contemporary spelling and these words further annotated with lemmas MULTEXTEast MSDs and Universal dependencies with the CLASSLA toolchain\r\n\r\nThe canonical encoding of the corpus is TEI but the corpus is also distributed in two derived encodings One is the bibliography and sayings as two TSV files and the other the vertical file as used by CQPtype concordancers such as Sketch Engine20220111corpushttphdlhandlenet113561455slvhttphdlhandlenet113561853CLARINSI Licence ACA IDBYNCINFNORED 10httpsclarinsirepositoryxmluipagelicenceacaidbyncinfnored10ACAtextplain charsetutf8applicationzipapplicationzipapplicationzipdownloadablefilescount 3ZRC SAZUJoef Stefan Institutehttpsisn2zrcsazusienprogramiinprojektitraditionalparemiologicalunitsindialoguewithcontemporaryuse"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "TEI",
+            "id": "be0f3c97-427b-4ddf-923d-4765e087029d",
+            "name": "TEI",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "folk sayings",
+            "id": "03518115-6541-4c31-9940-90b6031f518f",
+            "name": "folk sayings",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "paremiology",
+            "id": "3a524ea1-d6e2-4efb-b60e-8d28de20d546",
+            "name": "paremiology",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "proverbs",
+            "id": "ffa6ad0c-9de9-415a-9946-11a4b82d4889",
+            "name": "proverbs",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Raaf, Manuel",
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "6eb271f5-d04b-4258-b534-49d7b7c41d6f",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:36:52.233088",
+        "metadata_modified": "2025-07-06T04:52:10.826585",
+        "name": "ab03fb09-b61a-50d4-b73a-05e62470626a",
+        "notes": "Bavaria's Dialects Online (BDO) is the digital language information system of the three projects \"Bavarian Dictionary\", \"Franconian Dictionary\", and \"Dialectological Information System of Bavarian Swabia\". The database combines the research results of dialect research and presents dictionary articles as well as research data in a freely accessible online tool. \r\n\r\nBDO is not only aimed at scholars, but also at the lay public interested in the language. Here, the vocabulary of all Bavarian dialects is collected in one place and made accessible. The system shows the richness of the dialects of Bavaria in combination. With the new database, one will be able to compare the dialect vocabulary of Old Bavaria, Franconia and Swabia. Authentic dialect evidence is used to illustrate the dialect words in their variety of meanings and regional distribution, as well as to show their use in idioms, proverbs, and much more. BDO allows a whole new look at the vocabulary of the dialects of all parts of the state of Bavaria.",
+        "num_resources": 0,
+        "num_tags": 13,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Bavaria's Dialects Online",
+        "type": "dataset",
+        "url": null,
+        "version": "86a97b35ee81c8f22b8aba9366dc6ddb9c19e41cf428f36bcc8754768f93a2de",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "downloadable_files_count: 0"
+          },
+          {
+            "key": "Language",
+            "value": "German"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:11372/LRT-3736"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11372/LRT-3736"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2021"
+          },
+          {
+            "key": "Publisher",
+            "value": "Bayerische Akademie der Wissenschaften; Bavarian Academy of Sciences and Humanities"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "https://bdo.badw.de"
+          },
+          {
+            "key": "ResourceType",
+            "value": "lexicalConceptualResource"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz11372LRT373620250624T194332Zcom1185800097C00000007710AAcom112343430col1185800097C00000007710B8Bavarias Dialects OnlineRaaf Manueldictionaryweb dictionaryDialektologiedialect variationlanguage variationDialectologydialectologyBavarianBavariaSwabianFrankishFranconian Languagespoken languageBavarias Dialects Online BDO is the digital language information system of the three projects Bavarian Dictionary Franconian Dictionary and Dialectological Information System of Bavarian Swabia The database combines the research results of dialect research and presents dictionary articles as well as research data in a freely accessible online tool \r\n\r\nBDO is not only aimed at scholars but also at the lay public interested in the language Here the vocabulary of all Bavarian dialects is collected in one place and made accessible The system shows the richness of the dialects of Bavaria in combination With the new database one will be able to compare the dialect vocabulary of Old Bavaria Franconia and Swabia Authentic dialect evidence is used to illustrate the dialect words in their variety of meanings and regional distribution as well as to show their use in idioms proverbs and much more BDO allows a whole new look at the vocabulary of the dialects of all parts of the state of Bavaria20210715lexicalConceptualResourcehttphdlhandlenet11372LRT3736deubarswgfrkdownloadablefilescount 0Bayerische Akademie der WissenschaftenBavarian Academy of Sciences and Humanitieshttpsbdobadwde"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "Bavaria",
+            "id": "2ae0bf36-bf56-4d68-b799-3fbca81bc75e",
+            "name": "Bavaria",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Bavarian",
+            "id": "463e62f1-3c58-4637-860e-a2490bac3b77",
+            "name": "Bavarian",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Dialectology",
+            "id": "f278f151-cf4b-42f0-a250-f5ca8aca63ac",
+            "name": "Dialectology",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Dialektologie",
+            "id": "bdacb9f0-f8f4-43df-9a03-4a17cd241c92",
+            "name": "Dialektologie",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Franconian Language",
+            "id": "7a70b694-dce9-48c5-9e53-c0995c51256f",
+            "name": "Franconian Language",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Frankish",
+            "id": "48898ff2-64d0-489c-ace1-7959a316732a",
+            "name": "Frankish",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "Swabian",
+            "id": "374015f4-fe1f-4199-9479-38ff9d5ba603",
+            "name": "Swabian",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "dialect variation",
+            "id": "a9bff0e4-abc5-48dd-aa34-cb6a8f1a4af3",
+            "name": "dialect variation",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "dialectology",
+            "id": "01c1011d-e2a5-4686-b686-dc96f2cd6621",
+            "name": "dialectology",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "dictionary",
+            "id": "5a63d311-b843-41f7-a01d-9715fd967d0d",
+            "name": "dictionary",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "language variation",
+            "id": "4e402f0a-c2c8-402a-80d1-52a1360eee29",
+            "name": "language variation",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "spoken language",
+            "id": "d2babda3-436c-4a5a-99dc-42f45a67d2ee",
+            "name": "spoken language",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "web dictionary",
+            "id": "fd6a7f97-c518-498f-a051-1cd0814612ca",
+            "name": "web dictionary",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    ]
+  },
+  {
+    "query": "legends",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28legends%29&rows=100",
+    "count": 8,
+    "items": [
+      {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "a350849f-397a-4776-8d72-d8911c200f36",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:36:05.106048",
+        "metadata_modified": "2025-07-06T04:54:53.031706",
+        "name": "fd9af609-902f-5078-b0a8-fcaa5f2e3305",
+        "notes": "Latvian fairytales and legends collected by Latvian folklorist Pēteris Šmits, published 1927-1938 (15 volumes). It is the largest published collection of Latvian folktales and legends.",
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Latvian Folktales and Legends",
+        "type": "dataset",
+        "url": null,
+        "version": "905bbecdfa5c1f58f7907516f31cb21b3e9b0d8a04ea9ed8c714d20e0d70aade",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Contributor",
+            "value": "Bērziņa-Reinsone, Sanita"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "downloadable_files_count: 0"
+          },
+          {
+            "key": "Language",
+            "value": "Latvian"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:11372/LRT-620"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11372/LRT-620"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "1999"
+          },
+          {
+            "key": "Publisher",
+            "value": "Institute of Mathematics and Computer Science, University of Latvia"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://valoda.ailab.lv/folklora/pasakas/"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz11372LRT62020250624T194147Zcom1185800097C00000007710AAcom112343430col1185800097C00000007710B8Latvian Folktales and LegendsBrziaReinsone SanitaLatvian fairytales and legends collected by Latvian folklorist Pteris mits published 19271938 15 volumes It is the largest published collection of Latvian folktales and legends1999corpushttphdlhandlenet11372LRT620lavdownloadablefilescount 0LatviaInstitute of Mathematics and Computer Science University of Latviahttpvalodaailablvfolklorapasakas"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "63298ab0-23bb-4efc-8553-f2e13de4bfcf",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:36:37.212599",
+        "metadata_modified": "2025-07-06T04:52:14.624623",
+        "name": "c0472d9e-f52a-5597-bd96-c5849a50e145",
+        "notes": "The database contains audio and video material related to traditional culture - songs, folktales, legends, life stories and various collective or individual folklore related performances. The content has been either specifically contributed to the Archives of Latvian Folklore or collected by its staff members.",
+        "num_resources": 0,
+        "num_tags": 0,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Audio and video database of Latvian folklore",
+        "type": "dataset",
+        "url": null,
+        "version": "095aa68e4f8ca500fd50c594c6d7be27eb920c87918b11b19e584a5f151eeeeb",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Contributor",
+            "value": "Bērziņa-Reinsone, Sanita"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "application/octet-stream; downloadable_files_count: 0"
+          },
+          {
+            "key": "Language",
+            "value": "Latvian"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:11372/LRT-188"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11372/LRT-188"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2014"
+          },
+          {
+            "key": "Publisher",
+            "value": "Archives of Latvian Folklore, Institute of Literature, Folklore and Art, University of Latvia"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://www.lfk.lv/kratuve/records.jsp?lg=en"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz11372LRT18820250624T194145Zcom1185800097C00000007710AAcom112343430col1185800097C00000007710B8Audio and video database of Latvian folkloreBrziaReinsone SanitaThe database contains audio and video material related to traditional culture  songs folktales legends life stories and various collective or individual folklore related performances The content has been either specifically contributed to the Archives of Latvian Folklore or collected by its staff members20140730corpushttphdlhandlenet11372LRT188lavapplicationoctetstreamdownloadablefilescount 0LatviaArchives of Latvian Folklore Institute of Literature Folklore and Art University of Latviahttpwwwlfklvkratuverecordsjsplgen"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "resources": [],
+        "tags": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": null,
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "b9d74a6b-f058-482d-a120-ef65693a07fb",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:35:48.517733",
+        "metadata_modified": "2025-07-06T04:53:29.589468",
+        "name": "1cf32cbb-7d40-5c3c-9c49-6ba87d40fd96",
+        "notes": "Access to novels, narratives, novellas, fairy tales, and legends; Zugriff auf Romane, Erzählungen, Novellen, Märchen, Fabeln und Sagen",
+        "num_resources": 0,
+        "num_tags": 1,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Projekt Gutenberg",
+        "type": "dataset",
+        "url": null,
+        "version": "003212ac8adc77ec24e2d6835f1001c384a3887057cf7f7daaf4dc5421476a64",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "downloadable_files_count: 0"
+          },
+          {
+            "key": "Language",
+            "value": "German"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:11372/LRT-1136"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11372/LRT-1136"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2014"
+          },
+          {
+            "key": "Publisher",
+            "value": "CLARIN"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://gutenberg.spiegel.de/"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz11372LRT113620250624T194137Zcom1185800097C00000007710AAcom112343430col1185800097C00000007710B8Projekt GutenbergGermanistikAccess to novels narratives novellas fairy tales and legends Zugriff auf Romane Erzhlungen Novellen Mrchen Fabeln und Sagen20140730corpushttphdlhandlenet11372LRT1136deudownloadablefilescount 0Germanyhttpgutenbergspiegelde"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "Germanistik",
+            "id": "caf5195f-6364-4707-a993-a132f98b4bf5",
+            "name": "Germanistik",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Butler Yeats, William",
+        "author_email": null,
+        "creator_user_id": "abade941-d64c-43ac-b1eb-0c162c47f890",
+        "id": "56b4292d-02b3-4840-8c9a-df32b2313134",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-10-01T05:14:13.891021",
+        "metadata_modified": "2026-10-01T05:14:13.891029",
+        "name": "3d1dc1fa-82ac-58ca-8c5f-42257db4b9f7",
+        "notes": "This entry contains the first part of the e-book \"Zbrana poezija 4: Pripovedna poezija\" (Collected poems 4: Narrative poetry) by William Butler Yeats, translated into Slovenian by Nada Grošelj and published by Literary society \"Hiša poezije\" in Ljubljana in 2026 (COBISS.SI-ID: 290920963, ISBN: 978-961-7289-56-5).\r\n\r\nThe fourth and final volume of Yeats's collected poetry in Slovenian brings together four narrative poems rooted in Irish mythology and folklore, exploring heroism, love, ageing, loss and the encounter between pagan legend and Christian tradition.",
+        "num_resources": 0,
+        "num_tags": 2,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Sample from the e-book \"Zbrana poezija 4: Pripovedna poezija\" (Collected poems 4: Narrative poetry)",
+        "type": "dataset",
+        "url": null,
+        "version": "a3e9b67680611dea933958fad5cfba1d63d6498263629b531ee55aee5e991566",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/octet-stream; downloadable_files_count: 1"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/2478"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/2478"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2026"
+          },
+          {
+            "key": "Publisher",
+            "value": "Literary society \"Hiša poezije\""
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "https://ela.cobiss.net/ela/portal/hp"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "Creative Commons - Attribution-ShareAlike 4.0 International (CC BY-SA 4.0); PUB; https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356247820260917T113443Zhdl113561023hdl113562145Sample from the ebook Zbrana poezija 4 Pripovedna poezija Collected poems 4 Narrative poetryButler Yeats WilliamebookpoetryThis entry contains the first part of the ebook Zbrana poezija 4 Pripovedna poezija Collected poems 4 Narrative poetry by William Butler Yeats translated into Slovenian by Nada Groelj and published by Literary society Hia poezije in Ljubljana in 2026 COBISSSIID 290920963 ISBN 9789617289565\r\n\r\nThe fourth and final volume of Yeatss collected poetry in Slovenian brings together four narrative poems rooted in Irish mythology and folklore exploring heroism love ageing loss and the encounter between pagan legend and Christian tradition20260914corpushttphdlhandlenet113562478slvCreative Commons  AttributionShareAlike 40 International CC BYSA 40PUBhttpscreativecommonsorglicensesbysa40textplain charsetutf8applicationoctetstreamdownloadablefilescount 1Literary society Hia poezijehttpselacobissnetelaportalhp"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "e book",
+            "id": "d7dcebe5-7a03-4e0a-a56a-2f18d8065dbf",
+            "name": "e book",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "poetry",
+            "id": "8cfafcde-319b-4e11-b7bc-a61d937846e1",
+            "name": "poetry",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Šef, Tadeja",
+        "author_email": null,
+        "creator_user_id": "abade941-d64c-43ac-b1eb-0c162c47f890",
+        "id": "71e4b52b-236f-4f62-b6d5-4e660eadf660",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-05-17T05:00:56.402890",
+        "metadata_modified": "2026-10-01T05:02:00.612225",
+        "name": "efbe8794-4f53-5878-a68e-e04d7d01af12",
+        "notes": "This entry includes the first part of the e-book \"Flosarji\" (Raftsmen) by author Tadeja Šef (COBISS.SI-ID 275223299, ISBN 978-961-7272-67-3).\r\n\r\nThe novel Flosarji takes us into the lives of people in Pohorje and along the Drava River, where raftsmen supported their families with hard work. The story focuses on a young man, Edmund, who is sent on a raft against his will by his father in order to sober up and get away from drinking. On the raft, he meets different men, each with his own destiny, wounds and dreams – Ivan, an experienced raftsman, Mirko, the raft leader, Janko in love and simple Davorin. Together they overcome the dangers of the wild Drava, where they are threatened by whirlpools, rocks and legends about the riverman Gestrin.",
+        "num_resources": 0,
+        "num_tags": 2,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Sample from the e-book \"Flosarji\" (Raftsmen)",
+        "type": "dataset",
+        "url": null,
+        "version": "48bf5c59e84fac2f3d87c460f8a51e0d860c8c6f693bcc5646e4a6025ea1f1e3",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/octet-stream; downloadable_files_count: 1"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/2149"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/2149"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2026"
+          },
+          {
+            "key": "Publisher",
+            "value": "Cultural Centre Maribor (Kulturni center Maribor, so.p.)"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "https://beletrinadigital.si/e-knjiga/flosarji; https://beletrinadigital.si/"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "Creative Commons - Attribution-ShareAlike 4.0 International (CC BY-SA 4.0); PUB; https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356214920260917T175832Zhdl113561023hdl113562145Sample from the ebook Flosarji Raftsmenef TadejaebooknovelThis entry includes the first part of the ebook Flosarji Raftsmen by author Tadeja ef COBISSSIID 275223299 ISBN 9789617272673\r\n\r\nThe novel Flosarji takes us into the lives of people in Pohorje and along the Drava River where raftsmen supported their families with hard work The story focuses on a young man Edmund who is sent on a raft against his will by his father in order to sober up and get away from drinking On the raft he meets different men each with his own destiny wounds and dreams  Ivan an experienced raftsman Mirko the raft leader Janko in love and simple Davorin Together they overcome the dangers of the wild Drava where they are threatened by whirlpools rocks and legends about the riverman Gestrin20260504corpushttphdlhandlenet113562149slvhttpsbeletrinadigitalsieknjigaflosarjiCreative Commons  AttributionShareAlike 40 International CC BYSA 40PUBhttpscreativecommonsorglicensesbysa40textplain charsetutf8applicationoctetstreamdownloadablefilescount 1Cultural Centre Maribor Kulturni center Maribor sophttpsbeletrinadigitalsi"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "e book",
+            "id": "d7dcebe5-7a03-4e0a-a56a-2f18d8065dbf",
+            "name": "e book",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "novel",
+            "id": "103bc389-afb0-4a91-a598-c851bd8bdb7f",
+            "name": "novel",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Sivec, Ivan",
+        "author_email": null,
+        "creator_user_id": "abade941-d64c-43ac-b1eb-0c162c47f890",
+        "id": "c4ae4b07-a66b-4095-88c3-03c71502b7c6",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-10-01T05:22:44.726879",
+        "metadata_modified": "2026-10-01T05:22:44.726887",
+        "name": "eb02dce8-dbaf-552a-b71b-d22ca84a4f39",
+        "notes": "This entry contains the first part of the audiobook \"Upanje nikoli ne umre\" (Hope never dies) by author Ivan Sivec (COBISS.SI-ID 290580227, ISBN 978-961-291-573-5).\r\n\r\nIn the ninth installment of the Slovenian Castle Stories series, writer Ivan Sivec travels to Polzela, following in the footsteps of the famous Knights of Malta and journeying into the second half of the eighteenth century. At that time, the Knights of Malta lived in Komenda Castle, the locals were building a magnificent church on Mount Oljka, raftsmen were still working in the Upper Savinja Valley, and hops were only beginning to gain importance in the Valley of Green Gold. At the heart of the story is the love between Andraž and Nežika, alongside a wealth of folk customs and traditions. The novel follows the rise of the brave young Andraž from his birthplace to the island of Malta, through knightly battles and his eventual elevation among the most distinguished members of the order. Every legend is born from real events and, over the years, only gains in breadth and depth.",
+        "num_resources": 0,
+        "num_tags": 1,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Sample from the audiobook \"Upanje nikoli ne umre\" (Hope never dies)",
+        "type": "dataset",
+        "url": null,
+        "version": "da186ba93a0c20f7611668cfa4baf82b8014962af106af668e25c422ef1407c4",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/octet-stream; downloadable_files_count: 7"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/2566"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/2566"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2026"
+          },
+          {
+            "key": "Publisher",
+            "value": "Audibook d.o.o."
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "https://www.audibook.si/"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "Creative Commons - Attribution-ShareAlike 4.0 International (CC BY-SA 4.0); https://creativecommons.org/licenses/by-sa/4.0/; PUB"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356256620260928T112535Zhdl113561023hdl113562145Sample from the audiobook Upanje nikoli ne umre Hope never diesSivec IvanaudiobookThis entry contains the first part of the audiobook Upanje nikoli ne umre Hope never dies by author Ivan Sivec COBISSSIID 290580227 ISBN 9789612915735\r\n\r\nIn the ninth installment of the Slovenian Castle Stories series writer Ivan Sivec travels to Polzela following in the footsteps of the famous Knights of Malta and journeying into the second half of the eighteenth century At that time the Knights of Malta lived in Komenda Castle the locals were building a magnificent church on Mount Oljka raftsmen were still working in the Upper Savinja Valley and hops were only beginning to gain importance in the Valley of Green Gold At the heart of the story is the love between Andra and Neika alongside a wealth of folk customs and traditions The novel follows the rise of the brave young Andra from his birthplace to the island of Malta through knightly battles and his eventual elevation among the most distinguished members of the order Every legend is born from real events and over the years only gains in breadth and depth20260913corpushttphdlhandlenet113562566slvCreative Commons  AttributionShareAlike 40 International CC BYSA 40httpscreativecommonsorglicensesbysa40PUBtextplain charsetutf8applicationoctetstreamapplicationoctetstreamapplicationoctetstreamapplicationoctetstreamapplicationoctetstreamapplicationoctetstreamapplicationoctetstreamdownloadablefilescount 7Audibook doohttpswwwaudibooksi"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "audiobook",
+            "id": "81c839d0-922e-4d89-a5e5-bc30de05636a",
+            "name": "audiobook",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Lutsai, Kateryna; Křivánková, Dana",
+        "author_email": null,
+        "creator_user_id": "abade941-d64c-43ac-b1eb-0c162c47f890",
+        "id": "70fd3513-0130-4dc5-b742-e3f3a263bb0c",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-07-01T04:51:00.125170",
+        "metadata_modified": "2026-07-01T04:51:00.125178",
+        "name": "c2bac90c-37e8-5942-a2dc-a59585ff0607",
+        "notes": "This dataset employs a comprehensive 11-label classification scheme to categorize scanned images of document pages. The types are based on their content and presentation format. The scheme distinguishes between visual content (drawings, maps, paintings, schematics, and photographs), textual content (handwritten, printed, or machine-typed), and hybrid formats that combine multiple elements. Special attention is given to layout characteristics, with separate labels designated for content presented in tabular or form-like structures versus paragraph or block formats. For instance, we differentiate between standard drawings (DRAW📈) and drawings with table-based legends (DRAW_L📈📏), as well as between regular photographs (PHOTO🌄) and those embedded within tabular layouts (PHOTO_L🌄📏).\n<br>\nThe textual categories are particularly nuanced, distinguishing between three input methods—handwritten (✏️), printed (📄), and machine-typed (📄)—and further subdividing these based on structural organization. Text can appear in either tabular/form-like arrangements (LINE_HW, LINE_P, LINE_T) or in traditional paragraph/block formats (TEXT_HW, TEXT_P, TEXT_T). An additional TEXT📰 category accommodates mixed documents that combine multiple text types or include minor graphical elements, providing flexibility for complex real-world documents.\n<br>\nThe dataset is organized using a 5-fold cross-validation structure, with each fold maintaining an 80-10-10 split for training, development, and test sets respectively. This partitioning information is documented in an accompanying CSV file, enabling robust model evaluation and the potential for ensemble approaches where models trained on different folds can be averaged together to create a more robust combined model, provided they share the same base architecture.",
+        "num_resources": 0,
+        "num_tags": 4,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Content-specific classification of historical page images - annotated dataset",
+        "type": "dataset",
+        "url": null,
+        "version": "a76ab1fd5fae33e6a97c8064faf95650ee3de793a93a1673afe254550a40c3a0",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/octet-stream; application/zip; text/csv; downloadable_files_count: 20"
+          },
+          {
+            "key": "FundingReference",
+            "value": "info:eu-repo/grantAgreement/EC/HORIZON-RIA/101132163"
+          },
+          {
+            "key": "Language",
+            "value": "English; Czech"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:20.500.12800/1-6184"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/20.500.12800/1-6184"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2026"
+          },
+          {
+            "key": "Publisher",
+            "value": "Charles University, Faculty of Mathematics and Physics, Institute of Formal and Applied Linguistics (UFAL); Institute of Archaeology of the Czech Academy of Sciences in Prague"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "https://arxiv.org/abs/2606.07558; https://arxiv.org/abs/2507.21114; http://hdl.handle.net/20.500.12800/1-5959"
+          },
+          {
+            "key": "ResourceType",
+            "value": "Datafile/dataset"
+          },
+          {
+            "key": "Rights",
+            "value": "Creative Commons - Attribution-NonCommercial 4.0 International (CC BY-NC 4.0); http://creativecommons.org/licenses/by-nc/4.0/; PUB"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz20500128001618420260619T133553Zcom20500128002com20500128001col20500128003Contentspecific classification of historical page images  annotated datasetLutsai KaterynaKivnkov Danadocument classification image classification historical documents annotated pagesThis dataset employs a comprehensive 11label classification scheme to categorize scanned images of document pages The types are based on their content and presentation format The scheme distinguishes between visual content drawings maps paintings schematics and photographs textual content handwritten printed or machinetyped and hybrid formats that combine multiple elements Special attention is given to layout characteristics with separate labels designated for content presented in tabular or formlike structures versus paragraph or block formats For instance we differentiate between standard drawings DRAW and drawings with tablebased legends DRAWL as well as between regular photographs PHOTO and those embedded within tabular layouts PHOTOL\nbr\nThe textual categories are particularly nuanced distinguishing between three input methodshandwritten  printed  and machinetyped and further subdividing these based on structural organization Text can appear in either tabularformlike arrangements LINEHW LINEP LINET or in traditional paragraphblock formats TEXTHW TEXTP TEXTT An additional TEXT category accommodates mixed documents that combine multiple text types or include minor graphical elements providing flexibility for complex realworld documents\nbr\nThe dataset is organized using a 5fold crossvalidation structure with each fold maintaining an 801010 split for training development and test sets respectively This partitioning information is documented in an accompanying CSV file enabling robust model evaluation and the potential for ensemble approaches where models trained on different folds can be averaged together to create a more robust combined model provided they share the same base architecture20260620Datafiledatasethttphdlhandlenet205001280016184engcesinfoeurepograntAgreementECHORIZONRIA101132163httpsarxivorgabs260607558httpsarxivorgabs250721114httphdlhandlenet205001280015959Creative Commons  AttributionNonCommercial 40 International CC BYNC 40httpcreativecommonsorglicensesbync40PUBtextplain charsetutf8applicationoctetstreamapplicationoctetstreamapplicationzipapplicationziptextcsvtextcsvapplicationoctetstreamtextcsvapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipdownloadablefilescount 20Charles University Faculty of Mathematics and Physics Institute of Formal and Applied Linguistics UFALInstitute of Archaeology of the Czech Academy of Sciences in Prague"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "annotated pages",
+            "id": "8022d784-d80a-4399-a489-a8831cfc2b0f",
+            "name": "annotated pages",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "document classification",
+            "id": "ee271180-1623-4ab8-8bf7-359a405a5d41",
+            "name": "document classification",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "historical documents",
+            "id": "08acd6a0-45ce-4810-b98a-2e68abf6d2c7",
+            "name": "historical documents",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "image classification",
+            "id": "6f107261-1cee-412b-933d-eb476b5ee573",
+            "name": "image classification",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Lutsai, Kateryna; Křivánková, Dana",
+        "author_email": null,
+        "creator_user_id": "abade941-d64c-43ac-b1eb-0c162c47f890",
+        "id": "514d9417-22a0-413e-956a-29fde0086951",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-10-26T04:50:07.233075",
+        "metadata_modified": "2026-08-01T04:50:10.296755",
+        "name": "6db35e73-03b2-5dc5-9460-42dd2fbac4ba",
+        "notes": "This dataset employs a comprehensive 11-label classification scheme to categorize scanned images of document pages. The types are based on their content and presentation format. The scheme distinguishes between visual content (drawings, maps, paintings, schematics, and photographs), textual content (handwritten, printed, or machine-typed), and hybrid formats that combine multiple elements. Special attention is given to layout characteristics, with separate labels designated for content presented in tabular or form-like structures versus paragraph or block formats. For instance, we differentiate between standard drawings (DRAW📈) and drawings with table-based legends (DRAW_L📈📏), as well as between regular photographs (PHOTO🌄) and those embedded within tabular layouts (PHOTO_L🌄📏).\n\nThe textual categories are particularly nuanced, distinguishing between three input methods—handwritten (✏️), printed (📄), and machine-typed (📄)—and further subdividing these based on structural organization. Text can appear in either tabular/form-like arrangements (LINE_HW, LINE_P, LINE_T) or in traditional paragraph/block formats (TEXT_HW, TEXT_P, TEXT_T). An additional TEXT📰 category accommodates mixed documents that combine multiple text types or include minor graphical elements, providing flexibility for complex real-world documents.\n\nThe dataset is organized using a 5-fold cross-validation structure, with each fold maintaining an 80-10-10 split for training, development, and test sets respectively. This partitioning information is documented in an accompanying CSV file, enabling robust model evaluation and the potential for ensemble approaches where models trained on different folds can be averaged together to create a more robust combined model, provided they share the same base architecture.\n\n---\n\nThis item contains 318 files covered by a license prohibiting their public dissemination. If you need\nthis full dataset including those files for replication of results, request permission from David Novák\nat the Institute of Archeology of the CAS, Prague: novak@arup.cas.cz\n\nFor any other purposes, we recommend using the version of this dataset without these files\nthat is otherwise identical (>99.99%) and released under a CC license:\nhttp://hdl.handle.net/20.500.12800/1-6184",
+        "num_resources": 0,
+        "num_tags": 3,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Content-based annotation of page images from the (archaeological) historical archive",
+        "type": "dataset",
+        "url": null,
+        "version": "4c82dd944139d799d96561f0dd225881a24320ad04bd0f2aa1c10a8ebc16763e",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "lindat-help(at)ufal.mff.cuni.cz"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/csv; image/png; application/zip; application/octet-stream; text/plain; charset=utf-8; downloadable_files_count: 18"
+          },
+          {
+            "key": "FundingReference",
+            "value": "info:eu-repo/grantAgreement/EC/HORIZON-RIA/101132163"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://lindat.mff.cuni.cz/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:lindat.mff.cuni.cz:20.500.12800/1-5959"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/20.500.12800/1-5959"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2025"
+          },
+          {
+            "key": "Publisher",
+            "value": "Charles University in Prague, UFAL"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "http://hdl.handle.net/20.500.12800/1-6184"
+          },
+          {
+            "key": "ResourceType",
+            "value": "IMAGE"
+          },
+          {
+            "key": "Rights",
+            "value": "Content-based annotation of page images from the (archaeological) historical archive License Agreement; https://lindat.mff.cuni.cz/repository/static/atrium-page-classification-nonpublic.html; RES"
+          },
+          {
+            "key": "fulltext",
+            "value": "oailindatmffcunicz20500128001595920260720T085503Zcom20500128002com20500128001col20500128003Contentbased annotation of page images from the archaeological historical archiveLutsai KaterynaKivnkov Danapage historical classificationThis dataset employs a comprehensive 11label classification scheme to categorize scanned images of document pages The types are based on their content and presentation format The scheme distinguishes between visual content drawings maps paintings schematics and photographs textual content handwritten printed or machinetyped and hybrid formats that combine multiple elements Special attention is given to layout characteristics with separate labels designated for content presented in tabular or formlike structures versus paragraph or block formats For instance we differentiate between standard drawings DRAW and drawings with tablebased legends DRAWL as well as between regular photographs PHOTO and those embedded within tabular layouts PHOTOL\n\nThe textual categories are particularly nuanced distinguishing between three input methodshandwritten  printed  and machinetyped and further subdividing these based on structural organization Text can appear in either tabularformlike arrangements LINEHW LINEP LINET or in traditional paragraphblock formats TEXTHW TEXTP TEXTT An additional TEXT category accommodates mixed documents that combine multiple text types or include minor graphical elements providing flexibility for complex realworld documents\n\nThe dataset is organized using a 5fold crossvalidation structure with each fold maintaining an 801010 split for training development and test sets respectively This partitioning information is documented in an accompanying CSV file enabling robust model evaluation and the potential for ensemble approaches where models trained on different folds can be averaged together to create a more robust combined model provided they share the same base architecture\n\n\n\nThis item contains 318 files covered by a license prohibiting their public dissemination If you need\nthis full dataset including those files for replication of results request permission from David Novk\nat the Institute of Archeology of the CAS Prague novakarupcascz\n\nFor any other purposes we recommend using the version of this dataset without these files\nthat is otherwise identical 9999 and released under a CC license\nhttphdlhandlenet20500128001618420251010IMAGEhttphdlhandlenet205001280015959infoeurepograntAgreementECHORIZONRIA101132163httphdlhandlenet205001280016184Contentbased annotation of page images from the archaeological historical archive License AgreementhttpslindatmffcuniczrepositorystaticatriumpageclassificationnonpublichtmlREStextcsvimagepngapplicationzipapplicationzipapplicationzipapplicationzipapplicationoctetstreamapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationzipapplicationziptextplain charsetutf8downloadablefilescount 18Charles University in Prague UFAL"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010386"
+          },
+          {
+            "key": "repositoryName",
+            "value": "LINDAT/CLARIAH-CZ repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "classification",
+            "id": "1c661471-26e8-45ac-b40d-4b79329d82aa",
+            "name": "classification",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "historical",
+            "id": "06b9931b-1e0b-4ebc-82ed-212552c62c59",
+            "name": "historical",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "page",
+            "id": "9bec230e-9d6d-4fa8-8529-45b4f7b92db6",
+            "name": "page",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    ]
+  },
+  {
+    "query": "ballads",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28ballads%29&rows=100",
+    "count": 2,
+    "items": [
+      {
+        "author": "Ruus, Hanne; Duncker, Dorthe",
+        "author_email": null,
+        "creator_user_id": "1dc1b4c8-ff82-46f0-a122-5d4f29ff0883",
+        "id": "815ae203-4847-4a90-b983-002f475e9fc9",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2025-06-19T20:36:59.385017",
+        "metadata_modified": "2025-06-19T20:36:59.385022",
+        "name": "8f3cac3b-d06c-5864-8888-ac51f7c022ae",
+        "notes": "DUDS Jens Bille’s Ballad Book belongs to a corpus of the oldest Danish ballad tradition. The corpus consists of 9 ballad books handed down from Renaissance ballad collectors (1553-1591). Jens Bille’s Ballad Book (1555-1559) contains 7 epic ballads, 22 lyrical ballads, 31 ballads of chivalry, 11 historical ballads, 6 ballads of the supernatural, 3 jocular ballads, 4 heroic ballads, and 4 hymns. The texts have partly been re-keyed from scholarly editions, partly transcribed from photographs of the manuscript (Karen Brahe E I,2). All texts are in XML format with tokenization, stanza and verse segmentation, orthographical neutralization, lemmatization, POS-tagging, and homograph discrimination. Individual text words are numbered consecutively.",
+        "num_resources": 0,
+        "num_tags": 9,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "DUDS Jens Bille's Ballad Book, v. 1.1",
+        "type": "dataset",
+        "url": null,
+        "version": "da7ca98db6df59ab1059eff0a45e2cf220119e8bec019e283a3458e334563017",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.dk"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "application/zip; text/plain; charset=utf-8; downloadable_files_count: 1"
+          },
+          {
+            "key": "Language",
+            "value": "Danish"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://repository.clarin.dk/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:repository.clarin.dk:20.500.12115/41"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/20.500.12115/41"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2020"
+          },
+          {
+            "key": "Publisher",
+            "value": "Danish Under Digital Study (DUDS), NorS, University of Copenhagen"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "https://duds.nordisk.ku.dk/"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "CLARIN-ACA-NC; https://kitwiki.csc.fi/twiki/bin/view/FinCLARIN/ClarinEulaAca?ID=1&AFFIL=EDU&BY=1&NC=1&NORED=1; ACA"
+          },
+          {
+            "key": "fulltext",
+            "value": "oairepositoryclarindk20500121154120200206T152617Zhdl20500121151hdl20500121153DUDS Jens Billes Ballad Book v 11Ruus HanneDuncker Dortheballads of chivalrylyrical balladshistorical balladsepic balladsballads of the supernaturaljocular balladsheroic balladshymnsballadsDUDS Jens Billes Ballad Book belongs to a corpus of the oldest Danish ballad tradition The corpus consists of 9 ballad books handed down from Renaissance ballad collectors 15531591 Jens Billes Ballad Book 15551559 contains 7 epic ballads 22 lyrical ballads 31 ballads of chivalry 11 historical ballads 6 ballads of the supernatural 3 jocular ballads 4 heroic ballads and 4 hymns The texts have partly been rekeyed from scholarly editions partly transcribed from photographs of the manuscript Karen Brahe E I2 All texts are in XML format with tokenization stanza and verse segmentation orthographical neutralization lemmatization POStagging and homograph discrimination Individual text words are numbered consecutively20200206corpushttphdlhandlenet205001211541Danish Early ModernCLARINACANChttpskitwikicscfitwikibinviewFinCLARINClarinEulaAcaID1AFFILEDUBY1NC1NORED1ACAapplicationziptextplain charsetutf8downloadablefilescount 1Danish Under Digital Study DUDS NorS University of Copenhagenhttpsdudsnordiskkudk"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100010387"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN-DK-UCPH Repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "ballads",
+            "id": "2ae2c7f0-feff-4574-af9c-48d2d2736bd5",
+            "name": "ballads",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "ballads of chivalry",
+            "id": "cf0b8e3c-1177-4a24-924a-007dc7fc828c",
+            "name": "ballads of chivalry",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "ballads of the supernatural",
+            "id": "6a4b346c-ae5a-419f-a717-47213527be20",
+            "name": "ballads of the supernatural",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "epic ballads",
+            "id": "9acc3759-9c7a-4a26-afa5-0a5d788b2ccd",
+            "name": "epic ballads",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "heroic ballads",
+            "id": "b4580e10-1119-4623-bfe9-50995d30fe1b",
+            "name": "heroic ballads",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "historical ballads",
+            "id": "b2cd2349-9e9c-4bdd-a08e-77dac13426fb",
+            "name": "historical ballads",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "hymns",
+            "id": "b7f2938f-cae3-46a2-8f55-015194a882b7",
+            "name": "hymns",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "jocular ballads",
+            "id": "6f758a42-c379-4292-ad3d-a2aa7c6f9316",
+            "name": "jocular ballads",
+            "state": "active",
+            "vocabulary_id": null
+          },
+          {
+            "display_name": "lyrical ballads",
+            "id": "3fd961f3-684a-47a0-b568-6b8bda8a3364",
+            "name": "lyrical ballads",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Suhodolčan, Leopold",
+        "author_email": null,
+        "creator_user_id": "abade941-d64c-43ac-b1eb-0c162c47f890",
+        "id": "60c77e70-48c3-40cc-97ce-73c321ab4170",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-11-01T05:00:22.080488",
+        "metadata_modified": "2026-11-01T05:00:22.080495",
+        "name": "d3cacd30-e8ab-51fc-b83a-88db9b54853e",
+        "notes": "This entry contains the first part of the audiobook \"Dobrijska balada\" (The Dobrije Ballad) by author Leopold Suhodolčan and narrated by Vesna Topolovec (COBISS.SI-ID 301377539, ISBN 978-961-7194-74-6).\r\n\r\nThe Dobrije Ballad by Leopold Suhodolčan is a collection of five novellas depicting the lives of people in the Meža Valley. The stories explore life’s hardships, family relationships, migration from the countryside and the loss of traditional values. The author realistically portrays the characters’ inner struggles and moral dilemmas while highlighting their connection to the place they call home.",
+        "num_resources": 0,
+        "num_tags": 1,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Sample from the audiobook \"Dobrijska balada\" (The Dobrije ballad)",
+        "type": "dataset",
+        "url": null,
+        "version": "df2d04e69b5739b049bd2c3f51c803a657e610a58f156adc9725d7a51f0e86b7",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/octet-stream; downloadable_files_count: 4"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/2591"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/2591"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2026"
+          },
+          {
+            "key": "Publisher",
+            "value": "Založba Suhodolčan"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "https://www.audibook.si/"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "Creative Commons - Attribution-ShareAlike 4.0 International (CC BY-SA 4.0); PUB; https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356259120261021T114607Zhdl113561023hdl113562145Sample from the audiobook Dobrijska balada The Dobrije balladSuhodolan LeopoldaudiobookThis entry contains the first part of the audiobook Dobrijska balada The Dobrije Ballad by author Leopold Suhodolan and narrated by Vesna Topolovec COBISSSIID 301377539 ISBN 9789617194746\r\n\r\nThe Dobrije Ballad by Leopold Suhodolan is a collection of five novellas depicting the lives of people in the Mea Valley The stories explore lifes hardships family relationships migration from the countryside and the loss of traditional values The author realistically portrays the characters inner struggles and moral dilemmas while highlighting their connection to the place they call home20261020corpushttphdlhandlenet113562591slvCreative Commons  AttributionShareAlike 40 International CC BYSA 40PUBhttpscreativecommonsorglicensesbysa40textplain charsetutf8applicationoctetstreamapplicationoctetstreamapplicationoctetstreamapplicationoctetstreamdownloadablefilescount 4Zaloba Suhodolanhttpswwwaudibooksi"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "audiobook",
+            "id": "81c839d0-922e-4d89-a5e5-bc30de05636a",
+            "name": "audiobook",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    ]
+  },
+  {
+    "query": "folksong OR folksongs",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28folksong+OR+folksongs%29&rows=100",
+    "count": 0,
+    "items": []
+  },
+  {
+    "query": "\"folk legend\" OR \"folk legends\"",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28%22folk+legend%22+OR+%22folk+legends%22%29&rows=100",
+    "count": 0,
+    "items": []
+  },
+  {
+    "query": "\"folk belief\" OR \"folk beliefs\"",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28%22folk+belief%22+OR+%22folk+beliefs%22%29&rows=100",
+    "count": 0,
+    "items": []
+  },
+  {
+    "query": "\"folk riddle\" OR \"folk riddles\"",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28%22folk+riddle%22+OR+%22folk+riddles%22%29&rows=100",
+    "count": 0,
+    "items": []
+  },
+  {
+    "query": "\"folk magic\" OR \"folk charms\"",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28%22folk+magic%22+OR+%22folk+charms%22%29&rows=100",
+    "count": 0,
+    "items": []
+  },
+  {
+    "query": "folkeminne OR folkdiktning OR rahvaluule OR tautosaka OR folklora",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28folkeminne+OR+folkdiktning+OR+rahvaluule+OR+tautosaka+OR+folklora%29&rows=100",
+    "count": 0,
+    "items": []
+  },
+  {
+    "query": "riddles",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28riddles%29&rows=100",
+    "count": 1,
+    "items": [
+      {
+        "author": "Frelih, Tone",
+        "author_email": null,
+        "creator_user_id": "abade941-d64c-43ac-b1eb-0c162c47f890",
+        "id": "2749ccdf-9eea-4897-bb0e-a71dba1a6a21",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-05-24T05:04:05.321922",
+        "metadata_modified": "2026-10-01T05:04:55.338503",
+        "name": "154c638f-bfc7-5987-beb0-868958cc029e",
+        "notes": "This entry contains the first part of the audiobook \"Kalne vode\" (Murky waters) by author Tone Frelih (COBISS ID: 277070851, ISBN: 978-961-291-544-5).\r\n\r\nA dark story intertwining secrets, corruption, and deadly ambition. When bank employee Vera Čuk suddenly disappears, it sets off a chain of events that reveals the depths of financial crime and personal tragedy. The criminal investigators, led by Lenka Meglič, find themselves trapped in a labyrinth of lies and manipulation, where every clue leads to new riddles. As they attempt to shed light on the mysterious disappearance, they also uncover the truth behind the financial schemes of influential city figures — schemes that, for the disobedient, may end in death. A grand master of Slovenian crime fiction unveils the dark side of human nature and the intricate networks of corruption that lead to unexpected twists in the end.",
+        "num_resources": 0,
+        "num_tags": 1,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Sample from the audiobook \"Kalne vode\" (Murky waters)",
+        "type": "dataset",
+        "url": null,
+        "version": "afe8a4cd307845232a7d6acb79f3c79a842d93d8e1f67c5a1e4a9eba668c7052",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/octet-stream; downloadable_files_count: 4"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/2206"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/2206"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2026"
+          },
+          {
+            "key": "Publisher",
+            "value": "Audibook d.o.o."
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "https://audibook.si/book/xzmp; https://www.audibook.si/"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "Creative Commons - Attribution-ShareAlike 4.0 International (CC BY-SA 4.0); PUB; https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356220620260917T135405Zhdl113561023hdl113562145Sample from the audiobook Kalne vode Murky watersFrelih ToneaudiobookThis entry contains the first part of the audiobook Kalne vode Murky waters by author Tone Frelih COBISS ID 277070851 ISBN 9789612915445\r\n\r\nA dark story intertwining secrets corruption and deadly ambition When bank employee Vera uk suddenly disappears it sets off a chain of events that reveals the depths of financial crime and personal tragedy The criminal investigators led by Lenka Megli find themselves trapped in a labyrinth of lies and manipulation where every clue leads to new riddles As they attempt to shed light on the mysterious disappearance they also uncover the truth behind the financial schemes of influential city figures  schemes that for the disobedient may end in death A grand master of Slovenian crime fiction unveils the dark side of human nature and the intricate networks of corruption that lead to unexpected twists in the end20260512corpushttphdlhandlenet113562206slvhttpsaudibooksibookxzmpCreative Commons  AttributionShareAlike 40 International CC BYSA 40PUBhttpscreativecommonsorglicensesbysa40textplain charsetutf8applicationoctetstreamapplicationoctetstreamapplicationoctetstreamapplicationoctetstreamdownloadablefilescount 4Audibook doohttpswwwaudibooksi"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "audiobook",
+            "id": "81c839d0-922e-4d89-a5e5-bc30de05636a",
+            "name": "audiobook",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    ]
+  },
+  {
+    "query": "charms",
+    "url": "https://b2find.eudat.eu/api/3/action/package_search?q=organization%3Aclarin+AND+%28charms%29&rows=100",
+    "count": 2,
+    "items": [
+      {
+        "author": "Muck, Desa",
+        "author_email": null,
+        "creator_user_id": "abade941-d64c-43ac-b1eb-0c162c47f890",
+        "id": "ffca43fb-4294-4feb-83b9-e6ce67639500",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-10-01T05:12:13.819334",
+        "metadata_modified": "2026-10-01T05:12:13.819341",
+        "name": "86bbb414-1d9f-5d04-8e0b-bd7b0fd9845d",
+        "notes": "This entry contains the first part of the audiobook \"Hči lune\" (Daughter of the moon) by author Desa Muck (COBISS.SI-ID 289988867, ISBN 978-961-7259-05-6).\r\n\r\n\"Daughter of the moon\" is a charming and emotional story by Desa Muck about growing up, finding one’s own identity, and complicated family relationships. At the heart of the story is a young heroine who must confront secrets, expectations, and the feeling that she does not truly belong anywhere. With her signature humor, warmth, and keen understanding of the teenage world, Desa Muck creates a story about friendship, love, growing up, and the courage to become who we truly are.",
+        "num_resources": 0,
+        "num_tags": 1,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Sample from the audiobook \"Hči lune\" (Daughter of the moon)",
+        "type": "dataset",
+        "url": null,
+        "version": "7cd4e211dc70e644f4d366d079ad526a02238c61b07c9e9be2ea69dd3b9f32c2",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/octet-stream; downloadable_files_count: 2"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/2440"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/2440"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2026"
+          },
+          {
+            "key": "Publisher",
+            "value": "Založba Muck Blažina"
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "https://www.audibook.si"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "Creative Commons - Attribution-ShareAlike 4.0 International (CC BY-SA 4.0); https://creativecommons.org/licenses/by-sa/4.0/; PUB"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356244020260922T095911Zhdl113561023hdl113562145Sample from the audiobook Hi lune Daughter of the moonMuck DesaaudiobookThis entry contains the first part of the audiobook Hi lune Daughter of the moon by author Desa Muck COBISSSIID 289988867 ISBN 9789617259056\r\n\r\nDaughter of the moon is a charming and emotional story by Desa Muck about growing up finding ones own identity and complicated family relationships At the heart of the story is a young heroine who must confront secrets expectations and the feeling that she does not truly belong anywhere With her signature humor warmth and keen understanding of the teenage world Desa Muck creates a story about friendship love growing up and the courage to become who we truly are20260913corpushttphdlhandlenet113562440slvCreative Commons  AttributionShareAlike 40 International CC BYSA 40httpscreativecommonsorglicensesbysa40PUBtextplain charsetutf8applicationoctetstreamapplicationoctetstreamdownloadablefilescount 2Zaloba Muck Blainahttpswwwaudibooksi"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "audiobook",
+            "id": "81c839d0-922e-4d89-a5e5-bc30de05636a",
+            "name": "audiobook",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      },
+      {
+        "author": "Vipavec, Maja",
+        "author_email": null,
+        "creator_user_id": "abade941-d64c-43ac-b1eb-0c162c47f890",
+        "id": "698e7f31-862f-4709-a290-6314e3f21368",
+        "isopen": false,
+        "license_id": null,
+        "license_title": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "metadata_created": "2026-05-10T05:11:52.246165",
+        "metadata_modified": "2026-10-01T05:02:47.917444",
+        "name": "db08667b-a4da-546f-b103-2369b886b021",
+        "notes": "This entry contains the first part of the audiobook \"Kozliček, pazi kaj ješ\" (Little goat, watch what you eat!) by author Maja Vipavec (COBISS.SI-ID 276803587, ISBN 978-961-7198-83-6).\r\n\r\nA charming little story about the young goats Frida and Pablo, who are always happy in the company of children. But what happens when a kind boy brings a gift for the little goat? Why does Pablo have to visit the veterinarian? Through the story, children learn that animals do not eat the same food as humans and why it is important to keep this in mind.",
+        "num_resources": 0,
+        "num_tags": 1,
+        "organization": {
+          "id": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+          "name": "clarin",
+          "title": "CLARIN",
+          "type": "organization",
+          "description": "[CLARIN](https://www.clarin.eu/ \"CLARIN\") stands for Common Language Resources and Technology Infrastructure. It is a research infrastructure that was initiated from the vision that all digital language resources and tools from all over Europe and beyond are accessible through a single sign-on online environment for the support of researchers in the humanities and social sciences.",
+          "image_url": "https://b2find.eudat.eu/images/communities/clarin_logo.png",
+          "created": "2025-06-19T08:49:21.962558",
+          "is_organization": true,
+          "approval_status": "approved",
+          "state": "active"
+        },
+        "owner_org": "e56edc8c-5db5-40c4-9681-c1558cf9dd87",
+        "private": false,
+        "state": "active",
+        "title": "Sample from the audiobook \"Kozliček, pazi kaj ješ!\" (Little goat, watch what you eat!)",
+        "type": "dataset",
+        "url": null,
+        "version": "e77db6c4dcb774798e2f35a35181a1efe32abdcf8b171ab698f4d598b0fbab0d",
+        "extras": [
+          {
+            "key": "Contact",
+            "value": "info(at)clarin.si"
+          },
+          {
+            "key": "Discipline",
+            "value": "Linguistics"
+          },
+          {
+            "key": "Format",
+            "value": "text/plain; charset=utf-8; application/octet-stream; downloadable_files_count: 1"
+          },
+          {
+            "key": "Language",
+            "value": "Slovenian; Slovene"
+          },
+          {
+            "key": "MetaDataAccess",
+            "value": "http://www.clarin.si/repository/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:www.clarin.si:11356/2165"
+          },
+          {
+            "key": "OpenAccess",
+            "value": "true"
+          },
+          {
+            "key": "PID",
+            "value": "http://hdl.handle.net/11356/2165"
+          },
+          {
+            "key": "PublicationYear",
+            "value": "2026"
+          },
+          {
+            "key": "Publisher",
+            "value": "5ka d.o.o."
+          },
+          {
+            "key": "RelatedIdentifier",
+            "value": "https://audibook.si/book/xzkt; https://www.audibook.si/"
+          },
+          {
+            "key": "ResourceType",
+            "value": "corpus"
+          },
+          {
+            "key": "Rights",
+            "value": "Creative Commons - Attribution-ShareAlike 4.0 International (CC BY-SA 4.0); PUB; https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          {
+            "key": "fulltext",
+            "value": "oaiwwwclarinsi11356216520260917T180618Zhdl113561023hdl113562145Sample from the audiobook Kozliek pazi kaj je Little goat watch what you eatVipavec MajaaudiobookThis entry contains the first part of the audiobook Kozliek pazi kaj je Little goat watch what you eat by author Maja Vipavec COBISSSIID 276803587 ISBN 9789617198836\r\n\r\nA charming little story about the young goats Frida and Pablo who are always happy in the company of children But what happens when a kind boy brings a gift for the little goat Why does Pablo have to visit the veterinarian Through the story children learn that animals do not eat the same food as humans and why it is important to keep this in mind20260505corpushttphdlhandlenet113562165slvhttpsaudibooksibookxzktCreative Commons  AttributionShareAlike 40 International CC BYSA 40PUBhttpscreativecommonsorglicensesbysa40textplain charsetutf8applicationoctetstreamdownloadablefilescount 15ka doohttpswwwaudibooksi"
+          },
+          {
+            "key": "repositoryID",
+            "value": "re3data:r3d100011922"
+          },
+          {
+            "key": "repositoryName",
+            "value": "CLARIN.SI repository"
+          }
+        ],
+        "tags": [
+          {
+            "display_name": "audiobook",
+            "id": "81c839d0-922e-4d89-a5e5-bc30de05636a",
+            "name": "audiobook",
+            "state": "active",
+            "vocabulary_id": null
+          }
+        ],
+        "resources": [],
+        "groups": [],
+        "relationships_as_subject": [],
+        "relationships_as_object": []
+      }
+    ]
+  }
+]

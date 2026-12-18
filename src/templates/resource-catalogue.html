@@ -1,0 +1,38 @@
+${navigation}<div class="visual-directory" data-visual-directory data-mode="${mode}" data-collection="${collection}">
+<div class="catalogue-toolbar">
+<label class="catalogue-search">${search_icon}<span class="sr-only">${search_label}</span>
+<input type="search" data-resource-search placeholder="${search_placeholder}">
+</label>
+<label class="catalogue-sort">
+<span>Sort</span>
+<select data-resource-sort>${sort_options}</select>
+</label>
+<div class="catalogue-views" role="group" aria-label="Resource view">
+<button type="button" data-resource-view="grid" aria-pressed="${grid_pressed}">${grid_icon}Grid</button>
+<button type="button" data-resource-view="list" aria-pressed="${list_pressed}">${list_icon}List</button>
+</div>
+</div>
+<div class="catalogue-active-filters" data-active-filters role="group" aria-label="Active filters" hidden>
+</div>
+<div class="catalogue-workspace">
+<details class="catalogue-filters" ${filters_open}>
+<summary>${filters_icon}Filters</summary>
+<div class="catalogue-filter-body">${filters}<button type="button" class="catalogue-clear" data-resource-clear>Clear filters ${clear_icon}</button>
+</div>
+</details>
+<div class="catalogue-results">
+<p class="catalogue-count" data-resource-count role="status" aria-live="polite">
+</p>
+<div class="catalogue-grid" data-resource-list data-view="${default_view}">${cards}</div>
+<p data-no-results hidden>No resources found. Try another search or clear the filters.</p>${all_resources_link}</div>
+</div>
+<section id="resource-inline-detail" class="resource-detail resource-inline-detail" data-resource-panel aria-labelledby="resource-detail-title" hidden>
+<div class="resource-detail-toolbar">
+<button type="button" class="dialog-copy" data-copy-resource-link aria-label="Copy link" title="Copy link">${copy_icon}<span class="dialog-copy-tooltip" role="status">Copy</span>
+</button>
+<button type="button" class="dialog-close" data-collapse-resource-detail aria-label="Collapse resource details">${close_icon}</button>
+</div>
+<div data-resource-panel-content>
+</div>
+</section>
+</div>
